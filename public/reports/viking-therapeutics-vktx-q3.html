@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viking Therapeutics（VKTX）2026年Q3決算分析｜売上ゼロの会社が2社、営業費用が約151倍違う</title>
+<meta name="description" content="Viking Therapeutics（NASDAQ:VKTX）2026年第3四半期決算を一次資料から分析。純損失1億8,320万ドル、予想を0.49ドル下回ってなお時間外は▲2.79%。株式数が+5.1%しか増えない構造と、営業費用と現金消費のずれを検証します。">
+<style>
+:root{
+  --accent:#4f46e5;
+  --accent-dark:#3730a3;
+  --accent-mid:#818cf8;
+  --accent-light:#eef2ff;
+  --ink:#1a1a1a;
+  --sub:#555;
+  --line:#e5e5e5;
+  --bg:#ffffff;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.9;
+  font-size:16px;
+  -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px 80px;}
+header.hero{
+  background:linear-gradient(135deg,var(--accent-dark) 0%,var(--accent) 55%,var(--accent-mid) 100%);
+  color:#fff;
+  padding:56px 20px 48px;
+}
+header.hero .inner{max-width:780px;margin:0 auto;}
+.eyebrow{
+  display:inline-block;
+  background:rgba(255,255,255,.2);
+  border:1px solid rgba(255,255,255,.5);
+  border-radius:999px;
+  padding:5px 14px;
+  font-size:12px;
+  letter-spacing:.08em;
+  margin-bottom:18px;
+}
+header.hero h1{
+  font-size:28px;
+  line-height:1.5;
+  margin:0 0 16px;
+  font-weight:700;
+}
+header.hero .lede{
+  font-size:15px;
+  line-height:1.85;
+  margin:0;
+  color:rgba(255,255,255,.95);
+}
+header.hero .meta{
+  margin-top:22px;
+  font-size:13px;
+  color:rgba(255,255,255,.85);
+  border-top:1px solid rgba(255,255,255,.3);
+  padding-top:14px;
+}
+.model-tag{
+  display:inline-block;
+  background:#fff;
+  color:var(--accent-dark);
+  font-size:12px;
+  font-weight:700;
+  border-radius:4px;
+  padding:3px 10px;
+  margin-right:8px;
+}
+.toc{
+  background:var(--accent-light);
+  border:1px solid #c7d2fe;
+  border-radius:10px;
+  padding:22px 24px;
+  margin:36px 0 44px;
+}
+.toc h2{
+  font-size:14px;
+  margin:0 0 12px;
+  color:var(--accent-dark);
+  letter-spacing:.06em;
+}
+.toc ol{margin:0;padding-left:1.3em;font-size:14.5px;}
+.toc li{margin-bottom:7px;}
+.toc a{color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(79,70,229,.35);}
+.toc a:hover{color:var(--accent-dark);}
+h2.chapter{
+  font-size:21px;
+  line-height:1.55;
+  margin:56px 0 20px;
+  padding-bottom:12px;
+  border-bottom:2px solid var(--accent);
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+}
+h2.chapter .num{
+  flex:0 0 auto;
+  background:var(--accent);
+  color:#fff;
+  font-size:13px;
+  border-radius:5px;
+  padding:3px 9px;
+  margin-top:5px;
+  font-weight:700;
+}
+h3{
+  font-size:17px;
+  margin:34px 0 14px;
+  padding-left:12px;
+  border-left:4px solid var(--accent-mid);
+  line-height:1.6;
+}
+p{margin:0 0 18px;}
+ul,ol{margin:0 0 18px;padding-left:1.4em;}
+li{margin-bottom:8px;}
+.callout{
+  background:var(--accent-light);
+  border-left:4px solid var(--accent);
+  border-radius:0 8px 8px 0;
+  padding:18px 20px;
+  margin:26px 0;
+  font-size:15px;
+}
+.callout.warn{
+  background:#fffbeb;
+  border-left-color:#d97706;
+}
+.callout strong{color:var(--accent-dark);}
+.callout.warn strong{color:#b45309;}
+.quote{
+  border-left:3px solid var(--line);
+  padding:4px 0 4px 18px;
+  margin:24px 0;
+  color:var(--sub);
+  font-size:15px;
+}
+.kpi-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:12px;
+  margin:28px 0;
+}
+.kpi{
+  border:1px solid var(--line);
+  border-radius:9px;
+  padding:16px 14px;
+  background:#fafafa;
+}
+.kpi .label{font-size:12px;color:var(--sub);display:block;margin-bottom:6px;line-height:1.5;}
+.kpi .value{font-size:21px;font-weight:700;color:var(--accent-dark);display:block;line-height:1.3;}
+.kpi .note{font-size:11.5px;color:var(--sub);display:block;margin-top:5px;line-height:1.5;}
+.table-scroll{overflow-x:auto;margin:26px 0;-webkit-overflow-scrolling:touch;}
+table{
+  border-collapse:collapse;
+  width:100%;
+  min-width:560px;
+  font-size:14px;
+}
+th,td{
+  border:1px solid var(--line);
+  padding:10px 12px;
+  text-align:left;
+  vertical-align:top;
+}
+th{background:var(--accent-light);font-weight:700;color:var(--accent-dark);}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;}
+tr.total td{background:#fafafa;font-weight:700;}
+.tnote{font-size:13px;color:var(--sub);margin:-14px 0 24px;}
+.flow{margin:28px 0;}
+.flow-step{
+  display:flex;
+  gap:14px;
+  align-items:flex-start;
+  margin-bottom:16px;
+}
+.flow-step .circle{
+  flex:0 0 auto;
+  width:30px;height:30px;
+  border-radius:50%;
+  background:var(--accent);
+  color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:14px;font-weight:700;
+  margin-top:2px;
+}
+.flow-step .body{flex:1 1 auto;font-size:15px;line-height:1.8;}
+.crosslink{
+  background:#f7f7f8;
+  border:1px solid var(--line);
+  border-radius:8px;
+  padding:14px 18px;
+  margin:24px 0;
+  font-size:14px;
+  color:var(--sub);
+}
+.crosslink strong{color:var(--ink);}
+.crosslink a{color:var(--accent-dark);}
+.watch{
+  background:#141032;
+  color:#f3f3f3;
+  border-radius:12px;
+  padding:32px 28px;
+  margin:56px 0 36px;
+}
+.watch h2{
+  font-size:19px;
+  margin:0 0 8px;
+  color:#fff;
+  letter-spacing:.04em;
+}
+.watch .sub{font-size:13px;color:#b4b0d4;margin:0 0 22px;}
+.watch ol{
+  list-style:none;
+  counter-reset:w;
+  margin:0;padding:0;
+}
+.watch li{
+  counter-increment:w;
+  position:relative;
+  padding-left:38px;
+  margin-bottom:18px;
+  font-size:14.5px;
+  line-height:1.8;
+}
+.watch li::before{
+  content:counter(w);
+  position:absolute;left:0;top:2px;
+  width:25px;height:25px;
+  border-radius:50%;
+  background:var(--accent-mid);
+  color:#141032;
+  font-weight:700;font-size:13px;
+  display:flex;align-items:center;justify-content:center;
+}
+.watch li strong{color:#c7d2fe;}
+.disclaimer{
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:#fafafa;
+  padding:20px 22px;
+  font-size:13px;
+  color:var(--sub);
+  line-height:1.85;
+  margin:40px 0 28px;
+}
+.disclaimer h3{
+  font-size:14px;
+  margin:0 0 10px;
+  padding:0;
+  border:none;
+  color:var(--ink);
+}
+.src{
+  font-size:13px;
+  color:var(--sub);
+  line-height:1.9;
+}
+.src h3{
+  font-size:14px;
+  margin:36px 0 12px;
+  padding:0;
+  border:none;
+  color:var(--ink);
+}
+.src ul{padding-left:1.2em;margin:0;}
+.src li{margin-bottom:6px;}
+.src a{color:var(--accent-dark);}
+@media (max-width:600px){
+  body{font-size:15.5px;}
+  header.hero{padding:40px 18px 36px;}
+  header.hero h1{font-size:22px;}
+  .wrap{padding:0 16px 60px;}
+  h2.chapter{font-size:18.5px;}
+  h3{font-size:16px;}
+  .watch{padding:26px 20px;border-radius:10px;}
+  .kpi .value{font-size:19px;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="inner">
+    <span class="eyebrow">米国製薬・バイオ決算シリーズ ㉑</span>
+    <h1>売上ゼロの会社が2社、営業費用が約151倍違う。創薬型に入ると、読む数字が入れ替わる</h1>
+    <p class="lede">Viking Therapeutics（NASDAQ:VKTX）2026年第3四半期決算。四半期の純損失は1億8,319万ドル、1株当たり損失は予想を0.49ドル（約46%）下回りました。それでも時間外取引は▲2.79%です。2日前に扱ったABVCも売上ゼロでしたが、営業費用はVKTXの約151分の1でした。<strong>「売上がない」という共通点は、何も意味しません。</strong></p>
+    <p class="meta"><span class="model-tag">創薬型</span>公開日：2026年11月29日／決算発表：2026年10月28日（米国時間・引け後）</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+<nav class="toc">
+  <h2>目次</h2>
+  <ol>
+    <li><a href="#c1">創薬型とは何か ― 売上ゼロの会社が2社、営業費用が約151倍違う</a></li>
+    <li><a href="#c2">純損失1億8,319万ドル、予想を0.49ドル下回ってなお時間外は▲2.79%</a></li>
+    <li><a href="#c3">株式数が+5.1%しか増えていない ― 4社とは正反対の構造</a></li>
+    <li><a href="#c4">営業費用1億8,711万ドルに対し、会社が示す現金消費は約1億ドル</a></li>
+    <li><a href="#c5">現金9億5,981万ドル、株主資本は▲7.9%</a></li>
+    <li><a href="#c6">転換社債の条件が決算リリースに記載されていない</a></li>
+    <li><a href="#c7">VK2735の開発ステージ ― 第3相が4本、維持試験、アミリン</a></li>
+    <li><a href="#c8">株価とシリーズ21社の整理</a></li>
+  </ol>
+</nav>
+
+<p>本シリーズは、米国に上場する製薬・バイオ企業29社の決算を1社ずつ、一次資料に当たって読み解く企画です。21社目から最後のグループ、<strong>創薬型</strong>に入ります。色もインディゴ系に変わりました。</p>
+
+<p>初回は<strong>Viking Therapeutics（NASDAQ:VKTX）</strong>。主力候補薬はVK2735（デュアルGLP-1／GIP受容体作動薬）で、肥満を対象に皮下投与と経口投与の両方で第3相を実施しています。</p>
+
+<h2 class="chapter" id="c1"><span class="num">①</span>創薬型とは何か ― 売上ゼロの会社が2社、営業費用が約151倍違う</h2>
+
+<p>創薬型は、本シリーズのこれまでの5グループと前提が違います。<strong>売上がないことが前提の企業群です。</strong></p>
+
+<p>ただし「売上がない」という状態は、2日前に扱った<a href="https://marketsupporter-ai.com/reports/abvc-biopharma-abvc-q3.html">ABVC BioPharma</a>でも同じでした。並べます。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">四半期売上</th><th class="num">四半期の営業費用</th><th class="num">四半期の純損失</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/abvc-biopharma-abvc-q3.html">ABVC BioPharma（ABVC）</a></td><td class="num">0ドル</td><td class="num">124万0,593ドル</td><td class="num">▲139万0,132ドル</td></tr>
+<tr class="total"><td>Viking Therapeutics（VKTX）</td><td class="num">0ドル</td><td class="num"><strong>1億8,711.2万ドル</strong></td><td class="num"><strong>▲1億8,318.6万ドル</strong></td></tr>
+<tr><td colspan="2">倍率（編集部計算）</td><td class="num"><strong>約150.8倍</strong></td><td class="num">約131.8倍</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout">
+<p style="margin:0;"><strong>どちらも売上はゼロです。営業費用は約150.8倍違います</strong>（編集部計算）。</p>
+<p style="margin:12px 0 0;">本シリーズでは「売上÷営業費用」を赤字先行企業の指標として使ってきました。<a href="https://marketsupporter-ai.com/reports/relay-rlay.html">RLAY</a>約0.4%、<a href="https://marketsupporter-ai.com/reports/absci-absi-q3.html">ABSI</a>約0.9%、<a href="https://marketsupporter-ai.com/reports/dare-bioscience-dare-q3.html">DARE</a>約1.6%、<a href="https://marketsupporter-ai.com/reports/puretech-health-prtc-h1.html">PRTC</a>約6.4%。<strong>ABVCとVKTXはどちらも0%で、この指標では区別できません。</strong></p>
+<p style="margin:12px 0 0;">創薬型で見るべき数字は別のところにあります ― <strong>①現金はいくらあり、どのペースで減るか ②株式数はどう増えるか ③臨床試験はどの段階にあり、次のデータはいつ出るか。</strong>入口記事②章で挙げた4指標のうち、キャッシュランウェイと希薄化パターンが中心になります。</p>
+</div>
+
+<h3>そして現金が約85,000倍違う</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">現金（直近四半期末）</th><th>会社が示した見通し</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/abvc-biopharma-abvc-q3.html">ABVC BioPharma（ABVC）</a></td><td class="num">1万1,294ドル</td><td>継続企業の前提に重要な疑義（10-Q注記）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/inmed-inm-q1.html">InMed（INM）</a></td><td class="num">109万4,488ドル</td><td>「11月中旬まで」（決算リリース）</td></tr>
+<tr class="total"><td>Viking Therapeutics（VKTX）</td><td class="num"><strong>9億5,981.3万ドル</strong></td><td><strong>四半期平均の現金消費は約1億ドル</strong>（決算説明会）</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>ABVCとVKTXの現金の差は<strong>約85,000倍</strong>です（編集部計算）。同じシリーズの中で、同じ「売上ゼロ」の企業が、この幅で並んでいます。</p>
+
+<h2 class="chapter" id="c2"><span class="num">②</span>純損失1億8,319万ドル、予想を0.49ドル下回ってなお時間外は▲2.79%</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年Q3</th><th class="num">2025年Q3</th><th class="num">2026年9か月</th><th class="num">2025年9か月</th></tr>
+</thead>
+<tbody>
+<tr><td>売上</td><td class="num">0ドル</td><td class="num">0ドル</td><td class="num">0ドル</td><td class="num">0ドル</td></tr>
+<tr><td>研究開発費</td><td class="num">1億6,680.4万ドル</td><td class="num">8,995.3万ドル</td><td class="num">4億3,270.8万ドル</td><td class="num">1億9,149.6万ドル</td></tr>
+<tr><td>一般管理費</td><td class="num">2,030.8万ドル</td><td class="num">860.8万ドル</td><td class="num">5,112.6万ドル</td><td class="num">3,710.8万ドル</td></tr>
+<tr class="total"><td>営業費用 合計（＝営業損失）</td><td class="num"><strong>1億8,711.2万ドル</strong></td><td class="num">9,856.1万ドル</td><td class="num">4億8,383.4万ドル</td><td class="num">2億2,860.4万ドル</td></tr>
+<tr><td>受取利息（純額）</td><td class="num">401.4万ドル</td><td class="num">777.2万ドル</td><td class="num">1,435.9万ドル</td><td class="num">2,666.9万ドル</td></tr>
+<tr><td>営業外損益 合計</td><td class="num">392.6万ドル</td><td class="num">777.4万ドル</td><td class="num">1,430.1万ドル</td><td class="num">2,662.7万ドル</td></tr>
+<tr class="total"><td>純損失</td><td class="num"><strong>▲1億8,318.6万ドル</strong></td><td class="num">▲9,078.7万ドル</td><td class="num"><strong>▲4億6,953.3万ドル</strong></td><td class="num">▲2億197.7万ドル</td></tr>
+<tr><td>1株当たり損失（基本・希薄化後）</td><td class="num">▲1.55ドル</td><td class="num">▲0.81ドル</td><td class="num">▲4.03ドル</td><td class="num">▲1.80ドル</td></tr>
+<tr><td>加重平均株式数</td><td class="num">118,050千株</td><td class="num">112,320千株</td><td class="num">116,636千株</td><td class="num">112,217千株</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※決算リリース記載値。表記は千ドル単位の原数値を万ドル単位に換算したものです。</p>
+
+<p>主な増減率です（いずれも編集部計算）。</p>
+
+<ul>
+<li>研究開発費：第3四半期<strong>+85.4%</strong>、9か月<strong>+126.0%</strong></li>
+<li>一般管理費：第3四半期<strong>+135.9%</strong>、9か月+37.8%</li>
+<li>営業費用合計：第3四半期<strong>+89.9%</strong>、9か月<strong>+111.6%</strong></li>
+<li>純損失：第3四半期<strong>+101.8%</strong>、9か月<strong>+132.5%</strong></li>
+<li>受取利息：第3四半期<strong>▲48.4%</strong>、9か月▲46.2%</li>
+</ul>
+
+<p>会社は研究開発費の増加要因として臨床試験、候補薬の製造、株式報酬、給与、コンサルタントを挙げ、一般管理費の増加要因として法務・特許サービス、コンサルタント、株式報酬を挙げています。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>1株当たり損失は▲1.55ドルで、市場予想の▲1.06ドルを0.49ドル（約46%）下回ったと報じられています。</strong>それでも決算発表後の時間外取引は<strong>▲2.79%</strong>でした（通常取引は+1.89%の25.36ドルで終了）。</p>
+<p style="margin:12px 0 0;">入口記事③章では「決算で株価が動く4つの仕組み」を扱いました。<strong>創薬型では、損失の額そのものが材料になりません。</strong>売上がなく、損失は開発の進行に比例して増えるのが前提です。市場が見ているのは、臨床データと資金の残量です。</p>
+</div>
+
+<div class="crosslink">
+<strong>シリーズの比較：</strong><a href="https://marketsupporter-ai.com/reports/innoviva-inva.html">Innoviva（INVA）</a>はEPSが予想を1.55ドル下回り52週安値をつけました。<a href="https://marketsupporter-ai.com/reports/schrodinger-sdgr-q3.html">Schrödinger（SDGR）</a>は純損失が拡大しながら1年来高値圏にありました。<strong>「予想との差」が株価に効くかどうかは、その会社の損益に意味があるかどうかで変わります。</strong>
+</div>
+
+<h2 class="chapter" id="c3"><span class="num">③</span>株式数が+5.1%しか増えていない ― 4社とは正反対の構造</h2>
+
+<p>本シリーズでは直近4社連続で、<strong>1株当たり損失の「改善」が株式数の増加によるもの</strong>というケースを扱いました。VKTXは正反対です。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年Q3</th><th class="num">2025年Q3</th><th class="num">増減</th></tr>
+</thead>
+<tbody>
+<tr><td>純損失</td><td class="num">▲1億8,318.6万ドル</td><td class="num">▲9,078.7万ドル</td><td class="num"><strong>101.8%拡大</strong></td></tr>
+<tr><td>加重平均株式数</td><td class="num">118,050千株</td><td class="num">112,320千株</td><td class="num"><strong>+5.1%</strong></td></tr>
+<tr class="total"><td>1株当たり損失</td><td class="num">▲1.55ドル</td><td class="num">▲0.81ドル</td><td class="num"><strong>0.74ドル悪化</strong></td></tr>
+<tr><td>前年同期の株式数で計算した場合</td><td class="num">▲1.63ドル（編集部試算）</td><td class="num">―</td><td class="num">0.82ドル悪化</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※増減率および試算は編集部計算。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>株式数の増加がEPSを緩和した分は、約0.08ドルです。</strong>悪化幅0.82ドルのうち<strong>約9.8%</strong>にあたります（編集部試算）。</p>
+<p style="margin:12px 0 0;">直近4社と並べます。</p>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">純損益の変化</th><th class="num">株式数の変化</th><th>EPSに起きたこと</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/absci-absi-q3.html">Absci（ABSI）</a></td><td class="num">16.0%拡大</td><td class="num">+19.5%</td><td>▲0.20→▲0.19ドル（<strong>改善</strong>）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/biofrontera-bfri-q3.html">Biofrontera（BFRI）</a></td><td class="num">3.4%縮小</td><td class="num">+41.8%</td><td>改善の約89%が分母</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/dare-bioscience-dare-q3.html">Daré（DARE）</a></td><td class="num">11.4%縮小</td><td class="num">+36.6%</td><td>改善の約67.7%が分母</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/inmed-inm-q1.html">InMed（INM）</a></td><td class="num">35.0%拡大</td><td class="num">+38.3%</td><td>▲0.44→▲0.42ドル（<strong>改善</strong>）</td></tr>
+<tr class="total"><td>Viking（VKTX）</td><td class="num"><strong>101.8%拡大</strong></td><td class="num"><strong>+5.1%</strong></td><td><strong>悪化の約9.8%しか緩和されなかった</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※いずれも編集部計算または編集部試算。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>VKTXは2026年9月に約5億7,500万ドル（総額）を調達しています。それでも加重平均株式数の増加は+5.1%です。</strong></p>
+<p style="margin:12px 0 0;">理由は2つ考えられます。1つは調達が四半期末近く（9月）だったため加重平均への反映が小さいこと。もう1つは、調達の一部が<strong>転換社債</strong>だったことです（⑥章）。転換社債は、転換されるまで株式数に現れません。</p>
+<p style="margin:12px 0 0;"><strong>株式数の増加率が低いことは、希薄化が小さいことを意味しません。</strong>⑥章で見るように、転換社債の条件は決算リリースに記載されていません。</p>
+</div>
+
+<h2 class="chapter" id="c4"><span class="num">④</span>営業費用1億8,711万ドルに対し、会社が示す現金消費は約1億ドル</h2>
+
+<p>決算説明会で、会社は現金消費の目安を示しました。</p>
+
+<div class="quote">
+四半期平均の現金使用額は<strong>約1億ドル</strong>を見込んでいる。四半期によってこれを上回ることも下回ることもある。（決算説明会／第三者作成のトランスクリプトに基づく要旨の日本語訳）
+</div>
+
+<div class="kpi-grid">
+  <div class="kpi">
+    <span class="label">第3四半期の営業費用</span>
+    <span class="value">1億8,711.2万ドル</span>
+    <span class="note">決算リリース記載値</span>
+  </div>
+  <div class="kpi">
+    <span class="label">会社が示す四半期の現金消費</span>
+    <span class="value">約1億ドル</span>
+    <span class="note">決算説明会</span>
+  </div>
+  <div class="kpi">
+    <span class="label">差</span>
+    <span class="value">約8,711万ドル</span>
+    <span class="note">営業費用の約46.6%／編集部計算</span>
+  </div>
+  <div class="kpi">
+    <span class="label">現金等 ÷ 四半期1億ドル</span>
+    <span class="value">約9.6四半期分</span>
+    <span class="note">約2.4年／編集部試算</span>
+  </div>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>営業費用と現金消費は一致しません。差は約8,711万ドル、営業費用の約46.6%です</strong>（編集部計算）。</p>
+<p style="margin:12px 0 0;">会社は研究開発費と一般管理費の増加要因に<strong>株式報酬</strong>を挙げています。株式報酬は費用として計上されますが、現金は出ていきません。そのほか製造費用の前払いや未払計上など、費用の計上時期と現金の支出時期がずれる項目があります。</p>
+<p style="margin:12px 0 0;"><strong>キャッシュランウェイを計算するときは、営業費用ではなく現金消費を使う必要があります。</strong>本シリーズではこれまで、営業キャッシュフローや現金残高の減少を使ってきました。VKTXの場合は、会社が目安を示しています。</p>
+</div>
+
+<div class="crosslink">
+<strong>ランウェイの計算 ― シリーズの整理：</strong><a href="https://marketsupporter-ai.com/reports/absci-absi-q3.html">Absci</a>では現金残高を残り四半期数で割り「会社想定が誤っていると述べるものではなく、公開情報から前提を検証できない」と書きました。<a href="https://marketsupporter-ai.com/reports/abvc-biopharma-abvc-q3.html">ABVC</a>では9か月の営業キャッシュフローから約2日分という数字を出し、<a href="https://marketsupporter-ai.com/reports/inmed-inm-q1.html">InMed</a>では会社が「11月中旬まで」と書いていました。<strong>VKTXは、会社が消費ペースを示し、残高が十分にある例です。</strong>ただし会社の見込みであり、臨床試験の進行や製造の前払いで変わります。
+</div>
+
+<h2 class="chapter" id="c5"><span class="num">⑤</span>現金9億5,981万ドル、株主資本は▲7.9%</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年9月30日</th><th class="num">2025年12月31日</th><th class="num">増減</th></tr>
+</thead>
+<tbody>
+<tr><td>現金・現金同等物</td><td class="num">6億7,760.9万ドル</td><td class="num">1億6,581.0万ドル</td><td class="num"><strong>+308.7%</strong></td></tr>
+<tr><td>短期投資（売却可能）</td><td class="num">2億8,220.4万ドル</td><td class="num">5億3,992.9万ドル</td><td class="num"><strong>▲47.7%</strong></td></tr>
+<tr class="total"><td>現金・同等物・短期投資 合計</td><td class="num"><strong>9億5,981.3万ドル</strong></td><td class="num">7億573.9万ドル</td><td class="num">+36.0%</td></tr>
+<tr><td>総資産</td><td class="num">9億7,716.7万ドル</td><td class="num">7億1,572.9万ドル</td><td class="num">+36.5%</td></tr>
+<tr class="total"><td>総負債</td><td class="num"><strong>3億8,856.7万ドル</strong></td><td class="num">7,666.7万ドル</td><td class="num"><strong>+406.8%</strong></td></tr>
+<tr><td>うち転換社債（計上額）</td><td class="num">2億5,065.6万ドル</td><td class="num">―</td><td class="num">新規</td></tr>
+<tr class="total"><td>株主資本</td><td class="num">5億8,860.0万ドル</td><td class="num">6億3,906.2万ドル</td><td class="num"><strong>▲7.9%</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※増減率は編集部計算。現金・同等物・短期投資の合計は、決算リリースが「約9億6,000万ドル」「約7億600万ドル」と記載しているものです。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>現金等は9か月で2億5,407.4万ドル増えましたが、株主資本は5,046.2万ドル減っています</strong>（いずれも編集部計算）。</p>
+<p style="margin:12px 0 0;">理由は2つです。<strong>総負債が3億1,190万ドル増えた</strong>こと（転換社債2億5,065.6万ドルを含む）と、<strong>9か月の純損失4億6,953.3万ドル</strong>です。</p>
+<p style="margin:12px 0 0;">会社は2026年9月に、普通株式と転換シニア社債の<strong>同時公募</strong>を完了し、2つ合わせて<strong>総額約5億7,500万ドル</strong>を調達したと記載しています（純手取りは約5億5,000万ドルと説明会で言及）。</p>
+</div>
+
+<h3>短期投資を現金に移している</h3>
+
+<p>内訳を見ると、短期投資が5億3,992.9万ドルから2億8,220.4万ドルへ<strong>▲47.7%</strong>減り、現金・現金同等物が1億6,581.0万ドルから6億7,760.9万ドルへ<strong>+308.7%</strong>増えています（いずれも編集部計算）。</p>
+
+<p>合計では+36.0%の増加です。<strong>内訳の構成が大きく変わっているため、「現金が約4倍になった」という見方は正確ではありません。</strong>決算リリースは合計額（約9億6,000万ドル）で記載しています。</p>
+
+<h2 class="chapter" id="c6"><span class="num">⑥</span>転換社債の条件が決算リリースに記載されていない</h2>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>転換社債の計上額は2億5,065.6万ドルですが、クーポン（利率）、満期、転換価格、転換レートは決算リリースに記載されていません。</strong>また株式公募と転換社債の調達額の内訳（約5億7,500万ドルの配分）も記載されていません。</p>
+<p style="margin:12px 0 0;">リリースはForm 10-Qおよび目論見書補遺（424B5）を参照していますが、<strong>本記事ではこれらを確認していません。</strong></p>
+</div>
+
+<p>本シリーズでは希薄化証券の条件を繰り返し扱ってきました。開示水準を並べます。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>証券</th><th>決算リリースでの条件開示</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/bridgebio-bbio-q3.html">BridgeBio（BBIO）</a></td><td>シリーズA転換優先株</td><td>配当率7.00%、転換価格137.79ドル（5年目以降153.10ドル）、永久資本、償還請求権なし ― <strong>すべて開示</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/accuray-aray.html">Accuray（ARAY）</a></td><td>シリーズA転換優先株</td><td>5,500万ドル、配当8%（額面に積み増し可）、潜在希薄化約92% ― 開示</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/abvc-biopharma-abvc-q3.html">ABVC BioPharma（ABVC）</a></td><td>OID付転換社債</td><td>元本410万6,060ドル、現金収入338万7,500ドル、純収入221万6,927ドル、満期2027年6月30日、延長時は元本5%増 ― 開示</td></tr>
+<tr class="total"><td>Viking（VKTX）</td><td>転換シニア社債</td><td><strong>計上額2億5,065.6万ドルのみ。利率・満期・転換価格は記載なし</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout">
+<p style="margin:0;"><strong>転換社債は、転換されるまで株式数に現れません。</strong>③章で見たとおり、VKTXの加重平均株式数の増加は+5.1%にとどまっています。<strong>転換価格が分からなければ、どの株価水準から希薄化が始まるのかも分かりません。</strong></p>
+<p style="margin:12px 0 0;"><a href="https://marketsupporter-ai.com/reports/ligand-lgnd.html">Ligand（LGND）</a>の記事では、コールスプレッドによって希薄化の開始価格が2030年債で約294ドル、2031年債で約524ドルに引き上げられていることを扱いました。<strong>同じ「転換社債」でも、条件が開示されているかどうかで分析できる範囲が変わります。</strong></p>
+</div>
+
+<h2 class="chapter" id="c7"><span class="num">⑦</span>VK2735の開発ステージ ― 第3相が4本、維持試験、アミリン</h2>
+
+<p>創薬型で最も重要な情報は、臨床試験がどの段階にあり、次のデータがいつ出るかです。会社の開示を整理します。</p>
+
+<h3>VK2735 皮下投与 ― VANQUISHプログラム（第3相）</h3>
+
+<ul>
+<li><strong>VANQUISH-1</strong>（肥満）と<strong>VANQUISH-2</strong>（肥満＋2型糖尿病）はいずれも<strong>完全登録済み</strong>で、計画どおり進行中</li>
+<li>投与量：週1回 7.5mg／12.5mg／17.5mg vs プラセボ、期間<strong>78週</strong></li>
+<li>最初の患者が<strong>2027年初頭</strong>に延長期間へ入る見込み。<strong>隔週投与および月1回投与のコホート</strong>を計画</li>
+</ul>
+
+<h3>VK2735 経口投与 ― SUNRISEプログラム（第3相）</h3>
+
+<ul>
+<li><strong>2026年10月に開始。</strong>1日1回経口投与の2試験（<strong>SUNRISE-1</strong>、<strong>SUNRISE-2</strong>）、期間<strong>68週</strong></li>
+<li>投与量：27.5mg／35mg／55mg vs プラセボ</li>
+<li>会社は、承認されれば<strong>初の経口デュアルGLP-1／GIP作動薬</strong>になると述べている</li>
+</ul>
+
+<h3>維持試験</h3>
+
+<ul>
+<li><strong>Part 1（皮下投与）</strong>：第3四半期に<strong>良好な結果</strong>を報告</li>
+<li><strong>Part 2（経口投与および追加の皮下投与レジメン）</strong>：2026年10月に開始、<strong>結果は2027年</strong>見込み</li>
+</ul>
+
+<h3>VK3019（アミリン作動薬）</h3>
+
+<ul>
+<li>第1相<strong>単回漸増投与</strong>試験は<strong>2026年末まで</strong>に完了見込み</li>
+<li><strong>多回漸増投与</strong>試験は<strong>2027年第1四半期</strong>に計画</li>
+</ul>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>VK2735、VK3019はいずれも承認前の候補薬です。</strong>第3相試験が完全登録されたことや、維持試験の良好な結果は、承認を保証するものではありません。「初の経口デュアルGLP-1／GIP作動薬になる」という記述は会社の見方であり、承認を前提としたものではありません。<strong>本記事は試験の成否や承認の可否について、いかなる見解も示していません。</strong></p>
+</div>
+
+<h3>提携についての発言</h3>
+
+<p>決算説明会で、CEOは<strong>「社内パイプラインに注力することを選好する」</strong>と述べ、外部の機会は認識しているとしつつ、<strong>取引の発表はありませんでした。</strong></p>
+
+<div class="crosslink">
+<strong>提携の扱い ― シリーズの比較：</strong><a href="https://marketsupporter-ai.com/reports/recursion-rxrx-q3.html">Recursion（RXRX）</a>は提携を軸とし、累計受領額の約67.3%がSanofiとRoche系から来ていました。<a href="https://marketsupporter-ai.com/reports/absci-absi-q3.html">Absci（ABSI）</a>は逆方向で、提携から離れ自社所有＋直販へ向かい、提携・事業開発は説明会で議論されませんでした。<strong>VKTXは提携を選ばず、自己資金で第3相4本を進めています。</strong>だから④章の現金消費と⑤章の調達が、この会社の中心的な論点になります。
+</div>
+
+<h2 class="chapter" id="c8"><span class="num">⑧</span>株価とシリーズ21社の整理</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>時点</th><th class="num">株価</th><th class="num">変動</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>2026年10月28日 通常取引</td><td class="num">25.36ドル</td><td class="num">+1.89%</td></tr>
+<tr><td>同日 引け後に決算発表</td><td class="num">―</td><td class="num">―</td></tr>
+<tr class="total"><td>同日 時間外取引</td><td class="num">24.653ドル</td><td class="num"><strong>▲2.79%</strong></td></tr>
+<tr><td>52週レンジ</td><td class="num">23.82〜43.15ドル</td><td class="num">―</td></tr>
+<tr><td>52週高値からの下落率</td><td class="num">―</td><td class="num"><strong>約▲41.2%</strong>（編集部計算）</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※株価情報サイト掲載値。<strong>決算発表翌営業日以降の日次終値は取得できなかったため、本記事では時間外取引の変動までを記載しています。</strong></p>
+
+<p>加重平均株式数118,050千株と10月28日の終値25.36ドルから単純計算すると、時価総額は<strong>約29億9,375万ドル</strong>です（編集部試算）。現金等9億5,981.3万ドルは<strong>約32.1%</strong>にあたります（編集部試算）。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>この時価総額は概算です。</strong>2026年9月の株式公募により、四半期末の発行済株式数は加重平均株式数を上回ると考えられますが、発行済株式数は決算リリースに記載がありません。<strong>本記事は株価水準について、いかなる見解も示していません。</strong></p>
+</div>
+
+<h3>現金等÷時価総額 ― シリーズの比較</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">現金等 ÷ 時価総額</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/fortress-biotech-fbio-q3.html">Fortress（FBIO）</a></td><td class="num">約229.3%（連結）／約171.9%（親会社ベース）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/innoviva-inva.html">Innoviva（INVA）</a></td><td class="num">約42.8%</td></tr>
+<tr class="total"><td>Viking（VKTX）</td><td class="num"><strong>約32.1%</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/roivant-roiv-q2.html">Roivant（ROIV）</a></td><td class="num">約14.7%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/bridgebio-bbio-q3.html">BridgeBio（BBIO）</a></td><td class="num">約10.1%</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※いずれも編集部計算または編集部試算。各社で現金等の定義と時点が異なります。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>決算の見え方</th><th class="num">発表後の株価</th></tr>
+</thead>
+<tbody>
+<tr><td>Butterfly Network（BFLY）</td><td>売上+52%、粗利率改善</td><td class="num">翌日▲3.84%、翌々日場中▲9.8%</td></tr>
+<tr><td>Repligen（RGEN）</td><td>GAAP営業損失（減損4,124.2万ドル）</td><td class="num">+4.5%</td></tr>
+<tr><td>Accuray（ARAY）</td><td>純利益黒字（債務消滅益）</td><td class="num">株式併合で比較不可</td></tr>
+<tr><td>RoyaltyPharma（RPRX）</td><td>ガイダンス引き上げ</td><td class="num">下落</td></tr>
+<tr><td>Ligand（LGND）</td><td>ロイヤルティ+51%</td><td class="num">ほぼ変わらず</td></tr>
+<tr><td>Innoviva（INVA）</td><td>営業利益+21.9%、EPSは予想を1.55ドル下回る</td><td class="num">52週安値</td></tr>
+<tr><td>Schrödinger（SDGR）</td><td>純損失拡大</td><td class="num">1年来高値圏</td></tr>
+<tr><td>Recursion（RXRX）</td><td>決算＋第2相データ</td><td class="num">+3.1%→増資価格近辺</td></tr>
+<tr><td>Absci（ABSI）</td><td>純損失16%拡大、EPSは改善</td><td class="num">―</td></tr>
+<tr><td>Roivant（ROIV）</td><td>売上が約22.4倍</td><td class="num">1週間後は発表前と同水準</td></tr>
+<tr><td>BridgeBio（BBIO）</td><td>営業損失が一回限り要因で縮小</td><td class="num">+5.96%</td></tr>
+<tr><td>Fortress（FBIO）</td><td>9か月EPS+2.94ドル、四半期は予想下振れ</td><td class="num">連続データ取得できず</td></tr>
+<tr><td>PureTech（PRTC）</td><td>半期で黒字転換（非現金の評価益）</td><td class="num">連続データ取得できず</td></tr>
+<tr><td>Collegium（COLL）</td><td>営業利益▲53.7%、ガイダンス据え置き</td><td class="num">+6.29%（前四半期は▲18.55%）</td></tr>
+<tr><td>Harrow（HROW）</td><td>調整後EBITDAガイダンス半減、臨床試験は主要評価項目未達</td><td class="num">+10.52%</td></tr>
+<tr><td>Aytu（AYTU）</td><td>営業損失2.61倍、同時に買収合意</td><td class="num">+46.15%（買収価格への接近）</td></tr>
+<tr><td>Biofrontera（BFRI）</td><td>売上+29.8%、継続企業の前提に重要な疑義</td><td class="num">連続データ取得できず</td></tr>
+<tr><td>Daré（DARE）</td><td>営業損失15.8%改善（助成金相殺）</td><td class="num">▲11.13%（52週安値のすぐ上）</td></tr>
+<tr><td>ABVC BioPharma（ABVC）</td><td>売上ゼロ、四半期EPSは+0.04ドル</td><td class="num">連続データ取得できず</td></tr>
+<tr><td>InMed（INM）</td><td>株主資本がマイナスへ、現金は11月中旬まで</td><td class="num">連続データ取得できず</td></tr>
+<tr class="total"><td>Viking（VKTX）</td><td><strong>純損失101.8%拡大、EPSは予想を0.49ドル（約46%）下回る</strong></td><td class="num"><strong>時間外▲2.79%</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<p>21社の決算を並べても、<strong>決算の内容と株価の方向に一貫した関係は見当たりません。</strong>本記事は株価の方向について見解を示すものではありません。</p>
+
+<div class="watch">
+  <h2>WHAT TO WATCH</h2>
+  <p class="sub">Viking Therapeutics（VKTX）について、今後の開示で確認したい6点</p>
+  <ol>
+    <li><strong>四半期の現金消費</strong>。会社は約1億ドルを目安としていますが、第3四半期の営業費用は1億8,711.2万ドルでした（差は営業費用の約46.6%／編集部計算）。<strong>現金等9億5,981.3万ドルを会社の目安で割ると約9.6四半期分</strong>（編集部試算）。第3相4本の進行で消費ペースが変わる可能性があります。</li>
+    <li><strong>転換社債の条件</strong>。計上額2億5,065.6万ドルに対し、<strong>利率・満期・転換価格は決算リリースに記載がありません。</strong>Form 10-Qおよび目論見書補遺（424B5）で確認する必要があります。転換価格が分からなければ、どの株価水準から希薄化が始まるかも分かりません。</li>
+    <li><strong>VANQUISH-1／-2の延長期間</strong>。最初の患者が2027年初頭に入る見込みで、<strong>隔週投与と月1回投与のコホート</strong>が計画されています。投与頻度を下げられるかどうかは、この分野の競争上の論点です。承認を前提とした判断はできません。</li>
+    <li><strong>SUNRISE-1／-2（経口、第3相）</strong>。2026年10月開始、68週。会社は承認されれば初の経口デュアルGLP-1／GIP作動薬になると述べていますが、<strong>試験の成否と承認の可否はいずれも不確実です。</strong></li>
+    <li><strong>維持試験Part 2とVK3019</strong>。Part 2（経口および追加の皮下レジメン）の結果は2027年見込み。VK3019（アミリン）の第1相単回漸増は2026年末までに完了見込み、多回漸増は2027年第1四半期に計画されています。</li>
+    <li><strong>提携の有無</strong>。CEOは「社内パイプラインに注力することを選好する」と述べ、取引は発表されていません。<strong>第3相4本を自己資金で進める方針が続くか、資金調達の形が変わるかが、希薄化と現金の両方に影響します。</strong></li>
+  </ol>
+</div>
+
+<div class="disclaimer">
+<h3>免責事項</h3>
+<p style="margin:0 0 10px;">本記事は情報提供を目的としたものであり、特定の金融商品の売買を推奨するものではありません。投資判断はご自身の責任で行ってください。</p>
+<p style="margin:0 0 10px;">本記事の数値は2026年11月29日時点で確認できた公開情報に基づきます。財務数値は2026年9月30日に終了した3か月間および9か月間、ならびに同日時点の貸借対照表のものです。株価は株価情報サイトの掲載値で、2026年10月28日時点のものです。株価は日々変動します。貸借対照表は2026年9月30日時点であり、株価の時点とは異なります。<strong>決算発表翌営業日以降の日次終値は取得できなかったため、本記事では時間外取引の変動までを記載しています。</strong></p>
+<p style="margin:0 0 10px;">「編集部計算」「編集部試算」と記した数値は、公表値をもとに編集部が算出した推計値です。増減率、前年同期の株式数で計算した1株当たり損失、営業費用と現金消費の差、キャッシュランウェイの四半期数、時価総額および現金等との比率はいずれも編集部計算または編集部試算であり、会社が開示した指標ではありません。<strong>時価総額は、発行済株式数の記載がないため加重平均株式数118,050千株を用いた概算です。</strong>2026年9月の株式公募により四半期末の発行済株式数は加重平均を上回ると考えられます。キャッシュランウェイの計算は会社が示した目安（四半期約1億ドル）を用いた単純計算で、臨床試験の進行や製造費用の変動を考慮していません。他社との比較に用いた数値には、各社の決算リリース記載の増減率から逆算した推計値を含みます。</p>
+<p style="margin:0 0 10px;">転換社債については、計上額のみが決算リリースに記載されており、<strong>利率、満期、転換価格、転換レート、および株式公募との調達額の内訳は確認できませんでした。</strong>Form 10-Qおよび目論見書補遺（424B5）は参照していません。市場予想は第三者データ提供会社によるもので、原データは確認していません。決算説明会からの引用は第三者が作成したトランスクリプトに基づく要旨の日本語訳であり、発言の正確性は会社の提出書類または音声で確認する必要があります。</p>
+<p style="margin:0;">VK2735（皮下投与・経口投与）、VK3019はいずれも承認前の候補薬です。第3相試験の完全登録、維持試験Part 1の良好な結果、「初の経口デュアルGLP-1／GIP作動薬になる」という会社の記述は、いずれも承認を保証するものではありません。本記事は試験の成否、承認の可否、発売時期について、いかなる見解も示していません。臨床試験の結果は後期試験や実臨床で再現されない場合があります。「記載がない」「確認できなかった」という表現は確認できた資料の範囲における記載であり、開示の不存在を断定するものではありません。</p>
+</div>
+
+<div class="src">
+<h3>主な参照資料</h3>
+<ul>
+<li>Viking Therapeutics, Inc.「Viking Therapeutics Reports Third Quarter 2026 Financial Results and Provides Corporate Update」（2026年10月28日）<a href="https://www.stocktitan.net/news/VKTX/viking-therapeutics-reports-third-quarter-2026-financial-results-and-w044r3vjovrm.html">stocktitan.net</a>／<a href="https://www.nasdaq.com/press-release/viking-therapeutics-reports-third-quarter-2026-financial-results-and-provides">nasdaq.com</a></li>
+<li>Viking Therapeutics（VKTX）2026年第3四半期 決算説明会トランスクリプトおよび市場予想との比較（第三者作成）<a href="https://www.investing.com/news/transcripts/earnings-call-transcript-viking-therapeutics-q3-2026-loss-widens-on-higher-rd-93CH-4981005">investing.com</a></li>
+<li>株価データ <a href="https://www.tradingview.com/news/tradingview:81899cb212617:0-viking-therapeutics-reports-q3-2026-results-960-million-in-cash/">tradingview.com</a></li>
+</ul>
+</div>
+
+<div class="crosslink" style="margin-top:36px;">
+<strong>シリーズ記事：</strong><a href="https://marketsupporter-ai.com/reports/us-pharma-biotech-earnings-guide.html">入口記事：なぜ米国の製薬・バイオ株は、決算1本で株価が倍にも半分にもなるのか</a>／<a href="https://marketsupporter-ai.com/reports/inmed-inm-q1.html">⑳InMed（INM）― 会社が「現金は11月中旬まで」と書いた決算</a>／<a href="https://marketsupporter-ai.com/reports/abvc-biopharma-abvc-q3.html">⑲ABVC BioPharma（ABVC）― 売上ゼロ、前年の売上は取り消された</a>／<a href="https://marketsupporter-ai.com/reports/recursion-rxrx-q3.html">⑧Recursion（RXRX）― ランウェイを延ばしたのは事業ではない</a>
+</div>
+
+</div>
+</body>
+</html>
