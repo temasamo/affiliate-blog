@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intellia Therapeutics（NTLA）2026年Q3決算分析｜R&Dが減ってG&Aが増えた決算</title>
+<meta name="description" content="Intellia Therapeutics（NASDAQ:NTLA）2026年第3四半期決算を一次資料から分析。研究開発費▲12.0%、一般管理費+51.2%、純損失25.8%拡大でEPSは改善。「最大4億ドル」のうち入った7,500万ドルと、PDUFA目標日2027年3月10日を検証します。">
+<style>
+:root{
+  --accent:#4f46e5;
+  --accent-dark:#3730a3;
+  --accent-mid:#818cf8;
+  --accent-light:#eef2ff;
+  --ink:#1a1a1a;
+  --sub:#555;
+  --line:#e5e5e5;
+  --bg:#ffffff;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.9;
+  font-size:16px;
+  -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px 80px;}
+header.hero{
+  background:linear-gradient(135deg,var(--accent-dark) 0%,var(--accent) 55%,var(--accent-mid) 100%);
+  color:#fff;
+  padding:56px 20px 48px;
+}
+header.hero .inner{max-width:780px;margin:0 auto;}
+.eyebrow{
+  display:inline-block;
+  background:rgba(255,255,255,.2);
+  border:1px solid rgba(255,255,255,.5);
+  border-radius:999px;
+  padding:5px 14px;
+  font-size:12px;
+  letter-spacing:.08em;
+  margin-bottom:18px;
+}
+header.hero h1{
+  font-size:28px;
+  line-height:1.5;
+  margin:0 0 16px;
+  font-weight:700;
+}
+header.hero .lede{
+  font-size:15px;
+  line-height:1.85;
+  margin:0;
+  color:rgba(255,255,255,.95);
+}
+header.hero .meta{
+  margin-top:22px;
+  font-size:13px;
+  color:rgba(255,255,255,.85);
+  border-top:1px solid rgba(255,255,255,.3);
+  padding-top:14px;
+}
+.model-tag{
+  display:inline-block;
+  background:#fff;
+  color:var(--accent-dark);
+  font-size:12px;
+  font-weight:700;
+  border-radius:4px;
+  padding:3px 10px;
+  margin-right:8px;
+}
+.toc{
+  background:var(--accent-light);
+  border:1px solid #c7d2fe;
+  border-radius:10px;
+  padding:22px 24px;
+  margin:36px 0 44px;
+}
+.toc h2{
+  font-size:14px;
+  margin:0 0 12px;
+  color:var(--accent-dark);
+  letter-spacing:.06em;
+}
+.toc ol{margin:0;padding-left:1.3em;font-size:14.5px;}
+.toc li{margin-bottom:7px;}
+.toc a{color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(79,70,229,.35);}
+.toc a:hover{color:var(--accent-dark);}
+h2.chapter{
+  font-size:21px;
+  line-height:1.55;
+  margin:56px 0 20px;
+  padding-bottom:12px;
+  border-bottom:2px solid var(--accent);
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+}
+h2.chapter .num{
+  flex:0 0 auto;
+  background:var(--accent);
+  color:#fff;
+  font-size:13px;
+  border-radius:5px;
+  padding:3px 9px;
+  margin-top:5px;
+  font-weight:700;
+}
+h3{
+  font-size:17px;
+  margin:34px 0 14px;
+  padding-left:12px;
+  border-left:4px solid var(--accent-mid);
+  line-height:1.6;
+}
+p{margin:0 0 18px;}
+ul,ol{margin:0 0 18px;padding-left:1.4em;}
+li{margin-bottom:8px;}
+.callout{
+  background:var(--accent-light);
+  border-left:4px solid var(--accent);
+  border-radius:0 8px 8px 0;
+  padding:18px 20px;
+  margin:26px 0;
+  font-size:15px;
+}
+.callout.warn{
+  background:#fffbeb;
+  border-left-color:#d97706;
+}
+.callout strong{color:var(--accent-dark);}
+.callout.warn strong{color:#b45309;}
+.quote{
+  border-left:3px solid var(--line);
+  padding:4px 0 4px 18px;
+  margin:24px 0;
+  color:var(--sub);
+  font-size:15px;
+}
+.kpi-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:12px;
+  margin:28px 0;
+}
+.kpi{
+  border:1px solid var(--line);
+  border-radius:9px;
+  padding:16px 14px;
+  background:#fafafa;
+}
+.kpi .label{font-size:12px;color:var(--sub);display:block;margin-bottom:6px;line-height:1.5;}
+.kpi .value{font-size:21px;font-weight:700;color:var(--accent-dark);display:block;line-height:1.3;}
+.kpi .note{font-size:11.5px;color:var(--sub);display:block;margin-top:5px;line-height:1.5;}
+.table-scroll{overflow-x:auto;margin:26px 0;-webkit-overflow-scrolling:touch;}
+table{
+  border-collapse:collapse;
+  width:100%;
+  min-width:560px;
+  font-size:14px;
+}
+th,td{
+  border:1px solid var(--line);
+  padding:10px 12px;
+  text-align:left;
+  vertical-align:top;
+}
+th{background:var(--accent-light);font-weight:700;color:var(--accent-dark);}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;}
+tr.total td{background:#fafafa;font-weight:700;}
+.tnote{font-size:13px;color:var(--sub);margin:-14px 0 24px;}
+.flow{margin:28px 0;}
+.flow-step{
+  display:flex;
+  gap:14px;
+  align-items:flex-start;
+  margin-bottom:16px;
+}
+.flow-step .circle{
+  flex:0 0 auto;
+  width:30px;height:30px;
+  border-radius:50%;
+  background:var(--accent);
+  color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:14px;font-weight:700;
+  margin-top:2px;
+}
+.flow-step .body{flex:1 1 auto;font-size:15px;line-height:1.8;}
+.crosslink{
+  background:#f7f7f8;
+  border:1px solid var(--line);
+  border-radius:8px;
+  padding:14px 18px;
+  margin:24px 0;
+  font-size:14px;
+  color:var(--sub);
+}
+.crosslink strong{color:var(--ink);}
+.crosslink a{color:var(--accent-dark);}
+.watch{
+  background:#141032;
+  color:#f3f3f3;
+  border-radius:12px;
+  padding:32px 28px;
+  margin:56px 0 36px;
+}
+.watch h2{
+  font-size:19px;
+  margin:0 0 8px;
+  color:#fff;
+  letter-spacing:.04em;
+}
+.watch .sub{font-size:13px;color:#b4b0d4;margin:0 0 22px;}
+.watch ol{
+  list-style:none;
+  counter-reset:w;
+  margin:0;padding:0;
+}
+.watch li{
+  counter-increment:w;
+  position:relative;
+  padding-left:38px;
+  margin-bottom:18px;
+  font-size:14.5px;
+  line-height:1.8;
+}
+.watch li::before{
+  content:counter(w);
+  position:absolute;left:0;top:2px;
+  width:25px;height:25px;
+  border-radius:50%;
+  background:var(--accent-mid);
+  color:#141032;
+  font-weight:700;font-size:13px;
+  display:flex;align-items:center;justify-content:center;
+}
+.watch li strong{color:#c7d2fe;}
+.disclaimer{
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:#fafafa;
+  padding:20px 22px;
+  font-size:13px;
+  color:var(--sub);
+  line-height:1.85;
+  margin:40px 0 28px;
+}
+.disclaimer h3{
+  font-size:14px;
+  margin:0 0 10px;
+  padding:0;
+  border:none;
+  color:var(--ink);
+}
+.src{
+  font-size:13px;
+  color:var(--sub);
+  line-height:1.9;
+}
+.src h3{
+  font-size:14px;
+  margin:36px 0 12px;
+  padding:0;
+  border:none;
+  color:var(--ink);
+}
+.src ul{padding-left:1.2em;margin:0;}
+.src li{margin-bottom:6px;}
+.src a{color:var(--accent-dark);}
+@media (max-width:600px){
+  body{font-size:15.5px;}
+  header.hero{padding:40px 18px 36px;}
+  header.hero h1{font-size:22px;}
+  .wrap{padding:0 16px 60px;}
+  h2.chapter{font-size:18.5px;}
+  h3{font-size:16px;}
+  .watch{padding:26px 20px;border-radius:10px;}
+  .kpi .value{font-size:19px;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="inner">
+    <span class="eyebrow">米国製薬・バイオ決算シリーズ ㉒</span>
+    <h1>研究開発費が減って、一般管理費が51.2%増えた。この損益計算書は「開発」ではなく「発売準備」を映している</h1>
+    <p class="lede">Intellia Therapeutics（NASDAQ:NTLA）2026年第3四半期決算。研究開発費は<strong>▲12.0%</strong>、一般管理費は<strong>+51.2%</strong>でした。前日のVikingはR&Dが+85.4%でした。<strong>同じ創薬型で、損益計算書の形が正反対です。</strong>理由はlonvo-zのBLAが受理され、PDUFA目標日が2027年3月10日に設定されたことにあります。</p>
+    <p class="meta"><span class="model-tag">創薬型</span>公開日：2026年11月30日／決算発表：2026年11月5日</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+<nav class="toc">
+  <h2>目次</h2>
+  <ol>
+    <li><a href="#c1">売上はある。ただし営業費用の約5.5%で、全額が提携収益</a></li>
+    <li><a href="#c2">R&amp;Dが減ってG&amp;Aが増えた ― シリーズ初の「発売準備」の損益計算書</a></li>
+    <li><a href="#c3">純損失25.8%拡大、EPSは改善 ― 分母で符号が逆転した6例目</a></li>
+    <li><a href="#c4">「最大4億ドル」のうち、入ったのは7,500万ドル</a></li>
+    <li><a href="#c5">現金はほぼ横ばい、株主資本は▲8.7% ― 2日連続で同じ構造</a></li>
+    <li><a href="#c6">営業外損益の反転の約90.3%が、1行で説明できる</a></li>
+    <li><a href="#c7">PDUFA目標日2027年3月10日と、nex-zのHLA</a></li>
+    <li><a href="#c8">株価と「予想」 ― 予想値が提供元で違う</a></li>
+  </ol>
+</nav>
+
+<p>創薬型の2社目は<strong>Intellia Therapeutics（NASDAQ:NTLA）</strong>。CRISPR/Cas9によるゲノム編集を基盤とし、主力候補薬は<strong>lonvo-z（lonvoguran ziclumeran、遺伝性血管性浮腫＝HAE）</strong>と<strong>nex-z（nexiguran ziclumeran、トランスサイレチンアミロイドーシス＝ATTR）</strong>です。旧名はそれぞれNTLA-2002、NTLA-2001でした。</p>
+
+<p>前日の<a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking Therapeutics</a>は売上ゼロ、R&amp;D+85.4%、第3相を4本走らせている会社でした。<strong>NTLAは売上があり、R&amp;Dが減り、1本の候補薬が承認審査に入っています。</strong>同じ「創薬型」の中での差がこの記事の主題です。</p>
+
+<h2 class="chapter" id="c1"><span class="num">①</span>売上はある。ただし営業費用の約5.5%で、全額が提携収益</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年Q3</th><th class="num">2025年Q3</th><th class="num">2026年9か月</th><th class="num">2025年9か月</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>提携収益</td><td class="num"><strong>716.3万ドル</strong></td><td class="num">1,378.2万ドル</td><td class="num">2,987.0万ドル</td><td class="num">4,465.4万ドル</td></tr>
+<tr><td>研究開発費</td><td class="num">8,334.6万ドル</td><td class="num">9,474.7万ドル</td><td class="num">2億4,667.8万ドル</td><td class="num">3億20.9万ドル</td></tr>
+<tr><td>一般管理費</td><td class="num">4,614.2万ドル</td><td class="num">3,051.2万ドル</td><td class="num">1億1,880.9万ドル</td><td class="num">8,672.5万ドル</td></tr>
+<tr class="total"><td>営業費用 合計</td><td class="num">1億2,948.8万ドル</td><td class="num">1億2,525.9万ドル</td><td class="num">3億6,548.7万ドル</td><td class="num">3億8,693.4万ドル</td></tr>
+<tr class="total"><td>営業損失</td><td class="num">▲1億2,232.5万ドル</td><td class="num">▲1億1,147.7万ドル</td><td class="num">▲3億3,561.7万ドル</td><td class="num">▲3億4,228.0万ドル</td></tr>
+<tr><td>受取利息・その他（純額）</td><td class="num">583.7万ドル</td><td class="num">671.4万ドル</td><td class="num">1,683.9万ドル</td><td class="num">2,271.9万ドル</td></tr>
+<tr><td>支払利息</td><td class="num">▲61.1万ドル</td><td class="num">―</td><td class="num">▲61.1万ドル</td><td class="num">―</td></tr>
+<tr><td>投資の公正価値変動（純額）</td><td class="num">▲1,038.6万ドル</td><td class="num">343.9万ドル</td><td class="num">▲1,096.1万ドル</td><td class="num">265.3万ドル</td></tr>
+<tr><td>営業外損益 合計</td><td class="num">▲516.0万ドル</td><td class="num">1,015.3万ドル</td><td class="num">526.7万ドル</td><td class="num">2,537.2万ドル</td></tr>
+<tr class="total"><td>純損失</td><td class="num"><strong>▲1億2,748.5万ドル</strong></td><td class="num">▲1億132.4万ドル</td><td class="num"><strong>▲3億3,035.0万ドル</strong></td><td class="num">▲3億1,690.8万ドル</td></tr>
+<tr><td>1株当たり損失（基本・希薄化後）</td><td class="num">▲0.91ドル</td><td class="num">▲0.92ドル</td><td class="num">▲2.53ドル</td><td class="num">▲2.99ドル</td></tr>
+<tr><td>加重平均株式数</td><td class="num">140,186千株</td><td class="num">110,188千株</td><td class="num">130,802千株</td><td class="num">105,841千株</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※決算リリース記載値。表記は千ドル単位の原数値を万ドル単位に換算したものです。</p>
+
+<p>主な増減率です（いずれも編集部計算）。</p>
+
+<ul>
+<li>提携収益：第3四半期<strong>▲48.0%</strong>、9か月▲33.1%</li>
+<li>研究開発費：第3四半期<strong>▲12.0%</strong>、9か月▲17.8%</li>
+<li>一般管理費：第3四半期<strong>+51.2%</strong>、9か月+37.0%</li>
+<li>営業費用合計：第3四半期+3.4%、9か月▲5.5%</li>
+<li>純損失：第3四半期<strong>25.8%拡大</strong>、9か月4.2%拡大</li>
+</ul>
+
+<div class="callout">
+<p style="margin:0;"><strong>売上はあります。ただし営業費用1億2,948.8万ドルに対して716.3万ドル ― 約5.5%です</strong>（編集部計算）。そして会社の表記は「提携収益（collaboration revenue）」で、製品売上ではありません。減少の主因はRegeneronからの収益減少と説明されています。</p>
+<p style="margin:12px 0 0;">本シリーズの「売上÷営業費用」を並べます。</p>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">売上÷営業費用</th><th>売上の中身</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/abvc-biopharma-abvc-q3.html">ABVC BioPharma（ABVC）</a></td><td class="num">0%</td><td>なし（前年同期は取り消し）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td class="num">0%</td><td>なし</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/relay-rlay.html">Relay（RLAY）</a></td><td class="num">約0.4%</td><td>提携</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/absci-absi-q3.html">Absci（ABSI）</a></td><td class="num">約0.9%</td><td>提携</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/dare-bioscience-dare-q3.html">Daré（DARE）</a></td><td class="num">約1.6%</td><td>製品・ライセンス</td></tr>
+<tr class="total"><td>Intellia（NTLA）</td><td class="num"><strong>約5.5%</strong></td><td><strong>提携（全額）</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/puretech-health-prtc-h1.html">PureTech（PRTC）</a></td><td class="num">約6.4%</td><td>ロイヤルティ</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※いずれも編集部計算。期間・会計基準は各社で異なります。</p>
+
+<div class="crosslink">
+<strong>提携収益の集中 ― シリーズの比較：</strong><a href="https://marketsupporter-ai.com/reports/recursion-rxrx-q3.html">Recursion（RXRX）</a>では累計受領額の約67.3%がSanofiとRoche系の2社から来ていました。<strong>NTLAの場合、売上の100%が提携収益で、その減少要因として会社が名前を挙げているのは1社です。</strong>創薬型で「売上がある」ことは、製品が売れていることを意味しません。
+</div>
+
+<h2 class="chapter" id="c2"><span class="num">②</span>R&amp;Dが減ってG&amp;Aが増えた ― シリーズ初の「発売準備」の損益計算書</h2>
+
+<div class="kpi-grid">
+  <div class="kpi">
+    <span class="label">研究開発費（第3四半期）</span>
+    <span class="value">▲12.0%</span>
+    <span class="note">9,474.7万→8,334.6万ドル</span>
+  </div>
+  <div class="kpi">
+    <span class="label">一般管理費（第3四半期）</span>
+    <span class="value">+51.2%</span>
+    <span class="note">3,051.2万→4,614.2万ドル</span>
+  </div>
+  <div class="kpi">
+    <span class="label">営業費用に占めるG&amp;A</span>
+    <span class="value">約35.6%</span>
+    <span class="note">編集部計算</span>
+  </div>
+  <div class="kpi">
+    <span class="label">前日のVKTXのR&amp;D</span>
+    <span class="value">+85.4%</span>
+    <span class="note">同じ創薬型／編集部計算</span>
+  </div>
+</div>
+
+<p>会社は増減の理由を次のように説明しています。</p>
+
+<ul>
+<li><strong>研究開発費の減少</strong>：主としてlonvo-zの外部費用の減少</li>
+<li><strong>一般管理費の増加</strong>：主として商業インフラ構築に関連するコンサルティング費用</li>
+</ul>
+
+<div class="callout">
+<p style="margin:0;"><strong>開発費が減って、管理費が増える。これは「開発が止まった」のではなく、「開発が終盤に入り、売る準備に予算が移った」形です。</strong></p>
+<p style="margin:12px 0 0;">会社はHAE向けのフィールド組織（営業組織）の配置を完了したと記載し、2027年第1四半期の米国発売を計画しています。治療センターと支払者（保険者）との関与を拡大中とも述べています。</p>
+</div>
+
+<h3>「R&amp;Dの行だけでは分からない」4例目</h3>
+
+<p>本シリーズでは直近3社連続で、研究開発費の行が会社の状態を示していないケースを扱いました。NTLAは4例目ですが、理由がまったく違います。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">R&amp;Dの動き</th><th>その理由</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/dare-bioscience-dare-q3.html">Daré（DARE）</a></td><td class="num">計上額が小さい</td><td>助成金による相殺が計上額の約14.7倍</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/abvc-biopharma-abvc-q3.html">ABVC BioPharma（ABVC）</a></td><td class="num">営業費用の約1.5%</td><td>株式報酬が営業費用の約68.2%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/inmed-inm-q1.html">InMed（INM）</a></td><td class="num">▲64.2%</td><td>合併手続き中の活動縮小</td></tr>
+<tr class="total"><td>Intellia（NTLA）</td><td class="num"><strong>▲12.0%</strong></td><td><strong>開発の終盤入りと、予算の発売準備への移行</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>同じ「研究開発費が減った」という1行が、4社で4つの別の意味を持っていました。</strong>縮小、会計上の相殺、手続き中の停滞、そして完成に近づいたこと。<strong>行の数字だけでは区別できません。</strong></p>
+</div>
+
+<h2 class="chapter" id="c3"><span class="num">③</span>純損失25.8%拡大、EPSは改善 ― 分母で符号が逆転した6例目</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年Q3</th><th class="num">2025年Q3</th><th class="num">増減</th></tr>
+</thead>
+<tbody>
+<tr><td>純損失</td><td class="num">▲1億2,748.5万ドル</td><td class="num">▲1億132.4万ドル</td><td class="num"><strong>25.8%拡大</strong></td></tr>
+<tr><td>加重平均株式数</td><td class="num">140,186千株</td><td class="num">110,188千株</td><td class="num"><strong>+27.2%</strong></td></tr>
+<tr class="total"><td>1株当たり損失</td><td class="num">▲0.91ドル</td><td class="num">▲0.92ドル</td><td class="num"><strong>1.1%改善</strong></td></tr>
+<tr><td>前年同期の株式数で計算した場合</td><td class="num">▲1.16ドル（編集部試算）</td><td class="num">―</td><td class="num">0.24ドル悪化</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※増減率および試算は編集部計算。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>前年同期の株式数で計算すると1株当たり損失は▲1.16ドルになります</strong>（編集部試算）。報告値は▲0.91ドルで、差は<strong>約0.25ドル</strong>です。</p>
+<p style="margin:12px 0 0;">つまり、株式数の増加だけで<strong>0.24ドルの悪化が0.01ドルの改善に転じています。符号が逆転しました。</strong></p>
+<p style="margin:12px 0 0;">9か月でも同じです。純損失は4.2%拡大し、1株当たり損失は▲2.99ドルから<strong>▲2.53ドル（15.4%改善）</strong>。前年同期の株式数なら<strong>▲3.12ドル</strong>（編集部試算）です。</p>
+</div>
+
+<h3>前日のVKTXとは正反対</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">純損益の変化</th><th class="num">株式数の変化</th><th>EPSに起きたこと</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/absci-absi-q3.html">Absci（ABSI）</a></td><td class="num">16.0%拡大</td><td class="num">+19.5%</td><td>▲0.20→▲0.19ドル（改善）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/biofrontera-bfri-q3.html">Biofrontera（BFRI）</a></td><td class="num">3.4%縮小</td><td class="num">+41.8%</td><td>改善の約89%が分母</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/dare-bioscience-dare-q3.html">Daré（DARE）</a></td><td class="num">11.4%縮小</td><td class="num">+36.6%</td><td>改善の約67.7%が分母</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/inmed-inm-q1.html">InMed（INM）</a></td><td class="num">35.0%拡大</td><td class="num">+38.3%</td><td>▲0.44→▲0.42ドル（改善）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td class="num">101.8%拡大</td><td class="num"><strong>+5.1%</strong></td><td>悪化の約9.8%しか緩和されず</td></tr>
+<tr class="total"><td>Intellia（NTLA）</td><td class="num">25.8%拡大</td><td class="num"><strong>+27.2%</strong></td><td><strong>符号が逆転（0.24ドル悪化→0.01ドル改善）</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※いずれも編集部計算または編集部試算。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>同じ創薬型で、2日連続で正反対の構造が出ました。</strong>VKTXは株式数がほとんど動かず、損失の悪化がそのままEPSに出ました。NTLAは株式数が+27.2%増え、損失の拡大がEPSの改善に見えています。</p>
+<p style="margin:12px 0 0;">NTLAの株式数が増えた理由は、<strong>2026年4月の公募増資</strong>です。会社は純手取り約1億9,500万ドルと記載しています。<strong>6社で6通りの数字が出ましたが、確認する作業は毎回同じです ― 分母を見ることです。</strong></p>
+</div>
+
+<h2 class="chapter" id="c4"><span class="num">④</span>「最大4億ドル」のうち、入ったのは7,500万ドル</h2>
+
+<p>会社は2026年9月4日、OrbiMedとの<strong>非希薄化型のシニア担保付タームローン枠（最大4億ドル）</strong>を発表しました。構造を分解します。</p>
+
+<div class="flow">
+  <div class="flow-step">
+    <div class="circle">1</div>
+    <div class="body"><strong>7,500万ドル</strong> ― クロージング時に実行済み</div>
+  </div>
+  <div class="flow-step">
+    <div class="circle">2</div>
+    <div class="body"><strong>最大2億2,500万ドル</strong> ― 5つの追加トランシェ。会社の選択で引き出せるが、<strong>主としてlonvo-zの特定のマイルストーン達成が条件</strong></div>
+  </div>
+  <div class="flow-step">
+    <div class="circle">3</div>
+    <div class="body"><strong>1億ドル</strong> ― 5年の契約期間中に<strong>当事者双方の合意</strong>が必要</div>
+  </div>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>「最大4億ドル」のうち、無条件で入ったのは7,500万ドル ― 約18.8%です</strong>（編集部計算）。残りの約81.2%は、マイルストーンの達成または相手方の合意にかかっています。</p>
+<p style="margin:12px 0 0;">本シリーズは「公表された総額」と「実際に受け取った額」の差を繰り返し扱ってきました。</p>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">実現率</th><th>金額の性質</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/recursion-rxrx-q3.html">Recursion（RXRX）</a></td><td class="num">約2.7%</td><td>提携契約の公表総額に対する累計受領額</td></tr>
+<tr class="total"><td>Intellia（NTLA）</td><td class="num"><strong>約18.8%</strong></td><td><strong>融資枠の上限に対する実行額</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/royalty-pharma-rprx.html">RoyaltyPharma（RPRX）</a></td><td class="num">約29.4%</td><td>公表総額に対する前払い部分</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/roivant-roiv-q2.html">Roivant（ROIV）</a></td><td class="num">約42%</td><td>提携契約の公表総額に対する累計受領額</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/fortress-biotech-fbio-q3.html">Fortress（FBIO）</a></td><td class="num">約48.8%以上</td><td>同上</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/dare-bioscience-dare-q3.html">Daré（DARE）</a></td><td class="num">約88.4%</td><td>同上</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※いずれも編集部計算。契約の性質が異なるため、比率を企業の交渉力や優劣として比較することはできません。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>性質はまったく違います。</strong>RXRXやDAREはマイルストーン型の提携契約、NTLAは融資枠です。それでも共通点があります ― <strong>「最大」「総額」という言葉がついた金額は、条件付きの金額だということです。</strong></p>
+</div>
+
+<h3>希薄化型と非希薄化型を、同じ年に順に使った</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>時期</th><th>手段</th><th class="num">金額</th><th>希薄化</th></tr>
+</thead>
+<tbody>
+<tr><td>2026年4月</td><td>公募増資</td><td class="num">純手取り約1億9,500万ドル</td><td><strong>あり</strong>（株式数+27.2%の主因と考えられる）</td></tr>
+<tr><td>2026年9月</td><td>タームローン（OrbiMed）</td><td class="num">実行7,500万ドル／枠は最大4億ドル</td><td><strong>会社は「非希薄化型」と記載</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="crosslink">
+<strong>前日のVKTXとの比較：</strong>VKTXは2026年9月に<strong>普通株式と転換シニア社債を同時に公募</strong>し、総額約5億7,500万ドルを調達しました。転換社債の条件（利率・満期・転換価格）は決算リリースに記載がありませんでした。<strong>NTLAは公募（4月）とタームローン（9月）を順に使い、ローンを「非希薄化型」と明記しています。</strong>ただしNTLAのタームローンについても、<strong>利率・満期・財務制限条項は決算リリースから確認できませんでした。</strong>第3四半期に支払利息61.1万ドルの行が初めて現れていますが、実行日や手数料の処理が不明なため、この数字から利率を逆算することはできません。
+</div>
+
+<h2 class="chapter" id="c5"><span class="num">⑤</span>現金はほぼ横ばい、株主資本は▲8.7% ― 2日連続で同じ構造</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年9月30日</th><th class="num">2025年12月31日</th><th class="num">増減</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>現金・現金同等物・市場性証券</td><td class="num"><strong>6億1,480.7万ドル</strong></td><td class="num">6億513.4万ドル</td><td class="num">+1.6%</td></tr>
+<tr><td>総資産</td><td class="num">9億256.0万ドル</td><td class="num">8億4,212.7万ドル</td><td class="num">+7.2%</td></tr>
+<tr class="total"><td>総負債</td><td class="num"><strong>2億8,947.1万ドル</strong></td><td class="num">1億7,073.3万ドル</td><td class="num"><strong>+69.5%</strong></td></tr>
+<tr class="total"><td>株主資本</td><td class="num">6億1,308.9万ドル</td><td class="num">6億7,139.4万ドル</td><td class="num"><strong>▲8.7%</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※増減率は編集部計算。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>9か月で約1億9,500万ドルの公募増資と7,500万ドルのローン実行があり、現金等は+1.6%です。同じ期間に株主資本は▲8.7%減りました。</strong></p>
+<p style="margin:12px 0 0;">前日のVKTXも同じ形でした。<strong>調達しても株主資本が減る</strong>という構造が、2日連続で出ています。</p>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">現金等の変化</th><th class="num">総負債</th><th class="num">株主資本</th><th>調達の形</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td class="num">+36.0%</td><td class="num">+406.8%</td><td class="num">▲7.9%</td><td>株式＋転換社債（同時）</td></tr>
+<tr class="total"><td>Intellia（NTLA）</td><td class="num">+1.6%</td><td class="num">+69.5%</td><td class="num">▲8.7%</td><td>公募（4月）→ローン（9月）</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>1四半期で現金は1,359.3万ドルしか減っていない</h3>
+
+<p>第2四半期末（2026年6月30日）の現金等は<strong>6億2,840万ドル</strong>でした。第3四半期末は6億1,480.7万ドルで、<strong>減少は1,359.3万ドル</strong>です（編集部計算）。</p>
+
+<p>同じ四半期の純損失は<strong>1億2,748.5万ドル</strong>です。差の主な理由は、同じ四半期にタームローンから7,500万ドルが入ったことと、純損失に含まれる非現金費用（株式報酬や投資の公正価値変動など）だと考えられます。<strong>ただし営業キャッシュフローは決算リリースから確認できませんでした。</strong></p>
+
+<h3>ランウェイの開示が、2日で2通り</h3>
+
+<div class="kpi-grid">
+  <div class="kpi">
+    <span class="label">会社の見通し</span>
+    <span class="value">少なくとも2028年まで</span>
+    <span class="note">lonvo-zの商業収益と将来のローン引き出しを除く</span>
+  </div>
+  <div class="kpi">
+    <span class="label">現金等 ÷ 四半期平均の営業損失</span>
+    <span class="value">約5.5四半期分</span>
+    <span class="note">約1.4年／編集部試算</span>
+  </div>
+  <div class="kpi">
+    <span class="label">前日のVKTX</span>
+    <span class="value">約9.6四半期分</span>
+    <span class="note">会社が示した現金消費で割った値／編集部試算</span>
+  </div>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>VKTXは「四半期約1億ドル」という分母を示しました。NTLAは「少なくとも2028年まで」という答えを示しています。</strong>同じ創薬型で、開示の形が2通りです。</p>
+<p style="margin:12px 0 0;">編集部試算の約5.5四半期は<strong>9か月の営業損失を3で割った四半期平均（1億1,187.2万ドル）</strong>で計算したものです。前日のVKTXの記事で見たとおり、営業費用と現金消費は一致しません（VKTXでは差が営業費用の約46.6%）。<strong>したがってこの約5.5四半期は実際の消費ペースと異なる可能性があります。</strong>2026年9月末から約5.5四半期は2028年初頭にあたり、会社の「少なくとも2028年まで」という見通しと方向は一致しています。</p>
+<p style="margin:12px 0 0;">なお会社の見通しは<strong>lonvo-zの商業収益も、タームローンの残り最大3億2,500万ドルも含んでいません。</strong>本記事は会社の見通しの妥当性について見解を示していません。</p>
+</div>
+
+<h2 class="chapter" id="c6"><span class="num">⑥</span>営業外損益の反転の約90.3%が、1行で説明できる</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年Q3</th><th class="num">2025年Q3</th><th class="num">差</th></tr>
+</thead>
+<tbody>
+<tr><td>受取利息・その他（純額）</td><td class="num">583.7万ドル</td><td class="num">671.4万ドル</td><td class="num">▲87.7万ドル</td></tr>
+<tr><td>支払利息</td><td class="num">▲61.1万ドル</td><td class="num">―</td><td class="num">▲61.1万ドル</td></tr>
+<tr class="total"><td>投資の公正価値変動（純額）</td><td class="num"><strong>▲1,038.6万ドル</strong></td><td class="num">343.9万ドル</td><td class="num"><strong>▲1,382.5万ドル</strong></td></tr>
+<tr class="total"><td>営業外損益 合計</td><td class="num"><strong>▲516.0万ドル</strong></td><td class="num">1,015.3万ドル</td><td class="num"><strong>▲1,531.3万ドル</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※差は編集部計算。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>営業外損益は+1,015.3万ドルから▲516.0万ドルへ、1,531.3万ドル反転しました。そのうち約90.3%が「投資の公正価値変動」1行で説明できます</strong>（編集部計算）。</p>
+</div>
+
+<p>本シリーズでは「一回限りの項目が現れた行」を8社連続で扱いました。NTLAは9社目です。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>現れた行</th><th>性質</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/roivant-roiv-q2.html">Roivant（ROIV）</a></td><td>売上高の中身</td><td>一回限りのマイルストーン</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/bridgebio-bbio-q3.html">BridgeBio（BBIO）</a></td><td>売上高の行</td><td>一回限りのマイルストーン</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/fortress-biotech-fbio-q3.html">Fortress（FBIO）</a></td><td>営業外</td><td>売却益（現金を伴う）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/puretech-health-prtc-h1.html">PureTech（PRTC）</a></td><td>営業外</td><td><strong>評価益</strong>（現金を伴わない）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/collegium-coll-q3.html">Collegium（COLL）</a></td><td>法人税の行</td><td>税務上の一回限り要因</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/harrow-hrow-q3.html">Harrow（HROW）</a></td><td>営業外</td><td>和解益</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/aytu-biopharma-aytu-q1.html">Aytu（AYTU）</a></td><td>比較対象の前年同期</td><td>ワラント評価益</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/biofrontera-bfri-q3.html">Biofrontera（BFRI）</a></td><td>売上高の中身</td><td>前倒し発注（会社が金額を明示）</td></tr>
+<tr class="total"><td>Intellia（NTLA）</td><td>営業外</td><td><strong>評価損</strong>（現金を伴わない）</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>PRTCは営業外の評価益で半期が黒字に転換しました。NTLAは営業外の評価損で営業外が赤字に転じました。同じ性質の行が、逆の方向に効いています。</strong></p>
+<p style="margin:12px 0 0;">9か月で見ると、営業外損益は+526.7万ドルでまだプラスです（前年同期+2,537.2万ドル、▲79.2%／編集部計算）。<strong>四半期ではマイナス、9か月ではプラス。</strong>本シリーズでは四半期と累計で符号が逆になるケースをFBIO・HROW・ABVCで扱いました。NTLAは営業外損益の行で同じことが起きています。</p>
+</div>
+
+<h2 class="chapter" id="c7"><span class="num">⑦</span>PDUFA目標日2027年3月10日と、nex-zのHLA</h2>
+
+<h3>lonvo-z（HAE）― 承認審査に入った</h3>
+
+<div class="flow">
+  <div class="flow-step">
+    <div class="circle">1</div>
+    <div class="body"><strong>2026年9月</strong>：FDAがlonvo-zのBLA（生物製剤承認申請）を受理し、<strong>優先審査</strong>を付与</div>
+  </div>
+  <div class="flow-step">
+    <div class="circle">2</div>
+    <div class="body"><strong>PDUFA目標日：2027年3月10日</strong></div>
+  </div>
+  <div class="flow-step">
+    <div class="circle">3</div>
+    <div class="body">FDAは<strong>現時点で諮問委員会（advisory committee）の開催を予定していない</strong></div>
+  </div>
+  <div class="flow-step">
+    <div class="circle">4</div>
+    <div class="body"><strong>米国発売は2027年第1四半期を計画。</strong>HAE向けフィールド組織の配置は完了</div>
+  </div>
+</div>
+
+<p>CEOのJohn Leonard氏は、lonvo-zが<strong>「世界初のin vivo CRISPRベース治療薬として承認される可能性」</strong>という歴史的な節目に向けて取り組んでいる、と述べています（要旨の日本語訳）。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>第2四半期と第3四半期のリリースを並べると、発売時期の表現が狭まっています。</strong></p>
+<ul style="margin:12px 0 0;">
+<li>第2四半期リリース：「<strong>2027年前半</strong>のHAE向け米国商業発売」</li>
+<li>第3四半期リリース：「<strong>2027年第1四半期</strong>の発売計画」</li>
+</ul>
+<p style="margin:12px 0 0;">PDUFA目標日2027年3月10日と整合的な表現です。<strong>ただしPDUFA目標日は審査の目標日であり、承認を意味しません。</strong>本記事は承認の可否および時期について、いかなる見解も示していません。</p>
+</div>
+
+<h3>nex-z（ATTR）― HLAアレルと肝トランスアミナーゼ</h3>
+
+<p>会社は第2四半期のリリースで、次のように記載しています（要旨の日本語訳）。</p>
+
+<div class="quote">
+Regeneronおよび外部専門家とともに、nex-zの臨床試験全体にわたる<strong>600例を超える患者サンプル</strong>について包括的なゲノム解析を実施した。その結果、<strong>最も高い肝トランスアミナーゼ上昇は、特定の1つのHLA（ヒト白血球抗原）アレルを持つ患者に見られた。</strong>
+</div>
+
+<p>そして第3四半期の進捗です。</p>
+
+<ul>
+<li><strong>第3四半期に、治験医師へのHLA遺伝子型結果の提供が開始された</strong></li>
+<li><strong>MAGNITUDE-2</strong>（ATTRv-PN）の登録が第3四半期に完了。目標無作為化例数60例を上回った</li>
+<li><strong>MAGNITUDE</strong>（ATTR-CM）の登録は進行中</li>
+</ul>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>第2四半期リリースには、HLAアレルの名称、影響を受けた患者数、重篤な有害事象についての記載はありません。</strong>また同リリースはnex-zの第3相試験の登録が「再開された」と記載しており、それ以前に中断があったことを示していますが、<strong>中断の時期・範囲・理由についての記載はありません。</strong></p>
+<p style="margin:12px 0 0;">会社は、この知見についてFDAおよび各国規制当局と協議を進めるとともに、進行中のnex-z第3相試験に組み入れ済みまたはスクリーニング中の患者と治験医師にHLA遺伝子型結果を提供する、と記載しています（要旨の日本語訳）。</p>
+<p style="margin:12px 0 0;">上記は<strong>本記事で確認した2本の決算リリースの範囲における記載であり、Form 10-Qその他の書類における開示の有無を示すものではありません。また開示の不存在を断定するものではありません。</strong>本記事は安全性の評価、試験の成否、規制当局の判断について、いかなる見解も示していません。nex-zは承認前の候補薬です。</p>
+</div>
+
+<h2 class="chapter" id="c8"><span class="num">⑧</span>株価と「予想」 ― 予想値が提供元で違う</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">提供元A</th><th class="num">提供元B</th><th class="num">実績</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>1株当たり損失の予想</td><td class="num">▲0.82ドル</td><td class="num">▲0.80ドル</td><td class="num"><strong>▲0.91ドル</strong></td></tr>
+<tr><td>下振れ幅（編集部計算）</td><td class="num">0.09ドル（約11.0%）</td><td class="num">0.11ドル（約13.8%）</td><td class="num">―</td></tr>
+<tr class="total"><td>売上の予想</td><td class="num">1,000万ドル</td><td class="num">1,023万ドル</td><td class="num"><strong>716.3万ドル</strong></td></tr>
+<tr><td>下振れ幅（編集部計算）</td><td class="num">283.7万ドル（約28.4%）</td><td class="num">306.7万ドル（約30.0%）</td><td class="num">―</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※予想値は第三者データ提供会社2社によるもので、原データは確認していません。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>「市場予想」は、提供元によって違います。</strong>1株当たり損失の予想は0.02ドル、売上の予想は23万ドル差があります。どちらを使っても「下振れ」ですが、幅は変わります。</p>
+<p style="margin:12px 0 0;">本シリーズでは<a href="https://marketsupporter-ai.com/reports/collegium-coll-q3.html">COLL</a>・<a href="https://marketsupporter-ai.com/reports/harrow-hrow-q3.html">HROW</a>・<a href="https://marketsupporter-ai.com/reports/dare-bioscience-dare-q3.html">DARE</a>で、同じ決算が「beat」とも「miss」とも報じられるケースを扱いました。理由は<strong>どのEPSの指標を使うか</strong>でした。<strong>NTLAでは、比較の基準となる予想値そのものが提供元で違っています。</strong></p>
+</div>
+
+<h3>株価</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">数値</th></tr>
+</thead>
+<tbody>
+<tr><td>決算発表</td><td class="num">2026年11月5日</td></tr>
+<tr class="total"><td>11月5日 終値</td><td class="num">12.31ドル</td></tr>
+<tr><td>決算後の株価</td><td class="num">「約10%下落」と報じられている（日付の明記なし）</td></tr>
+<tr><td>年初来</td><td class="num"><strong>+23.5%</strong>（業界は+13.1%）</td></tr>
+<tr><td>過去12か月</td><td class="num"><strong>▲0.08%</strong></td></tr>
+<tr><td>過去3か月</td><td class="num">+3.10%</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※株価情報サイトおよび第三者データ提供会社の掲載値。<strong>決算発表前後の日次終値は取得できなかったため、下落率は報道ベースの記載です。</strong>各数値の取得時点は提供元により異なります。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>年初来は+23.5%、過去12か月は▲0.08%です。期間の取り方で符号が変わります。</strong></p>
+<p style="margin:12px 0 0;">本シリーズではFBIO（9か月EPS+2.94ドル／四半期▲0.23ドル）、HROW（9か月▲0.94ドル／四半期+0.26ドル）、ABVC（四半期+0.04ドル／9か月▲0.04ドル）で、損益の符号が期間によって逆になるケースを扱いました。<strong>株価にも同じことが起きます。</strong></p>
+</div>
+
+<p>加重平均株式数140,186千株と11月5日の終値12.31ドルから単純計算すると、時価総額は<strong>約17億2,569万ドル</strong>です（編集部試算）。現金等6億1,480.7万ドルは<strong>約35.6%</strong>にあたります（編集部試算）。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">現金等 ÷ 時価総額</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/fortress-biotech-fbio-q3.html">Fortress（FBIO）</a></td><td class="num">約229.3%（連結）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/innoviva-inva.html">Innoviva（INVA）</a></td><td class="num">約42.8%</td></tr>
+<tr class="total"><td>Intellia（NTLA）</td><td class="num"><strong>約35.6%</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td class="num">約32.1%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/roivant-roiv-q2.html">Roivant（ROIV）</a></td><td class="num">約14.7%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/bridgebio-bbio-q3.html">BridgeBio（BBIO）</a></td><td class="num">約10.1%</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※いずれも編集部計算または編集部試算。各社で現金等の定義と時点が異なります。</p>
+
+<h3>シリーズ22社の株価反応</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>決算の見え方</th><th class="num">発表後の株価</th></tr>
+</thead>
+<tbody>
+<tr><td>Butterfly Network（BFLY）</td><td>売上+52%、粗利率改善</td><td class="num">翌日▲3.84%</td></tr>
+<tr><td>Repligen（RGEN）</td><td>GAAP営業損失（減損）</td><td class="num">+4.5%</td></tr>
+<tr><td>RoyaltyPharma（RPRX）</td><td>ガイダンス引き上げ</td><td class="num">下落</td></tr>
+<tr><td>Ligand（LGND）</td><td>ロイヤルティ+51%</td><td class="num">ほぼ変わらず</td></tr>
+<tr><td>Innoviva（INVA）</td><td>営業利益+21.9%、EPSは予想を1.55ドル下回る</td><td class="num">52週安値</td></tr>
+<tr><td>Schrödinger（SDGR）</td><td>純損失拡大</td><td class="num">1年来高値圏</td></tr>
+<tr><td>Recursion（RXRX）</td><td>決算＋第2相データ</td><td class="num">+3.1%</td></tr>
+<tr><td>Roivant（ROIV）</td><td>売上が約22.4倍</td><td class="num">1週間後は発表前と同水準</td></tr>
+<tr><td>BridgeBio（BBIO）</td><td>営業損失が一回限り要因で縮小</td><td class="num">+5.96%</td></tr>
+<tr><td>Collegium（COLL）</td><td>営業利益▲53.7%、ガイダンス据え置き</td><td class="num">+6.29%</td></tr>
+<tr><td>Harrow（HROW）</td><td>ガイダンス半減、臨床は主要評価項目未達</td><td class="num">+10.52%</td></tr>
+<tr><td>Aytu（AYTU）</td><td>営業損失2.61倍、同時に買収合意</td><td class="num">+46.15%</td></tr>
+<tr><td>Daré（DARE）</td><td>営業損失15.8%改善（助成金相殺）</td><td class="num">▲11.13%</td></tr>
+<tr><td>Viking（VKTX）</td><td>純損失101.8%拡大、EPSは予想を約46%下回る</td><td class="num">時間外▲2.79%</td></tr>
+<tr class="total"><td>Intellia（NTLA）</td><td><strong>純損失25.8%拡大、EPSは改善、BLA受理・優先審査</strong></td><td class="num"><strong>「約10%下落」と報道</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※ARAY（株式併合で比較不可）、FBIO・PRTC・BFRI・ABVC・INM・ABSI（連続する日次終値が取得できず）は除いています。</p>
+
+<p>22社の決算を並べても、<strong>決算の内容と株価の方向に一貫した関係は見当たりません。</strong>本記事は株価の方向について見解を示すものではありません。</p>
+
+<div class="watch">
+  <h2>WHAT TO WATCH</h2>
+  <p class="sub">Intellia Therapeutics（NTLA）について、今後の開示で確認したい6点</p>
+  <ol>
+    <li><strong>PDUFA目標日2027年3月10日</strong>。lonvo-zのBLAは受理され優先審査が付与され、FDAは現時点で諮問委員会を予定していません。<strong>ただしPDUFA目標日は審査の目標日で、承認を意味しません。</strong>承認の可否、時期、ラベルの内容はいずれも確認できません。</li>
+    <li><strong>一般管理費の推移</strong>。第3四半期は+51.2%で、理由は商業インフラのコンサルティング費用でした。<strong>2027年第1四半期の発売計画に向けて、この行がどこまで増えるか</strong>が営業損失を左右します。研究開発費は▲12.0%でした。</li>
+    <li><strong>タームローンの残り最大3億2,500万ドル</strong>。5つのトランシェ（最大2億2,500万ドル）は<strong>主としてlonvo-zのマイルストーン達成が条件</strong>、1億ドルは双方の合意が必要です。<strong>利率・満期・財務制限条項は決算リリースから確認できませんでした。</strong>Form 10-Qで確認する必要があります。</li>
+    <li><strong>会社の「少なくとも2028年まで」という見通し</strong>。lonvo-zの商業収益と将来のローン引き出しを除いた前提です。<strong>編集部試算では現金等÷四半期平均の営業損失が約5.5四半期分</strong>ですが、営業費用と現金消費は一致しないため実際のペースは異なり得ます。営業キャッシュフローはリリースから確認できませんでした。</li>
+    <li><strong>提携収益の行</strong>。第3四半期は▲48.0%で、会社は主因としてRegeneronからの収益減少を挙げています。<strong>売上の100%が提携収益</strong>である構造が続くか、lonvo-zの製品売上の行が現れるかが、2027年の損益計算書の形を決めます。</li>
+    <li><strong>nex-zのHLA所見と第3相の進捗</strong>。MAGNITUDE-2（ATTRv-PN）は登録完了、MAGNITUDE（ATTR-CM）は進行中です。<strong>HLAアレルの名称、影響を受けた患者数、第3相の登録中断の経緯は、本記事で確認した2本のリリースには記載がありません。</strong>Form 10-Qおよび今後の開示で確認する必要があります。</li>
+  </ol>
+</div>
+
+<div class="disclaimer">
+<h3>免責事項</h3>
+<p style="margin:0 0 10px;">本記事は情報提供を目的としたものであり、特定の金融商品の売買を推奨するものではありません。投資判断はご自身の責任で行ってください。</p>
+<p style="margin:0 0 10px;">本記事の数値は2026年11月30日時点で確認できた公開情報に基づきます。財務数値は2026年9月30日に終了した3か月間および9か月間、ならびに同日時点の貸借対照表のものです。株価は株価情報サイトおよび第三者データ提供会社の掲載値で、2026年11月5日時点のものです。株価は日々変動します。貸借対照表は2026年9月30日時点であり、株価の時点とは異なります。年初来・過去12か月・過去3か月の騰落率は提供元により取得時点が異なります。<strong>決算発表前後の日次終値は取得できなかったため、発表後の下落率は報道ベースの記載です。</strong></p>
+<p style="margin:0 0 10px;">「編集部計算」「編集部試算」と記した数値は、公表値をもとに編集部が算出した推計値です。増減率、前年同期の株式数で計算した1株当たり損失、営業外損益の反転に対する寄与率、融資枠の実行比率、キャッシュランウェイの四半期数、時価総額および現金等との比率はいずれも編集部計算または編集部試算であり、会社が開示した指標ではありません。<strong>時価総額は、発行済株式数の記載がないため加重平均株式数140,186千株を用いた概算です。</strong>2026年4月の公募増資により四半期末の発行済株式数は加重平均を上回ると考えられます。キャッシュランウェイは9か月の営業損失を3で割った四半期平均で割った単純計算で、非現金費用、運転資本の変動、発売準備に伴う費用の増加、タームローンの将来の引き出しを考慮していません。営業キャッシュフローは決算リリースから確認できませんでした。他社との比較に用いた数値には、各社の決算リリース記載の増減率から逆算した推計値を含みます。実現率の比較は契約の性質が異なるため、企業の交渉力や優劣を示すものではありません。</p>
+<p style="margin:0 0 10px;">タームローンについては、枠の上限、クロージング時の実行額、トランシェの構成、5年の契約期間は確認できましたが、<strong>利率、満期、財務制限条項は決算リリースから確認できませんでした。</strong>Form 10-Qおよび関連する提出書類は参照していません。第3四半期に初めて現れた支払利息61.1万ドルから利率を逆算することはできないため、本記事は利率についていかなる推計も示していません。市場予想は第三者データ提供会社2社によるもので、原データは確認していません。経営陣の発言は決算リリースおよび第三者報道に基づく要旨の日本語訳であり、正確性は会社の提出書類で確認する必要があります。決算説明会のトランスクリプトは確認していません。</p>
+<p style="margin:0;">lonvo-z（lonvoguran ziclumeran、旧NTLA-2002）およびnex-z（nexiguran ziclumeran、旧NTLA-2001）はいずれも承認前の候補薬です。BLAの受理、優先審査の付与、PDUFA目標日の設定、諮問委員会が予定されていないこと、および「世界初のin vivo CRISPRベース治療薬」という会社の記述は、いずれも承認を保証するものではありません。PDUFA目標日は審査の目標日であり、承認日ではありません。本記事は承認の可否、時期、発売、販売見通し、ならびに臨床試験の成否と安全性について、いかなる見解も示していません。nex-zのHLAアレルに関する記載は会社の決算リリースの記載の要旨であり、アレル名、影響を受けた患者数、重篤な有害事象、第3相登録中断の経緯については、本記事で確認した2本のリリースに記載がありませんでした。<strong>「記載がない」「確認できなかった」という表現は確認できた資料の範囲における記載であり、Form 10-Qその他の書類における開示の有無を示すものでも、開示の不存在を断定するものでもありません。</strong></p>
+</div>
+
+<div class="src">
+<h3>主な参照資料</h3>
+<ul>
+<li>Intellia Therapeutics, Inc.「Intellia Therapeutics Announces Third Quarter 2026 Financial Results and Business Updates」（2026年11月5日）<a href="https://ir.intelliatx.com/news-releases/news-release-details/intellia-therapeutics-announces-third-quarter-2026-financial">ir.intelliatx.com</a></li>
+<li>Intellia Therapeutics, Inc.「Intellia Therapeutics Announces Second Quarter 2026 Financial Results and Business Updates」<a href="https://ir.intelliatx.com/news-releases/news-release-details/intellia-therapeutics-announces-second-quarter-2026-financial">ir.intelliatx.com</a></li>
+<li>市場予想および株価の比較（第三者データ提供会社）<a href="https://www.tradingview.com/news/zacks:f02020bac094b:0-intellia-s-q3-loss-wider-than-expected-stock-down-pipeline-in-focus/">tradingview.com</a>／<a href="https://in.investing.com/news/earnings/intellia-therapeutics-inc-earnings-missed-by-011-revenue-fell-short-of-estimates-5683544">investing.com</a></li>
+<li>タームローンの構成に関する報道 <a href="https://www.securities.io/intellia-q3-loss-widens-to-127-5-million-as-launch-costs-rise/">securities.io</a></li>
+</ul>
+</div>
+
+<div class="crosslink" style="margin-top:36px;">
+<strong>シリーズ記事：</strong><a href="https://marketsupporter-ai.com/reports/us-pharma-biotech-earnings-guide.html">入口記事：なぜ米国の製薬・バイオ株は、決算1本で株価が倍にも半分にもなるのか</a>／<a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">㉑Viking Therapeutics（VKTX）― 売上ゼロの会社が2社、営業費用が約151倍違う</a>／<a href="https://marketsupporter-ai.com/reports/recursion-rxrx-q3.html">⑧Recursion（RXRX）― ランウェイを延ばしたのは事業ではない</a>／<a href="https://marketsupporter-ai.com/reports/puretech-health-prtc-h1.html">⑬PureTech Health（PRTC）― 黒字転換の中身は非現金の評価益</a>
+</div>
+
+</div>
+</body>
+</html>
