@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acumen Pharmaceuticals（ABOS）2026年Q3決算分析｜決算リリースは「11月にトップライン」と書いた。4日後に出て、未達だった</title>
+<meta name="description" content="Acumen Pharmaceuticals（NASDAQ:ABOS）2026年第3四半期決算を一次資料から分析。決算発表の4日後にALTITUDE-AD第2相が主要評価項目未達、主力候補薬サビルネツグの開発中止。アミロイドPETは有意に減少。ランウェイ「2027年初頭まで」と時価総額が現金を下回った状態を検証します。">
+<style>
+:root{
+  --accent:#4f46e5;
+  --accent-dark:#3730a3;
+  --accent-mid:#818cf8;
+  --accent-light:#eef2ff;
+  --ink:#1a1a1a;
+  --sub:#555;
+  --line:#e5e5e5;
+  --bg:#ffffff;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.9;
+  font-size:16px;
+  -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px 80px;}
+header.hero{
+  background:linear-gradient(135deg,var(--accent-dark) 0%,var(--accent) 55%,var(--accent-mid) 100%);
+  color:#fff;
+  padding:56px 20px 48px;
+}
+header.hero .inner{max-width:780px;margin:0 auto;}
+.eyebrow{
+  display:inline-block;
+  background:rgba(255,255,255,.2);
+  border:1px solid rgba(255,255,255,.5);
+  border-radius:999px;
+  padding:5px 14px;
+  font-size:12px;
+  letter-spacing:.08em;
+  margin-bottom:18px;
+}
+header.hero h1{
+  font-size:28px;
+  line-height:1.5;
+  margin:0 0 16px;
+  font-weight:700;
+}
+header.hero .lede{
+  font-size:15px;
+  line-height:1.85;
+  margin:0;
+  color:rgba(255,255,255,.95);
+}
+header.hero .meta{
+  margin-top:22px;
+  font-size:13px;
+  color:rgba(255,255,255,.85);
+  border-top:1px solid rgba(255,255,255,.3);
+  padding-top:14px;
+}
+.model-tag{
+  display:inline-block;
+  background:#fff;
+  color:var(--accent-dark);
+  font-size:12px;
+  font-weight:700;
+  border-radius:4px;
+  padding:3px 10px;
+  margin-right:8px;
+}
+.toc{
+  background:var(--accent-light);
+  border:1px solid #c7d2fe;
+  border-radius:10px;
+  padding:22px 24px;
+  margin:36px 0 44px;
+}
+.toc h2{
+  font-size:14px;
+  margin:0 0 12px;
+  color:var(--accent-dark);
+  letter-spacing:.06em;
+}
+.toc ol{margin:0;padding-left:1.3em;font-size:14.5px;}
+.toc li{margin-bottom:7px;}
+.toc a{color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(79,70,229,.35);}
+.toc a:hover{color:var(--accent-dark);}
+h2.chapter{
+  font-size:21px;
+  line-height:1.55;
+  margin:56px 0 20px;
+  padding-bottom:12px;
+  border-bottom:2px solid var(--accent);
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+}
+h2.chapter .num{
+  flex:0 0 auto;
+  background:var(--accent);
+  color:#fff;
+  font-size:13px;
+  border-radius:5px;
+  padding:3px 9px;
+  margin-top:5px;
+  font-weight:700;
+}
+h3{
+  font-size:17px;
+  margin:34px 0 14px;
+  padding-left:12px;
+  border-left:4px solid var(--accent-mid);
+  line-height:1.6;
+}
+p{margin:0 0 18px;}
+ul,ol{margin:0 0 18px;padding-left:1.4em;}
+li{margin-bottom:8px;}
+.callout{
+  background:var(--accent-light);
+  border-left:4px solid var(--accent);
+  border-radius:0 8px 8px 0;
+  padding:18px 20px;
+  margin:26px 0;
+  font-size:15px;
+}
+.callout.warn{
+  background:#fffbeb;
+  border-left-color:#d97706;
+}
+.callout strong{color:var(--accent-dark);}
+.callout.warn strong{color:#b45309;}
+.quote{
+  border-left:3px solid var(--line);
+  padding:4px 0 4px 18px;
+  margin:24px 0;
+  color:var(--sub);
+  font-size:15px;
+}
+.kpi-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:12px;
+  margin:28px 0;
+}
+.kpi{
+  border:1px solid var(--line);
+  border-radius:9px;
+  padding:16px 14px;
+  background:#fafafa;
+}
+.kpi .label{font-size:12px;color:var(--sub);display:block;margin-bottom:6px;line-height:1.5;}
+.kpi .value{font-size:21px;font-weight:700;color:var(--accent-dark);display:block;line-height:1.3;}
+.kpi .note{font-size:11.5px;color:var(--sub);display:block;margin-top:5px;line-height:1.5;}
+.table-scroll{overflow-x:auto;margin:26px 0;-webkit-overflow-scrolling:touch;}
+table{
+  border-collapse:collapse;
+  width:100%;
+  min-width:560px;
+  font-size:14px;
+}
+th,td{
+  border:1px solid var(--line);
+  padding:10px 12px;
+  text-align:left;
+  vertical-align:top;
+}
+th{background:var(--accent-light);font-weight:700;color:var(--accent-dark);}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;}
+tr.total td{background:#fafafa;font-weight:700;}
+.tnote{font-size:13px;color:var(--sub);margin:-14px 0 24px;}
+.flow{margin:28px 0;}
+.flow-step{
+  display:flex;
+  gap:14px;
+  align-items:flex-start;
+  margin-bottom:16px;
+}
+.flow-step .circle{
+  flex:0 0 auto;
+  width:30px;height:30px;
+  border-radius:50%;
+  background:var(--accent);
+  color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:14px;font-weight:700;
+  margin-top:2px;
+}
+.flow-step .body{flex:1 1 auto;font-size:15px;line-height:1.8;}
+.crosslink{
+  background:#f7f7f8;
+  border:1px solid var(--line);
+  border-radius:8px;
+  padding:14px 18px;
+  margin:24px 0;
+  font-size:14px;
+  color:var(--sub);
+}
+.crosslink strong{color:var(--ink);}
+.crosslink a{color:var(--accent-dark);}
+.watch{
+  background:#141032;
+  color:#f3f3f3;
+  border-radius:12px;
+  padding:32px 28px;
+  margin:56px 0 36px;
+}
+.watch h2{
+  font-size:19px;
+  margin:0 0 8px;
+  color:#fff;
+  letter-spacing:.04em;
+}
+.watch .sub{font-size:13px;color:#b4b0d4;margin:0 0 22px;}
+.watch ol{
+  list-style:none;
+  counter-reset:w;
+  margin:0;padding:0;
+}
+.watch li{
+  counter-increment:w;
+  position:relative;
+  padding-left:38px;
+  margin-bottom:18px;
+  font-size:14.5px;
+  line-height:1.8;
+}
+.watch li::before{
+  content:counter(w);
+  position:absolute;left:0;top:2px;
+  width:25px;height:25px;
+  border-radius:50%;
+  background:var(--accent-mid);
+  color:#141032;
+  font-weight:700;font-size:13px;
+  display:flex;align-items:center;justify-content:center;
+}
+.watch li strong{color:#c7d2fe;}
+.disclaimer{
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:#fafafa;
+  padding:20px 22px;
+  font-size:13px;
+  color:var(--sub);
+  line-height:1.85;
+  margin:40px 0 28px;
+}
+.disclaimer h3{
+  font-size:14px;
+  margin:0 0 10px;
+  padding:0;
+  border:none;
+  color:var(--ink);
+}
+.src{
+  font-size:13px;
+  color:var(--sub);
+  line-height:1.9;
+}
+.src h3{
+  font-size:14px;
+  margin:36px 0 12px;
+  padding:0;
+  border:none;
+  color:var(--ink);
+}
+.src ul{padding-left:1.2em;margin:0;}
+.src li{margin-bottom:6px;}
+.src a{color:var(--accent-dark);}
+@media (max-width:600px){
+  body{font-size:15.5px;}
+  header.hero{padding:40px 18px 36px;}
+  header.hero h1{font-size:22px;}
+  .wrap{padding:0 16px 60px;}
+  h2.chapter{font-size:18.5px;}
+  h3{font-size:16px;}
+  .watch{padding:26px 20px;border-radius:10px;}
+  .kpi .value{font-size:19px;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="inner">
+    <span class="eyebrow">米国製薬・バイオ決算シリーズ ㉖</span>
+    <h1>決算リリースは「トップラインは11月」と書いた。4日後に出て、主要評価項目は未達だった</h1>
+    <p class="lede">Acumen Pharmaceuticals（NASDAQ:ABOS）2026年第3四半期決算。発表は10月26日で、リリースはALTITUDE-AD第2相のトップライン結果を「2026年11月」と記載していました。<strong>結果は4日後の10月30日に出て、主要評価項目は両用量で未達。会社は同日、主力候補薬サビルネツグの開発中止を発表しました。</strong>決算リリースに記載されていたパイプラインは、この1本だけです。</p>
+    <p class="meta"><span class="model-tag">創薬型</span>公開日：2026年12月4日／決算発表：2026年10月26日／トップライン発表：2026年10月30日</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+<nav class="toc">
+  <h2>目次</h2>
+  <ol>
+    <li><a href="#c1">決算リリースの4日後に、結果は出た</a></li>
+    <li><a href="#c2">主要評価項目は未達。しかしアミロイドPETは有意に減った</a></li>
+    <li><a href="#c3">ランウェイ「2027年初頭まで」 ― 創薬型6社で最短</a></li>
+    <li><a href="#c4">短期債務2,040.4万ドルを引くと、会社の見通しに近づく</a></li>
+    <li><a href="#c5">R&amp;DとG&amp;Aの型が、四半期と9か月で違う</a></li>
+    <li><a href="#c6">分母ケース9例目 ― 改善の約77.8%が分母</a></li>
+    <li><a href="#c7">時価総額が、開示されている現金を下回った</a></li>
+    <li><a href="#c8">シリーズ26社と、この1本から何が言えるか</a></li>
+  </ol>
+</nav>
+
+<p>創薬型の6社目は<strong>Acumen Pharmaceuticals（NASDAQ:ABOS）</strong>。アルツハイマー病を対象とし、可溶性アミロイドβオリゴマーを標的とする抗体<strong>サビルネツグ（sabirnetug、ACU193）</strong>を開発していました。もう1つ、JCRファーマとの<strong>Enhanced Brain Delivery（EBD）プログラム</strong>があり、主力候補薬のIND提出目標は2027年半ばです。</p>
+
+<p>創薬型6社を並べます。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">四半期の営業費用</th><th class="num">株主資本比率</th><th>会社のランウェイ表現</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">Allogene（ALLO）</a></td><td class="num">5,479.3万ドル</td><td class="num">約76.8%</td><td>2029年まで</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/intellia-therapeutics-ntla-q3.html">Intellia（NTLA）</a></td><td class="num">1億2,948.8万ドル</td><td class="num">約67.9%</td><td>少なくとも2028年まで</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td class="num">1億8,711.2万ドル</td><td class="num">約60.2%</td><td>四半期の消費約1億ドルを提示</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/sana-biotechnology-sana-q3.html">Sana（SANA）</a></td><td class="num">▲1,850.6万ドル</td><td class="num">約48.0%</td><td>2027年半ばまで</td></tr>
+<tr class="total"><td>Acumen（ABOS）</td><td class="num"><strong>2,581.3万ドル</strong></td><td class="num">約40.4%</td><td><strong>2027年初頭まで</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/prime-medicine-prme-q3.html">Prime Medicine（PRME）</a></td><td class="num">4,413.9万ドル</td><td class="num">約3.9%</td><td>2027年を通じて（決算日後の増資を含む）</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※株主資本比率はいずれも編集部計算。<strong>ABOSのランウェイ表現は6社で最も短いものです。</strong></p>
+
+<h2 class="chapter" id="c1"><span class="num">①</span>決算リリースの4日後に、結果は出た</h2>
+
+<div class="flow">
+  <div class="flow-step">
+    <div class="circle">1</div>
+    <div class="body"><strong>2026年10月26日</strong>：第3四半期決算を発表。リリースはALTITUDE-AD第2相のトップライン結果を<strong>「2026年11月に予定」</strong>と記載</div>
+  </div>
+  <div class="flow-step">
+    <div class="circle">2</div>
+    <div class="body"><strong>2026年10月30日（4日後）</strong>：トップライン結果を発表。<strong>主要評価項目は両用量で未達</strong></div>
+  </div>
+  <div class="flow-step">
+    <div class="circle">3</div>
+    <div class="body"><strong>同日</strong>：<strong>サビルネツグの開発中止</strong>（ALTITUDE-ADの非盲検延長試験を含む）、EBDプログラムを含む戦略的選択肢の評価、現金保全措置の実施を発表</div>
+  </div>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>決算リリースを読んだ時点では、4日後に主力候補薬の開発が中止されることは分かりません。</strong>リリースは試験の設計（542人、35mg/kgと50mg/kgの2用量とプラセボ、18か月の二重盲検期間、主要評価項目はiADRS）を記載し、結果の時期を「11月」としていました。</p>
+</div>
+
+<h3>「決算だけを見ても何が起きたか分からない」4例目 ― そして最も大きい</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>決算と同時または直後に起きたこと</th><th class="num">決算からの日数</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/aytu-biopharma-aytu-q1.html">Aytu（AYTU）</a></td><td>1株2.70ドルの現金買収合意</td><td class="num">同日</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/prime-medicine-prme-q3.html">Prime Medicine（PRME）</a></td><td>1株3.50ドル・総額約1億4,370万ドルの増資完了</td><td class="num">同日</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">Allogene（ALLO）</a></td><td>SITCでALLO-316、ACRでALLO-329のデータ発表</td><td class="num">同日・4日後</td></tr>
+<tr class="total"><td>Acumen（ABOS）</td><td><strong>第2相が主要評価項目未達、主力候補薬の開発中止</strong></td><td class="num"><strong>4日後</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout">
+<p style="margin:0;">前日の<a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">ALLO</a>では、決算の4日後に学会発表があることをリリース自体が記載していました。<strong>ABOSも「11月」と記載していました。違いは、出た結果が主力候補薬の開発中止につながったことです。</strong></p>
+<p style="margin:12px 0 0;">入口記事③章では「決算で株価が動く4つの仕組み」を扱いました。<strong>創薬型では、決算の数字そのものよりも、同じ時期に出る臨床データの方が大きく動くことがあります。</strong></p>
+</div>
+
+<h2 class="chapter" id="c2"><span class="num">②</span>主要評価項目は未達。しかしアミロイドPETは有意に減った</h2>
+
+<p>2026年10月30日のリリースの記載を整理します（要旨の日本語訳）。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th>会社の記載</th></tr>
+</thead>
+<tbody>
+<tr><td>登録数</td><td>542人（米国・カナダ・EU・英国）。4週ごとの点滴投与。<strong>用量別の人数は記載なし</strong></td></tr>
+<tr class="total"><td>主要評価項目</td><td>18か月時点のiADRSのベースラインからの変化（プラセボ対比）。<strong>両用量で未達</strong></td></tr>
+<tr><td>主要評価項目の数値</td><td><strong>iADRSの変化量、改善率、p値、信頼区間はいずれも記載なし</strong></td></tr>
+<tr class="total"><td>主な副次評価項目</td><td>CDR-SBを含め、<strong>統計的有意に達せず</strong>。いずれの用量もプラセボとの意味のある差を示さなかった</td></tr>
+<tr class="total"><td>アミロイドPET（SUVr）</td><td><strong>両用量で、36週および76週の両時点で統計的に有意なプラーク減少</strong></td></tr>
+<tr><td>体液バイオマーカー・追加画像</td><td>「今後数週間」に取得見込み。<strong>会社は有効性の結論を変えるとは予想していない</strong>。数値は記載なし</td></tr>
+<tr><td>安全性</td><td>概ね良好な耐容性。<strong>ARIA-Eはサビルネツグ投与群の約10%</strong>。用量別の安全性・ARIAの数値は記載なし</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>アミロイドプラークは統計的に有意に減りました。認知・機能の評価項目は未達でした。</strong></p>
+<p style="margin:12px 0 0;">これは会社のリリースに記載された事実を並べたものです。<strong>本記事は、この結果が何を意味するか、標的や作用機序の妥当性について、いかなる見解も示していません。</strong>また主要評価項目の数値（iADRSの変化量、p値、信頼区間）および用量別のデータは会社が開示していないため、結果の程度を検証することはできません。</p>
+</div>
+
+<p>CEOのDaniel O'Connell氏は<strong>「試験が主要評価項目を達成しなかったことは残念」</strong>と述べています（要旨の日本語訳）。</p>
+
+<h3>決算リリースの試験設計の記載が、内部で整合しない</h3>
+
+<p>10月26日の決算リリースは、ALTITUDE-ADを<strong>542人の3群試験</strong>とし、<strong>「N=180 per arm」</strong>と記載しています。3群×180人は540人で、542人と2人の差があります（編集部計算）。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>1群あたりの目標値と実際の登録数の違いによるものと考えられますが、リリースはこの差について説明していません。</strong>10月30日のトップラインのリリースは542人のみを記載し、用量別の人数を出していません。</p>
+<p style="margin:12px 0 0;">本シリーズでは「1つの決算に複数の数字がある」ケースを5社で扱いました ― <a href="https://marketsupporter-ai.com/reports/collegium-coll-q3.html">COLL</a>（1株当たり利益が4つ）、<a href="https://marketsupporter-ai.com/reports/harrow-hrow-q3.html">HROW</a>（調整後がGAAPより小さい）、<a href="https://marketsupporter-ai.com/reports/prime-medicine-prme-q3.html">PRME</a>（現金の数字が2つ）、<a href="https://marketsupporter-ai.com/reports/sana-biotechnology-sana-q3.html">SANA</a>（GAAPが黒字でNon-GAAPが赤字）、<a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">ALLO</a>（ガイダンスが2つ）。<strong>ABOSは6例目で、場所は臨床試験の記述です。</strong></p>
+</div>
+
+<h2 class="chapter" id="c3"><span class="num">③</span>ランウェイ「2027年初頭まで」 ― 創薬型6社で最短</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年Q3</th><th class="num">2025年Q3</th><th class="num">2026年9か月</th><th class="num">2025年9か月</th></tr>
+</thead>
+<tbody>
+<tr><td>売上</td><td class="num">記載なし</td><td class="num">記載なし</td><td class="num">記載なし</td><td class="num">記載なし</td></tr>
+<tr><td>研究開発費</td><td class="num">2,111.3万ドル</td><td class="num">2,196.8万ドル</td><td class="num">6,540.6万ドル</td><td class="num">8,435.9万ドル</td></tr>
+<tr><td>一般管理費</td><td class="num">470.0万ドル</td><td class="num">454.5万ドル</td><td class="num">1,411.2万ドル</td><td class="num">1,427.4万ドル</td></tr>
+<tr class="total"><td>営業費用 合計（＝営業損失）</td><td class="num">2,581.3万ドル</td><td class="num">2,651.3万ドル</td><td class="num">7,951.8万ドル</td><td class="num">9,863.3万ドル</td></tr>
+<tr><td>受取利息</td><td class="num">81.2万ドル</td><td class="num">163.9万ドル</td><td class="num">298.7万ドル</td><td class="num">612.5万ドル</td></tr>
+<tr><td>支払利息</td><td class="num">▲99.9万ドル</td><td class="num">▲106.8万ドル</td><td class="num">▲316.2万ドル</td><td class="num">▲313.7万ドル</td></tr>
+<tr><td>組込デリバティブの公正価値変動</td><td class="num">65.0万ドル</td><td class="num">▲44.0万ドル</td><td class="num">95.0万ドル</td><td class="num">▲29.0万ドル</td></tr>
+<tr><td>その他費用（純額）</td><td class="num">▲1.9万ドル</td><td class="num">▲6.9万ドル</td><td class="num">▲8.1万ドル</td><td class="num">▲26.2万ドル</td></tr>
+<tr><td>営業外損益 合計</td><td class="num">44.4万ドル</td><td class="num">6.2万ドル</td><td class="num">69.4万ドル</td><td class="num">243.6万ドル</td></tr>
+<tr class="total"><td>純損失</td><td class="num"><strong>▲2,536.9万ドル</strong></td><td class="num">▲2,645.1万ドル</td><td class="num"><strong>▲7,882.4万ドル</strong></td><td class="num">▲9,619.7万ドル</td></tr>
+<tr><td>1株当たり損失（基本・希薄化後）</td><td class="num">▲0.35ドル</td><td class="num">▲0.44ドル</td><td class="num">▲1.14ドル</td><td class="num">▲1.59ドル</td></tr>
+<tr><td>加重平均株式数</td><td class="num">72,321,459株</td><td class="num">60,573,425株</td><td class="num">69,297,155株</td><td class="num">60,557,668株</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※決算リリース記載値。表記は千ドル単位の原数値を万ドル単位に換算したものです。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年9月30日</th><th class="num">2025年12月31日</th><th class="num">増減</th></tr>
+</thead>
+<tbody>
+<tr><td>現金・現金同等物</td><td class="num">5,307.5万ドル</td><td class="num">5,398.9万ドル</td><td class="num">▲1.7%</td></tr>
+<tr><td>市場性証券</td><td class="num">2,552.9万ドル</td><td class="num">6,287.6万ドル</td><td class="num"><strong>▲59.4%</strong></td></tr>
+<tr class="total"><td>現金・同等物・市場性証券 合計</td><td class="num"><strong>7,860.4万ドル</strong></td><td class="num">1億1,686.5万ドル</td><td class="num"><strong>▲32.7%</strong></td></tr>
+<tr><td>総資産</td><td class="num">8,556.5万ドル</td><td class="num">1億2,283.3万ドル</td><td class="num">▲30.3%</td></tr>
+<tr><td>うち短期債務</td><td class="num">2,040.4万ドル</td><td class="num">876.5万ドル</td><td class="num"><strong>+132.8%</strong></td></tr>
+<tr><td>うち長期債務</td><td class="num">586.8万ドル</td><td class="num">2,239.6万ドル</td><td class="num">▲73.8%</td></tr>
+<tr><td>総負債</td><td class="num">5,095.5万ドル</td><td class="num">5,240.3万ドル</td><td class="num">▲2.8%</td></tr>
+<tr class="total"><td>株主資本</td><td class="num"><strong>3,461.0万ドル</strong></td><td class="num">7,043.0万ドル</td><td class="num"><strong>▲50.9%</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※増減率は編集部計算。会社はリリース本文で9月30日時点の現金等を約7,860万ドルと記載しています。</p>
+
+<div class="callout warn">
+<p style="margin:0;">会社は現金が<strong>「現在の臨床・事業活動を2027年初頭まで支えると見込む」</strong>と記載しています。<strong>創薬型6社で最も短いランウェイ表現です。</strong></p>
+<p style="margin:12px 0 0;">そして<strong>株主資本は9か月で▲50.9%、半分以下になっています。</strong>9か月の純損失7,882.4万ドルに対し、同じ期間の私募増資の純手取りは<strong>3,544.1万ドル</strong>でした。</p>
+</div>
+
+<h3>現金の動きを四半期で見ると</h3>
+
+<div class="kpi-grid">
+  <div class="kpi">
+    <span class="label">2026年6月30日の現金等</span>
+    <span class="value">1億1,020万ドル</span>
+    <span class="note">決算リリース記載値</span>
+  </div>
+  <div class="kpi">
+    <span class="label">2026年9月30日の現金等</span>
+    <span class="value">7,860万ドル</span>
+    <span class="note">決算リリース記載値</span>
+  </div>
+  <div class="kpi">
+    <span class="label">第3四半期の減少</span>
+    <span class="value">3,160万ドル</span>
+    <span class="note">編集部計算</span>
+  </div>
+  <div class="kpi">
+    <span class="label">編集部試算のランウェイ</span>
+    <span class="value">約2.5四半期分</span>
+    <span class="note">編集部試算</span>
+  </div>
+</div>
+
+<div class="callout">
+<p style="margin:0;">第3四半期の現金等の減少3,160万ドルを分母にすると、9月30日時点の7,860万ドルは<strong>約2.5四半期分</strong>になります（編集部試算）。2026年9月末から約2.5四半期は<strong>2027年半ば</strong>にあたります。</p>
+<p style="margin:12px 0 0;"><strong>会社の見通し「2027年初頭まで」は、この編集部試算よりも短いものです。</strong>本シリーズでこれまで扱った会社では、会社の見通しが編集部試算と同程度か長いケースが続いていました。次章でこの差を扱います。</p>
+</div>
+
+<h2 class="chapter" id="c4"><span class="num">④</span>短期債務2,040.4万ドルを引くと、会社の見通しに近づく</h2>
+
+<p>ABOSには有利子負債があります。残高の動きを整理します。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年9月30日</th><th class="num">2025年12月31日</th><th class="num">増減</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>短期債務</td><td class="num"><strong>2,040.4万ドル</strong></td><td class="num">876.5万ドル</td><td class="num">+132.8%</td></tr>
+<tr><td>長期債務</td><td class="num">586.8万ドル</td><td class="num">2,239.6万ドル</td><td class="num">▲73.8%</td></tr>
+<tr class="total"><td>合計</td><td class="num">2,627.2万ドル</td><td class="num">3,116.1万ドル</td><td class="num">▲15.7%</td></tr>
+<tr><td>9か月の債務返済額</td><td class="num">498.7万ドル</td><td class="num">―</td><td class="num">―</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※増減率は編集部計算。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>長期債務が1,652.8万ドル減り、短期債務が1,163.9万ドル増えています</strong>（編集部計算）。期限が1年以内に近づいたことによる振り替えと考えられますが、リリースは説明していません。</p>
+<p style="margin:12px 0 0;">現金等7,860万ドルから短期債務2,040.4万ドルを差し引くと<strong>5,819.6万ドル</strong>です。第3四半期の減少3,160万ドルで割ると<strong>約1.8四半期分</strong>になります（編集部試算）。<strong>2026年9月末から約1.8四半期は2027年前半で、会社の「2027年初頭まで」に近い水準です。</strong></p>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>ランウェイを計算するとき、現金の額だけでは足りない場合があります。</strong>1年以内に返済期限が来る債務は、営業活動に使える現金から外れます。</p>
+<p style="margin:12px 0 0;">本シリーズのランウェイ計算は、<a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">VKTX</a>（会社が示す現金消費）、<a href="https://marketsupporter-ai.com/reports/intellia-therapeutics-ntla-q3.html">NTLA</a>（営業損失の四半期平均）、<a href="https://marketsupporter-ai.com/reports/sana-biotechnology-sana-q3.html">SANA</a>（会社が示すNon-GAAP営業キャッシュバーン）、<a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">ALLO</a>（四半期の現金減少額）と分母を変えてきました。<strong>ABOSでは、分子からも引く項目があります。</strong></p>
+</div>
+
+<h3>有利子負債の開示水準 ― 創薬型4社の比較</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>借入の種類</th><th>決算リリースでの開示</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td>転換シニア社債</td><td>計上額2億5,065.6万ドルのみ。<strong>利率・満期・転換価格は記載なし</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/intellia-therapeutics-ntla-q3.html">Intellia（NTLA）</a></td><td>タームローン（OrbiMed）</td><td>枠の上限4億ドル、実行7,500万ドル、トランシェ構成、5年。<strong>利率・満期・財務制限条項は記載なし</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">Allogene（ALLO）</a></td><td>不明</td><td><strong>支払利息の行のみ。対応する債務の説明なし</strong></td></tr>
+<tr class="total"><td>Acumen（ABOS）</td><td>借入（組込デリバティブ付）</td><td><strong>短期・長期の残高、9か月の返済額、組込デリバティブの公正価値変動を開示。利率・満期・コベナンツ・組込デリバティブの内容は記載なし</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout">
+<p style="margin:0;"><strong>4社で開示水準が4段階に分かれました。</strong>ABOSは残高と返済額まで出していますが、条件は4社とも開示していません。<strong>組込デリバティブの公正価値変動という行が存在することは、借入に何らかの権利が付いていることを示しますが、その内容はリリースから確認できません。</strong></p>
+</div>
+
+<h2 class="chapter" id="c5"><span class="num">⑤</span>R&amp;DとG&amp;Aの型が、四半期と9か月で違う</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">第3四半期の増減</th><th class="num">9か月の増減</th></tr>
+</thead>
+<tbody>
+<tr><td>研究開発費</td><td class="num"><strong>▲3.9%</strong></td><td class="num"><strong>▲22.5%</strong></td></tr>
+<tr><td>一般管理費</td><td class="num"><strong>+3.4%</strong></td><td class="num"><strong>▲1.1%</strong></td></tr>
+<tr class="total"><td>営業費用 合計</td><td class="num">▲2.6%</td><td class="num">▲19.4%</td></tr>
+<tr class="total"><td>型</td><td class="num"><strong>R&amp;D減・G&amp;A増</strong></td><td class="num"><strong>両方減</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※増減率は編集部計算。<strong>決算リリースは研究開発費および一般管理費の増減理由を明示していません。</strong></p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>第3四半期だけを見ると「R&amp;Dが減ってG&amp;Aが増えた」、9か月で見ると「両方減った」になります。同じ会社の同じ決算で、費用構造の型が期間によって変わります。</strong></p>
+</div>
+
+<p>創薬型6社の組み合わせを並べます。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">R&amp;D</th><th class="num">G&amp;A</th><th>型</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td class="num">+85.4%</td><td class="num">+135.9%</td><td>両方増（第3相4本）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/intellia-therapeutics-ntla-q3.html">Intellia（NTLA）</a></td><td class="num">▲12.0%</td><td class="num">+51.2%</td><td>R&amp;D減・G&amp;A増（発売準備）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/prime-medicine-prme-q3.html">Prime Medicine（PRME）</a></td><td class="num">▲22.4%</td><td class="num">▲10.6%</td><td>両方減（前年のRSU発行の非再現）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">Allogene（ALLO）</a></td><td class="num">+34.6%</td><td class="num">▲6.4%</td><td>R&amp;D増・G&amp;A減</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/sana-biotechnology-sana-q3.html">Sana（SANA）</a></td><td class="num">+12.7%</td><td class="num">+6.4%</td><td>両方増（ただし営業費用合計はマイナス）</td></tr>
+<tr class="total"><td>Acumen（ABOS）</td><td class="num"><strong>▲3.9%（9か月▲22.5%）</strong></td><td class="num"><strong>+3.4%（9か月▲1.1%）</strong></td><td><strong>四半期と9か月で型が違う</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout">
+<p style="margin:0;">本シリーズではFBIO（9か月EPS+2.94ドル／四半期▲0.23ドル）、HROW（9か月▲0.94ドル／四半期+0.26ドル）、<a href="https://marketsupporter-ai.com/reports/abvc-biopharma-abvc-q3.html">ABVC</a>（四半期+0.04ドル／9か月▲0.04ドル）、<a href="https://marketsupporter-ai.com/reports/sana-biotechnology-sana-q3.html">SANA</a>（四半期は黒字／9か月は赤字）で、<strong>損益の符号が期間によって逆になる</strong>ケースを扱いました。<strong>ABOSでは、損益の符号ではなく費用構造の型が期間によって変わります。</strong></p>
+</div>
+
+<h2 class="chapter" id="c6"><span class="num">⑥</span>分母ケース9例目 ― 改善の約77.8%が分母</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年Q3</th><th class="num">2025年Q3</th><th class="num">増減</th></tr>
+</thead>
+<tbody>
+<tr><td>純損失</td><td class="num">▲2,536.9万ドル</td><td class="num">▲2,645.1万ドル</td><td class="num"><strong>4.1%縮小</strong></td></tr>
+<tr><td>加重平均株式数</td><td class="num">72,321,459株</td><td class="num">60,573,425株</td><td class="num"><strong>+19.4%</strong></td></tr>
+<tr class="total"><td>1株当たり損失</td><td class="num">▲0.35ドル</td><td class="num">▲0.44ドル</td><td class="num"><strong>20.5%改善</strong></td></tr>
+<tr><td>前年同期の株式数で計算した場合</td><td class="num">▲0.42ドル（編集部試算）</td><td class="num">―</td><td class="num">0.02ドル改善</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※増減率および試算は編集部計算。</p>
+
+<div class="callout">
+<p style="margin:0;">1株当たり損失の改善幅は0.09ドルです。前年同期の株式数で計算すると改善幅は0.02ドルになります（編集部試算）。<strong>つまり改善のうち分母の増加によるものは約0.07ドル ― 約77.8%です</strong>（編集部試算）。</p>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">純損益の変化</th><th class="num">株式数の変化</th><th>分母の寄与</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/biofrontera-bfri-q3.html">Biofrontera（BFRI）</a></td><td class="num">3.4%縮小</td><td class="num">+41.8%</td><td>改善の<strong>約89%</strong></td></tr>
+<tr class="total"><td>Acumen（ABOS）</td><td class="num">4.1%縮小</td><td class="num">+19.4%</td><td>改善の<strong>約77.8%</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/dare-bioscience-dare-q3.html">Daré（DARE）</a></td><td class="num">11.4%縮小</td><td class="num">+36.6%</td><td>改善の<strong>約67.7%</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/prime-medicine-prme-q3.html">Prime Medicine（PRME）</a></td><td class="num">22.8%縮小</td><td class="num">+10.8%</td><td>改善の<strong>約20.0%</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td class="num">101.8%拡大</td><td class="num">+5.1%</td><td>悪化の約9.8%しか緩和できず</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/absci-absi-q3.html">ABSI</a>／<a href="https://marketsupporter-ai.com/reports/inmed-inm-q1.html">INM</a>／<a href="https://marketsupporter-ai.com/reports/intellia-therapeutics-ntla-q3.html">NTLA</a>／<a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">ALLO</a></td><td class="num">いずれも拡大</td><td class="num">+19.5〜55.9%</td><td>符号を逆転させた</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※いずれも編集部計算または編集部試算。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>9社で確認して、ABOSはBFRIに次いで2番目に分母の寄与が大きい例でした。</strong>1株当たり損失は20.5%改善していますが、純損失そのものの縮小は4.1%です。</p>
+<p style="margin:12px 0 0;">9か月でも同じ構造です。純損失は18.1%縮小し、1株当たり損失は▲1.59ドルから<strong>▲1.14ドル（28.3%改善）</strong>。前年同期の株式数なら<strong>▲1.30ドル</strong>です（編集部試算）。</p>
+</div>
+
+<h2 class="chapter" id="c7"><span class="num">⑦</span>時価総額が、開示されている現金を下回った</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">数値</th><th>時点</th></tr>
+</thead>
+<tbody>
+<tr><td>決算発表</td><td class="num">―</td><td>2026年10月26日</td></tr>
+<tr class="total"><td>トップライン発表と開発中止</td><td class="num">―</td><td><strong>2026年10月30日</strong></td></tr>
+<tr><td>10月30日のプレマーケット</td><td class="num"><strong>約▲80%、1株44セント</strong>と報じられている</td><td>2026年10月30日</td></tr>
+<tr><td>10月30日の終値</td><td class="num">0.2101ドル</td><td>2026年10月30日</td></tr>
+<tr><td>2026年10月の月間騰落率</td><td class="num"><strong>▲89.9%</strong></td><td>2026年10月</td></tr>
+<tr class="total"><td>直近の終値</td><td class="num">0.1865ドル（▲3.52%）</td><td><strong>2026年11月20日</strong></td></tr>
+<tr><td>52週レンジ</td><td class="num">0.16〜3.60ドル</td><td>―</td></tr>
+<tr><td>52週高値からの下落率</td><td class="num"><strong>約▲94.8%</strong>（編集部計算）</td><td>―</td></tr>
+<tr class="total"><td>時価総額</td><td class="num">約1,349万ドル</td><td><strong>2026年11月23日</strong>（第三者提供）</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※株価および時価総額は株価情報サイトおよび報道の掲載値で、取得時点が異なります。<strong>決算発表日（10月26日）前後の日次終値は取得できませんでした。</strong>プレマーケットの下落率は報道ベースで、発表前の終値は当該記事に記載がありません。</p>
+
+<div class="kpi-grid">
+  <div class="kpi">
+    <span class="label">現金等（2026年9月30日）</span>
+    <span class="value">7,860万ドル</span>
+    <span class="note">決算リリース記載値</span>
+  </div>
+  <div class="kpi">
+    <span class="label">時価総額（2026年11月23日）</span>
+    <span class="value">約1,349万ドル</span>
+    <span class="note">第三者提供</span>
+  </div>
+  <div class="kpi">
+    <span class="label">現金等 ÷ 時価総額</span>
+    <span class="value">約582.7%</span>
+    <span class="note">編集部試算／シリーズ最高</span>
+  </div>
+  <div class="kpi">
+    <span class="label">時価総額 − 現金等</span>
+    <span class="value">約▲6,511万ドル</span>
+    <span class="note">編集部試算</span>
+  </div>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>時価総額が、開示されている現金等を約6,511万ドル下回っています</strong>（編集部試算）。短期債務2,040.4万ドルを現金から引いた5,819.6万ドルでも、時価総額の<strong>約4.3倍</strong>です（編集部試算）。</p>
+<p style="margin:12px 0 0;"><strong>ただしこの計算には重大な制約があります。</strong></p>
+<ul style="margin:12px 0 0;">
+<li>現金等は<strong>2026年9月30日時点</strong>で、時価総額は<strong>2026年11月23日時点</strong>です。その間に開発中止と現金保全措置の発表があり、<strong>11月23日時点の現金残高は開示されていません</strong></li>
+<li>開発中止に伴う費用（試験の終了手続き、人員、契約の解約など）は<strong>いずれも開示されていません</strong></li>
+<li>短期債務2,040.4万ドル、総負債5,095.5万ドルがあります</li>
+<li>時価総額は第三者提供の値で、発行済株式数の基準日は確認できていません</li>
+</ul>
+<p style="margin:12px 0 0;"><strong>本記事は株価水準、企業価値、割安・割高について、いかなる見解も示していません。</strong></p>
+</div>
+
+<h3>現金等÷時価総額 ― シリーズの比較</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">現金等 ÷ 時価総額</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>Acumen（ABOS）</td><td class="num"><strong>約582.7%</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/fortress-biotech-fbio-q3.html">Fortress（FBIO）</a></td><td class="num">約229.3%（連結）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">Allogene（ALLO）</a></td><td class="num">約93.0%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/innoviva-inva.html">Innoviva（INVA）</a></td><td class="num">約42.8%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/intellia-therapeutics-ntla-q3.html">Intellia（NTLA）</a></td><td class="num">約35.6%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td class="num">約32.1%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/prime-medicine-prme-q3.html">Prime Medicine（PRME）</a></td><td class="num">約27.3%（プロフォーマ）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/sana-biotechnology-sana-q3.html">Sana（SANA）</a></td><td class="num">約20.2%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/roivant-roiv-q2.html">Roivant（ROIV）</a></td><td class="num">約14.7%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/bridgebio-bbio-q3.html">BridgeBio（BBIO）</a></td><td class="num">約10.1%</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※いずれも編集部計算または編集部試算。各社で現金等の定義、株式数の扱い、株価と貸借対照表の時点が異なります。<strong>ABOSは時点のずれが最も大きく（現金は9月30日、時価総額は11月23日、その間に開発中止）、他社と同列に比較できる数値ではありません。</strong></p>
+
+<h2 class="chapter" id="c8"><span class="num">⑧</span>シリーズ26社と、この1本から何が言えるか</h2>
+
+<h3>会社が示した次の段階</h3>
+
+<ul>
+<li><strong>サビルネツグの開発中止</strong>（ALTITUDE-ADの非盲検延長試験を含む）</li>
+<li><strong>EBDプログラムを含む戦略的選択肢の評価</strong>（JCRファーマから2025年7月にライセンスを受けたJ-Brain Cargo技術。決算リリースでは主力候補薬のIND提出目標を2027年半ばと記載）</li>
+<li><strong>現金保全措置の実施と、株主価値最大化のための戦略的選択肢の検討</strong></li>
+</ul>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>リストラの詳細、人員、現金残高・ランウェイの更新、時期、EBD以外のパイプラインの判断は、いずれも10月30日のリリースに記載がありません。</strong>「戦略的選択肢」の具体的な内容も記載されていません。</p>
+<p style="margin:12px 0 0;">本シリーズでは<a href="https://marketsupporter-ai.com/reports/aytu-biopharma-aytu-q1.html">AYTU</a>（現金による買収、1株2.70ドル、上場終了）と<a href="https://marketsupporter-ai.com/reports/inmed-inm-q1.html">INM</a>（合併、上場継続、名称・ティッカー変更、株式＋CVR）で「会社の終わり方が2通り」を扱いました。<strong>ABOSの「戦略的選択肢」は、本記事の時点で内容が示されていません。本記事は今後の展開について、いかなる見解も示していません。</strong></p>
+</div>
+
+<h3>シリーズ26社の株価反応</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>決算の見え方</th><th class="num">発表後の株価</th></tr>
+</thead>
+<tbody>
+<tr><td>Butterfly Network（BFLY）</td><td>売上+52%、粗利率改善</td><td class="num">翌日▲3.84%</td></tr>
+<tr><td>Repligen（RGEN）</td><td>GAAP営業損失（減損）</td><td class="num">+4.5%</td></tr>
+<tr><td>RoyaltyPharma（RPRX）</td><td>ガイダンス引き上げ</td><td class="num">下落</td></tr>
+<tr><td>Ligand（LGND）</td><td>ロイヤルティ+51%</td><td class="num">ほぼ変わらず</td></tr>
+<tr><td>Innoviva（INVA）</td><td>営業利益+21.9%、EPSは予想を1.55ドル下回る</td><td class="num">52週安値</td></tr>
+<tr><td>Schrödinger（SDGR）</td><td>純損失拡大</td><td class="num">1年来高値圏</td></tr>
+<tr><td>Recursion（RXRX）</td><td>決算＋第2相データ</td><td class="num">+3.1%</td></tr>
+<tr><td>Roivant（ROIV）</td><td>売上が約22.4倍</td><td class="num">1週間後は発表前と同水準</td></tr>
+<tr><td>BridgeBio（BBIO）</td><td>営業損失が一回限り要因で縮小</td><td class="num">+5.96%</td></tr>
+<tr><td>Collegium（COLL）</td><td>営業利益▲53.7%、ガイダンス据え置き</td><td class="num">+6.29%</td></tr>
+<tr><td>Harrow（HROW）</td><td>ガイダンス半減、臨床は主要評価項目未達</td><td class="num">+10.52%</td></tr>
+<tr><td>Aytu（AYTU）</td><td>営業損失2.61倍、同時に買収合意</td><td class="num">+46.15%</td></tr>
+<tr><td>Daré（DARE）</td><td>営業損失15.8%改善（助成金相殺）</td><td class="num">▲11.13%</td></tr>
+<tr><td>Viking（VKTX）</td><td>純損失101.8%拡大、EPSは予想を約46%下回る</td><td class="num">時間外▲2.79%</td></tr>
+<tr><td>Intellia（NTLA）</td><td>純損失25.8%拡大、EPSは改善、BLA受理・優先審査</td><td class="num">「約10%下落」と報道</td></tr>
+<tr class="total"><td>Acumen（ABOS）</td><td><strong>純損失4.1%縮小、EPSは20.5%改善 ― その4日後に第2相未達と開発中止</strong></td><td class="num"><strong>10月は▲89.9%</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout">
+<p style="margin:0;">26社のうち株価の反応が確認できたのは16社です。並べても、<strong>決算の内容と株価の方向に一貫した関係は見当たりません。</strong></p>
+<p style="margin:12px 0 0;"><strong>HROWは「ガイダンス半減、臨床試験は主要評価項目未達」で+10.52%、ABOSは「純損失縮小、EPS改善」の4日後に月間▲89.9%でした。</strong>違いは、未達になった試験がその会社にとって何だったかです。HROWには四半期売上9,929.7万ドルの商業事業があり、ABOSの決算リリースに記載されたパイプラインはサビルネツグ1本でした。</p>
+<p style="margin:12px 0 0;">本記事は株価の方向について見解を示すものではありません。</p>
+</div>
+
+<div class="watch">
+  <h2>WHAT TO WATCH</h2>
+  <p class="sub">Acumen Pharmaceuticals（ABOS）について、今後の開示で確認したい6点</p>
+  <ol>
+    <li><strong>「戦略的選択肢」の内容</strong>。10月30日のリリースは、EBDプログラムを含む戦略的選択肢の評価と、株主価値最大化のための検討を記載しています。<strong>具体的な内容、時期、リストラの規模はいずれも記載がありません。</strong>AYTU（現金買収）、INM（合併）と並べられる段階にはまだありません。</li>
+    <li><strong>現金残高の更新と開発中止に伴う費用</strong>。9月30日時点は7,860万ドルで、会社の見通しは「2027年初頭まで」でした。<strong>試験の終了手続き、人員、契約解約に伴う費用は開示されていません。</strong>開発中止後の現金残高とランウェイの更新が最初の確認点です。</li>
+    <li><strong>短期債務2,040.4万ドル</strong>。1年以内に返済期限が来ます。<strong>利率、満期、財務制限条項、組込デリバティブの内容はいずれも決算リリースから確認できませんでした。</strong>開発中止がコベナンツに影響するかも分かりません。Form 10-Qで確認する必要があります。</li>
+    <li><strong>体液バイオマーカーと追加の画像データ</strong>。10月30日のリリースは「今後数週間」に取得見込みとし、<strong>有効性の結論を変えるとは予想していない</strong>と記載しています。アミロイドPET SUVrは両用量・両時点で統計的に有意なプラーク減少を示していました。<strong>本記事はこの結果の解釈について見解を示していません。</strong></li>
+    <li><strong>EBDプログラムのIND提出目標</strong>。決算リリース（10月26日）では2027年半ばとされていました。<strong>10月30日のリリースは「戦略的選択肢の評価」の対象としており、IND提出目標が維持されるかは記載がありません。</strong></li>
+    <li><strong>主要評価項目の詳細データ</strong>。iADRSの変化量、改善率、p値、信頼区間、用量別のデータ、用量別のARIA率は<strong>いずれも開示されていません</strong>。学会発表や論文で開示されるかが確認点です。</li>
+  </ol>
+</div>
+
+<div class="disclaimer">
+<h3>免責事項</h3>
+<p style="margin:0 0 10px;">本記事は情報提供を目的としたものであり、特定の金融商品の売買を推奨するものではありません。投資判断はご自身の責任で行ってください。</p>
+<p style="margin:0 0 10px;">本記事の数値は2026年12月4日時点で確認できた公開情報に基づきます。財務数値は2026年9月30日に終了した3か月間および9か月間、ならびに同日時点の貸借対照表のものです。<strong>株価は株価情報サイトおよび報道の掲載値で、取得時点が異なります（10月30日の終値、10月の月間騰落率、11月20日の終値、11月23日時点の時価総額）。</strong>株価は日々変動します。貸借対照表は2026年9月30日時点であり、株価・時価総額の時点とは異なります。<strong>決算発表日（10月26日）前後の日次終値は取得できませんでした。</strong>10月30日のプレマーケットの下落率は報道ベースで、発表前の終値は当該記事に記載がありません。</p>
+<p style="margin:0 0 10px;">「編集部計算」「編集部試算」と記した数値は、公表値をもとに編集部が算出した推計値です。増減率、株主資本比率、前年同期の株式数で計算した1株当たり損失、分母の寄与率、短期債務と長期債務の増減額、現金等から短期債務を差し引いた額、キャッシュランウェイの四半期数、試験設計の人数の差、52週高値からの下落率、現金等÷時価総額、時価総額から現金等を差し引いた額はいずれも編集部計算または編集部試算であり、会社が開示した指標ではありません。<strong>加重平均株式数は期間中の平均値であり、期末の発行済株式数とは異なります。</strong>キャッシュランウェイは第3四半期1期分の現金等の減少額を分母にした単純計算で、開発中止に伴う費用、現金保全措置の効果、戦略的選択肢の影響、追加の資金調達、非現金費用、運転資本の変動を考慮していません。<strong>現金等÷時価総額および時価総額から現金等を差し引いた額は、現金が2026年9月30日時点、時価総額が2026年11月23日時点で、その間に開発中止と現金保全措置の発表があり、11月23日時点の現金残高は開示されていません。開発中止に伴う費用も開示されていません。短期債務2,040.4万ドル、総負債5,095.5万ドルがあります。時価総額は第三者提供の値で、発行済株式数の基準日は確認できていません。したがってこれらの数値は他社と同列に比較できるものではなく、企業価値を示すものでもありません。</strong></p>
+<p style="margin:0 0 10px;">有利子負債の利率、満期、財務制限条項、組込デリバティブの内容、研究開発費および一般管理費の増減理由、短期債務と長期債務の振り替えの理由、私募増資の条件、ALTITUDE-ADの用量別の登録人数、主要評価項目の数値（iADRSの変化量、改善率、p値、信頼区間）、用量別の安全性データとARIA率、開発中止に伴う費用、リストラの詳細、人員、戦略的選択肢の内容と時期は、いずれも本記事で確認した2本のリリースから確認できませんでした。Form 10-Qその他の提出書類は参照しておらず、決算説明会のトランスクリプトも確認していません。経営陣の発言はリリースの記載に基づく要旨の日本語訳です。決算リリースがALTITUDE-ADを542人かつ「N=180 per arm」と記載している点について、<strong>本記事は1群あたりの目標値と実際の登録数の違いによるものと考えられると述べるにとどめ、断定はしていません。</strong></p>
+<p style="margin:0;">サビルネツグ（ACU193）およびEBDプログラムの候補薬はいずれも承認されていません。<strong>サビルネツグについては、会社が2026年10月30日に臨床開発の中止を発表しています。</strong>Fast Track指定、アミロイドPETにおける統計的に有意なプラーク減少、概ね良好な耐容性という記載は、いずれも有効性や承認を示すものではありません。本記事は試験結果の解釈、標的や作用機序の妥当性、今後の戦略的選択肢の展開、株価水準、企業価値、割安・割高について、いかなる見解も示していません。<strong>「記載がない」「確認できなかった」という表現は確認できた資料の範囲における記載であり、Form 10-Qその他の書類における開示の有無を示すものでも、開示の不存在を断定するものでもありません。</strong></p>
+</div>
+
+<div class="src">
+<h3>主な参照資料</h3>
+<ul>
+<li>Acumen Pharmaceuticals, Inc.「Acumen Pharmaceuticals Reports Third Quarter 2026 Financial Results and Business Highlights」（2026年10月26日、Form 8-K 添付資料99.1）<a href="https://www.sec.gov/Archives/edgar/data/0001576885/000162828026067129/abos-20261026xexx991.htm">sec.gov</a>／<a href="https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-reports-third-quarter-2026-financial">investors.acumenpharm.com</a></li>
+<li>Acumen Pharmaceuticals, Inc.「Acumen Pharmaceuticals Announces Topline Results from Phase 2 ALTITUDE-AD Clinical Trial of Sabirnetug (ACU193) for the Treatment of Early Alzheimer's Disease; Trial Did Not Meet Primary Endpoint」（2026年10月30日、Form 8-K 添付資料99.1）<a href="https://www.sec.gov/Archives/edgar/data/1576885/000162828026068425/abos-20261030xexx991.htm">sec.gov</a>／<a href="https://www.globenewswire.com/news-release/2026/10/30/3392145/0/en/acumen-pharmaceuticals-announces-topline-results-from-phase-2-altitude-ad-clinical-trial-of-sabirnetug-acu193-for-the-treatment-of-early-alzheimer-s-disease-trial-did-not-meet-prim.html">globenewswire.com</a></li>
+<li>株価・時価総額 <a href="https://www.heygotrade.com/en/us-stock/abos/">heygotrade.com</a></li>
+<li>株価の反応および次の段階に関する報道 <a href="https://www.biospace.com/drug-development/acumen-scraps-sole-asset-after-alzheimers-fail-plunging-stock-80">biospace.com</a></li>
+</ul>
+</div>
+
+<div class="crosslink" style="margin-top:36px;">
+<strong>シリーズ記事：</strong><a href="https://marketsupporter-ai.com/reports/us-pharma-biotech-earnings-guide.html">入口記事：なぜ米国の製薬・バイオ株は、決算1本で株価が倍にも半分にもなるのか</a>／<a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">㉕Allogene Therapeutics（ALLO）― 株式数が+55.9%増えて、現金も+50.6%増えた</a>／<a href="https://marketsupporter-ai.com/reports/harrow-hrow-q3.html">⑮Harrow（HROW）― 調整後EPSがGAAPより小さい</a>／<a href="https://marketsupporter-ai.com/reports/aytu-biopharma-aytu-q1.html">⑯Aytu BioPharma（AYTU）― 決算と同時に1株2.70ドルの買収合意</a>
+</div>
+
+</div>
+</body>
+</html>
