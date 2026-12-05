@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adagene（ADAG）2026年上半期決算分析｜第3四半期の決算が、存在しない</title>
+<meta name="description" content="Adagene（NASDAQ:ADAG）の決算を一次資料から分析。外国私募発行者のため第3四半期の財務開示が存在せず、直近は2026年上半期。純損失21.5%拡大・株式数+20.2%でEPSは前年と完全に同じ▲0.23ドル。会社のEPSは普通株式ベース、株価はADS（1対1.25）という単位の食い違いを検証します。">
+<style>
+:root{
+  --accent:#4f46e5;
+  --accent-dark:#3730a3;
+  --accent-mid:#818cf8;
+  --accent-light:#eef2ff;
+  --ink:#1a1a1a;
+  --sub:#555;
+  --line:#e5e5e5;
+  --bg:#ffffff;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.9;
+  font-size:16px;
+  -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px 80px;}
+header.hero{
+  background:linear-gradient(135deg,var(--accent-dark) 0%,var(--accent) 55%,var(--accent-mid) 100%);
+  color:#fff;
+  padding:56px 20px 48px;
+}
+header.hero .inner{max-width:780px;margin:0 auto;}
+.eyebrow{
+  display:inline-block;
+  background:rgba(255,255,255,.2);
+  border:1px solid rgba(255,255,255,.5);
+  border-radius:999px;
+  padding:5px 14px;
+  font-size:12px;
+  letter-spacing:.08em;
+  margin-bottom:18px;
+}
+header.hero h1{
+  font-size:28px;
+  line-height:1.5;
+  margin:0 0 16px;
+  font-weight:700;
+}
+header.hero .lede{
+  font-size:15px;
+  line-height:1.85;
+  margin:0;
+  color:rgba(255,255,255,.95);
+}
+header.hero .meta{
+  margin-top:22px;
+  font-size:13px;
+  color:rgba(255,255,255,.85);
+  border-top:1px solid rgba(255,255,255,.3);
+  padding-top:14px;
+}
+.model-tag{
+  display:inline-block;
+  background:#fff;
+  color:var(--accent-dark);
+  font-size:12px;
+  font-weight:700;
+  border-radius:4px;
+  padding:3px 10px;
+  margin-right:8px;
+}
+.toc{
+  background:var(--accent-light);
+  border:1px solid #c7d2fe;
+  border-radius:10px;
+  padding:22px 24px;
+  margin:36px 0 44px;
+}
+.toc h2{
+  font-size:14px;
+  margin:0 0 12px;
+  color:var(--accent-dark);
+  letter-spacing:.06em;
+}
+.toc ol{margin:0;padding-left:1.3em;font-size:14.5px;}
+.toc li{margin-bottom:7px;}
+.toc a{color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(79,70,229,.35);}
+.toc a:hover{color:var(--accent-dark);}
+h2.chapter{
+  font-size:21px;
+  line-height:1.55;
+  margin:56px 0 20px;
+  padding-bottom:12px;
+  border-bottom:2px solid var(--accent);
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+}
+h2.chapter .num{
+  flex:0 0 auto;
+  background:var(--accent);
+  color:#fff;
+  font-size:13px;
+  border-radius:5px;
+  padding:3px 9px;
+  margin-top:5px;
+  font-weight:700;
+}
+h3{
+  font-size:17px;
+  margin:34px 0 14px;
+  padding-left:12px;
+  border-left:4px solid var(--accent-mid);
+  line-height:1.6;
+}
+p{margin:0 0 18px;}
+ul,ol{margin:0 0 18px;padding-left:1.4em;}
+li{margin-bottom:8px;}
+.callout{
+  background:var(--accent-light);
+  border-left:4px solid var(--accent);
+  border-radius:0 8px 8px 0;
+  padding:18px 20px;
+  margin:26px 0;
+  font-size:15px;
+}
+.callout.warn{
+  background:#fffbeb;
+  border-left-color:#d97706;
+}
+.callout strong{color:var(--accent-dark);}
+.callout.warn strong{color:#b45309;}
+.quote{
+  border-left:3px solid var(--line);
+  padding:4px 0 4px 18px;
+  margin:24px 0;
+  color:var(--sub);
+  font-size:15px;
+}
+.kpi-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:12px;
+  margin:28px 0;
+}
+.kpi{
+  border:1px solid var(--line);
+  border-radius:9px;
+  padding:16px 14px;
+  background:#fafafa;
+}
+.kpi .label{font-size:12px;color:var(--sub);display:block;margin-bottom:6px;line-height:1.5;}
+.kpi .value{font-size:21px;font-weight:700;color:var(--accent-dark);display:block;line-height:1.3;}
+.kpi .note{font-size:11.5px;color:var(--sub);display:block;margin-top:5px;line-height:1.5;}
+.table-scroll{overflow-x:auto;margin:26px 0;-webkit-overflow-scrolling:touch;}
+table{
+  border-collapse:collapse;
+  width:100%;
+  min-width:560px;
+  font-size:14px;
+}
+th,td{
+  border:1px solid var(--line);
+  padding:10px 12px;
+  text-align:left;
+  vertical-align:top;
+}
+th{background:var(--accent-light);font-weight:700;color:var(--accent-dark);}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;}
+tr.total td{background:#fafafa;font-weight:700;}
+.tnote{font-size:13px;color:var(--sub);margin:-14px 0 24px;}
+.flow{margin:28px 0;}
+.flow-step{
+  display:flex;
+  gap:14px;
+  align-items:flex-start;
+  margin-bottom:16px;
+}
+.flow-step .circle{
+  flex:0 0 auto;
+  width:30px;height:30px;
+  border-radius:50%;
+  background:var(--accent);
+  color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:14px;font-weight:700;
+  margin-top:2px;
+}
+.flow-step .body{flex:1 1 auto;font-size:15px;line-height:1.8;}
+.crosslink{
+  background:#f7f7f8;
+  border:1px solid var(--line);
+  border-radius:8px;
+  padding:14px 18px;
+  margin:24px 0;
+  font-size:14px;
+  color:var(--sub);
+}
+.crosslink strong{color:var(--ink);}
+.crosslink a{color:var(--accent-dark);}
+.watch{
+  background:#141032;
+  color:#f3f3f3;
+  border-radius:12px;
+  padding:32px 28px;
+  margin:56px 0 36px;
+}
+.watch h2{
+  font-size:19px;
+  margin:0 0 8px;
+  color:#fff;
+  letter-spacing:.04em;
+}
+.watch .sub{font-size:13px;color:#b4b0d4;margin:0 0 22px;}
+.watch ol{
+  list-style:none;
+  counter-reset:w;
+  margin:0;padding:0;
+}
+.watch li{
+  counter-increment:w;
+  position:relative;
+  padding-left:38px;
+  margin-bottom:18px;
+  font-size:14.5px;
+  line-height:1.8;
+}
+.watch li::before{
+  content:counter(w);
+  position:absolute;left:0;top:2px;
+  width:25px;height:25px;
+  border-radius:50%;
+  background:var(--accent-mid);
+  color:#141032;
+  font-weight:700;font-size:13px;
+  display:flex;align-items:center;justify-content:center;
+}
+.watch li strong{color:#c7d2fe;}
+.disclaimer{
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:#fafafa;
+  padding:20px 22px;
+  font-size:13px;
+  color:var(--sub);
+  line-height:1.85;
+  margin:40px 0 28px;
+}
+.disclaimer h3{
+  font-size:14px;
+  margin:0 0 10px;
+  padding:0;
+  border:none;
+  color:var(--ink);
+}
+.src{
+  font-size:13px;
+  color:var(--sub);
+  line-height:1.9;
+}
+.src h3{
+  font-size:14px;
+  margin:36px 0 12px;
+  padding:0;
+  border:none;
+  color:var(--ink);
+}
+.src ul{padding-left:1.2em;margin:0;}
+.src li{margin-bottom:6px;}
+.src a{color:var(--accent-dark);}
+@media (max-width:600px){
+  body{font-size:15.5px;}
+  header.hero{padding:40px 18px 36px;}
+  header.hero h1{font-size:22px;}
+  .wrap{padding:0 16px 60px;}
+  h2.chapter{font-size:18.5px;}
+  h3{font-size:16px;}
+  .watch{padding:26px 20px;border-radius:10px;}
+  .kpi .value{font-size:19px;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="inner">
+    <span class="eyebrow">米国製薬・バイオ決算シリーズ ㉗</span>
+    <h1>第3四半期の決算が、存在しない。27社目で「決算を比べる」という前提が崩れた</h1>
+    <p class="lede">Adagene（NASDAQ:ADAG）はケイマン諸島に設立され中国・蘇州に本社を置く企業で、米国では<strong>外国私募発行者（foreign private issuer）</strong>としてForm 6-Kおよび20-Fで開示しています。<strong>したがって四半期の財務諸表を出す義務がなく、本記事の時点で最も新しい財務開示は2026年上半期（6月30日まで、8月12日発表）です。</strong>そして上半期の1株当たり損失は前年と完全に同じ▲0.23ドルでした。</p>
+    <p class="meta"><span class="model-tag">創薬型</span>公開日：2026年12月5日／決算発表：2026年8月12日（2026年上半期）</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+<nav class="toc">
+  <h2>目次</h2>
+  <ol>
+    <li><a href="#c1">第3四半期の決算が、存在しない</a></li>
+    <li><a href="#c2">1株当たり損失が前年と完全に同じ ― 分母ケース10例目</a></li>
+    <li><a href="#c3">会社のEPSは普通株式ベース、株価はADS ― 1対1.25の食い違い</a></li>
+    <li><a href="#c4">初めて収益が立った ― 161万9,913ドル</a></li>
+    <li><a href="#c5">Non-GAAPとの差が、株式報酬1行で完全に一致する</a></li>
+    <li><a href="#c6">累積赤字3億4,516.4万ドルと、3つの完全一致</a></li>
+    <li><a href="#c7">現金+71.6%、ランウェイ「2028年後半まで」 ― ただし条件は未開示</a></li>
+    <li><a href="#c8">時点差が約4.5か月ある比較と、シリーズ27社</a></li>
+  </ol>
+</nav>
+
+<p>創薬型の7社目は<strong>Adagene（NASDAQ:ADAG）</strong>。独自のSAFEbody（精密マスキング）技術を基盤とし、主力候補薬は<strong>muzastotug（ムザストツグ、ADG126）</strong> ― マスク型の抗CTLA-4抗体です。ほかにADG138（HER2×CD3二重マスクT細胞エンゲージャー）があり、Sanofi、Incyte、Exelixis、ConjugateBioとの提携があります。</p>
+
+<h2 class="chapter" id="c1"><span class="num">①</span>第3四半期の決算が、存在しない</h2>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>Adageneは米国で外国私募発行者として開示しており、Form 20-F（年次）とForm 6-K（随時）を使います。四半期報告書（Form 10-Q）の提出義務がありません。</strong></p>
+<p style="margin:12px 0 0;">そのため<strong>本記事の時点で最も新しい財務開示は2026年上半期（1〜6月）で、2026年8月12日に発表されたものです。</strong>第3四半期および9か月累計の損益計算書・貸借対照表は、本記事で確認した範囲には存在しません。</p>
+</div>
+
+<p>2026年8月12日以降にAdageneが出した開示のうち、本記事で確認できたものを並べます。</p>
+
+<div class="flow">
+  <div class="flow-step">
+    <div class="circle">1</div>
+    <div class="body"><strong>2026年7月</strong>（Form 6-K）：6月30日時点の未監査の現金・現金同等物を<strong>1億2,790万ドル</strong>と記載。「暫定・未監査であり確定していない」「米国GAAPに基づく監査済財務諸表の代替として見るべきではない」と明記</div>
+  </div>
+  <div class="flow-step">
+    <div class="circle">2</div>
+    <div class="body"><strong>2026年8月12日</strong>（Form 6-K）：<strong>2026年上半期の財務結果</strong>と企業アップデート</div>
+  </div>
+  <div class="flow-step">
+    <div class="circle">3</div>
+    <div class="body"><strong>2026年9月22日</strong>（Form 6-K）：<strong>ADG138のIND（治験申請）が中国NMPAで了承</strong>。中国での第1相開始は2026年第4四半期見込み。財務数値の記載はなし</div>
+  </div>
+</div>
+
+<div class="callout">
+<p style="margin:0;">株価情報サイトは、Adageneの<strong>次の決算発表予想日を2027年3月31日</strong>としています（第三者提供の予想日で、会社が公表した日付ではありません）。これは年次報告（Form 20-F）の時期にあたります。</p>
+<p style="margin:12px 0 0;"><strong>つまり2026年上半期の数字が、次の年次報告まで最新の財務開示であり得ます。</strong></p>
+</div>
+
+<h3>シリーズで「開示の期間」が揃わなかった3例目</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>何が揃わなかったか</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/inmed-inm-q1.html">InMed（INM）</a></td><td>6月30日を期末とする会計年度。2026年9月30日終了四半期が「2027年度第1四半期」</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/puretech-health-prtc-h1.html">PureTech Health（PRTC）</a></td><td>英国上場で<strong>半期開示</strong>。四半期の損益計算書がない</td></tr>
+<tr class="total"><td>Adagene（ADAG）</td><td><strong>外国私募発行者で半期開示。第3四半期の財務諸表が存在しない</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;">入口記事④章では、29社を6つの事業モデルに分類しました。<strong>その分類は「読む順序の目次」であって、同じ指標で比べられることを意味しません。</strong>本シリーズはDARE・PRME・ALLOで「9か月累計の記載がない」ケースを、INMで「会計年度が違う」ケースを扱いました。</p>
+<p style="margin:12px 0 0;"><strong>ADAGでは、比べる対象の期間そのものが存在しません。</strong>26社で四半期の数字を並べてきた作業が、27社目で成立しなくなりました。</p>
+</div>
+
+<h2 class="chapter" id="c2"><span class="num">②</span>1株当たり損失が前年と完全に同じ ― 分母ケース10例目</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年上半期</th><th class="num">2025年上半期</th><th class="num">増減</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>ライセンス・提携収益</td><td class="num"><strong>161万9,913ドル</strong></td><td class="num">0ドル</td><td class="num"><strong>新規</strong></td></tr>
+<tr><td>研究開発費</td><td class="num">1,396万4,667ドル</td><td class="num">1,201万5,184ドル</td><td class="num">+16.2%</td></tr>
+<tr><td>管理費</td><td class="num">424万1,785ドル</td><td class="num">367万3,073ドル</td><td class="num">+15.5%</td></tr>
+<tr class="total"><td>営業費用 合計</td><td class="num">1,820万6,452ドル</td><td class="num">1,568万8,257ドル</td><td class="num">+16.1%</td></tr>
+<tr class="total"><td>営業損失</td><td class="num">▲1,658万6,539ドル</td><td class="num">▲1,568万8,257ドル</td><td class="num">5.7%拡大</td></tr>
+<tr><td>受取利息・投資収益</td><td class="num">137万6,774ドル</td><td class="num">121万4,108ドル</td><td class="num">+13.4%</td></tr>
+<tr><td>支払利息</td><td class="num">▲14万0,344ドル</td><td class="num">▲31万8,422ドル</td><td class="num">▲55.9%</td></tr>
+<tr><td>その他収益（純額）</td><td class="num">4万6,697ドル</td><td class="num">6万3,436ドル</td><td class="num">▲26.4%</td></tr>
+<tr class="total"><td>為替差損益（純額）</td><td class="num">▲16万9,880ドル</td><td class="num"><strong>+125万2,353ドル</strong></td><td class="num">―</td></tr>
+<tr class="total"><td>ワラント負債の公正価値変動</td><td class="num"><strong>▲97万3,556ドル</strong></td><td class="num">―</td><td class="num"><strong>新規</strong></td></tr>
+<tr><td>税引前損失</td><td class="num">▲1,644万6,848ドル</td><td class="num">▲1,347万6,782ドル</td><td class="num">22.0%拡大</td></tr>
+<tr><td>法人税（便益・費用）</td><td class="num">6万8,016ドル</td><td class="num">▲458ドル</td><td class="num">―</td></tr>
+<tr class="total"><td>純損失（株主帰属）</td><td class="num"><strong>▲1,637万8,832ドル</strong></td><td class="num">▲1,347万7,240ドル</td><td class="num"><strong>21.5%拡大</strong></td></tr>
+<tr class="total"><td>1株当たり損失（普通株式・基本／希薄化後）</td><td class="num"><strong>▲0.23ドル</strong></td><td class="num"><strong>▲0.23ドル</strong></td><td class="num"><strong>変わらず</strong></td></tr>
+<tr class="total"><td>加重平均株式数（普通株式）</td><td class="num">70,773,769株</td><td class="num">58,891,864株</td><td class="num"><strong>+20.2%</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※決算リリース記載値。表記は原数値を万ドル単位に換算したものです。増減率は編集部計算。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>純損失は21.5%拡大し、加重平均株式数は+20.2%増え、1株当たり損失は前年と完全に同じ▲0.23ドルになりました。</strong></p>
+<p style="margin:12px 0 0;">前年同期の株式数で計算すると<strong>▲0.28ドル</strong>です（編集部試算）。つまり<strong>0.05ドルの悪化が、分母の増加でちょうど打ち消されています。</strong></p>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">純損益の変化</th><th class="num">株式数の変化</th><th>EPSに起きたこと</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/biofrontera-bfri-q3.html">Biofrontera（BFRI）</a></td><td class="num">3.4%縮小</td><td class="num">+41.8%</td><td>改善の約89%が分母</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/acumen-abos-q3.html">Acumen（ABOS）</a></td><td class="num">4.1%縮小</td><td class="num">+19.4%</td><td>改善の約77.8%が分母</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/dare-bioscience-dare-q3.html">Daré（DARE）</a></td><td class="num">11.4%縮小</td><td class="num">+36.6%</td><td>改善の約67.7%が分母</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/prime-medicine-prme-q3.html">Prime Medicine（PRME）</a></td><td class="num">22.8%縮小</td><td class="num">+10.8%</td><td>改善の約20.0%が分母</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td class="num">101.8%拡大</td><td class="num">+5.1%</td><td>悪化の約9.8%しか緩和できず</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/absci-absi-q3.html">ABSI</a>／<a href="https://marketsupporter-ai.com/reports/inmed-inm-q1.html">INM</a>／<a href="https://marketsupporter-ai.com/reports/intellia-therapeutics-ntla-q3.html">NTLA</a>／<a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">ALLO</a></td><td class="num">いずれも拡大</td><td class="num">+19.5〜55.9%</td><td>符号を逆転させた</td></tr>
+<tr class="total"><td>Adagene（ADAG）</td><td class="num">21.5%拡大</td><td class="num">+20.2%</td><td><strong>EPSが前年と完全に同じ ― 動かなかった</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※いずれも編集部計算または編集部試算。期間の定義は各社で異なります（ADAGは上半期）。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>10社で確認して、EPSが前年と完全に同じになったのはADAGだけでした。</strong>分子が21.5%、分母が20.2%とほぼ同率で動いたためです。</p>
+<p style="margin:12px 0 0;"><strong>1株当たり損失だけを前年と並べると「変わらなかった」という結論になります。</strong>変わらなかったのは、2つの数字が同じ方向に同じくらい動いたからです。</p>
+</div>
+
+<h2 class="chapter" id="c3"><span class="num">③</span>会社のEPSは普通株式ベース、株価はADS ― 1対1.25の食い違い</h2>
+
+<p>Adageneの米国上場は<strong>ADS（米国預託株式）</strong>によるもので、<strong>1 ADSが普通株式1.25株</strong>にあたります。株価はADSに付きます。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">数値</th><th>単位</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>会社が開示した1株当たり損失（上半期）</td><td class="num"><strong>▲0.23ドル</strong></td><td><strong>普通株式</strong></td></tr>
+<tr class="total"><td>ADS換算（編集部試算）</td><td class="num"><strong>▲0.29ドル</strong></td><td><strong>ADS</strong></td></tr>
+<tr><td>発行済普通株式（2026年6月30日）</td><td class="num">83,929,180株</td><td>普通株式</td></tr>
+<tr><td>ADS換算（編集部計算）</td><td class="num">67,143,344 ADS</td><td>ADS</td></tr>
+<tr><td>株価情報サイトの「株式数」</td><td class="num">約67.14百万</td><td><strong>ADS数と一致</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※ADS換算は編集部計算または編集部試算。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>決算リリースは1株当たり損益を普通株式ベースでのみ記載し、ADS当たりの数字を出していません。</strong>一方で株価はADSに付いており、株価情報サイトが示すEPS（TTMベース）は▲0.37〜▲0.39ドルと、提供元によって異なります。</p>
+<p style="margin:12px 0 0;"><strong>会社の開示（普通株式）と株価の単位（ADS）が1対1.25で違うため、そのまま並べることはできません。</strong></p>
+</div>
+
+<div class="crosslink">
+<strong>ADS構造 ― シリーズ2例目：</strong><a href="https://marketsupporter-ai.com/reports/puretech-health-prtc-h1.html">PureTech Health（PRTC）</a>では、株価情報サイトが示す時価総額が提供元によって約10倍違い、原因はADS比率の扱いでした。<strong>ADAGでは同じADS構造が、1株当たり損益の単位に現れています。</strong>株式数の食い違いを扱った<a href="https://marketsupporter-ai.com/reports/aytu-biopharma-aytu-q1.html">AYTU</a>・<a href="https://marketsupporter-ai.com/reports/sana-biotechnology-sana-q3.html">SANA</a>・<a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">ALLO</a>の3社とは性質が違います ― <strong>あちらはサイトの数値が会社開示と合わない話で、こちらは両方とも正しいが単位が違う話です。</strong>
+</div>
+
+<h2 class="chapter" id="c4"><span class="num">④</span>初めて収益が立った ― 161万9,913ドル</h2>
+
+<div class="kpi-grid">
+  <div class="kpi">
+    <span class="label">2026年上半期の収益</span>
+    <span class="value">161万9,913ドル</span>
+    <span class="note">全額がライセンス・提携収益</span>
+  </div>
+  <div class="kpi">
+    <span class="label">2025年上半期の収益</span>
+    <span class="value">0ドル</span>
+    <span class="note">決算リリース記載値</span>
+  </div>
+  <div class="kpi">
+    <span class="label">収益 ÷ 営業費用</span>
+    <span class="value">約8.9%</span>
+    <span class="note">編集部計算</span>
+  </div>
+  <div class="kpi">
+    <span class="label">創薬型7社で最も高い比率</span>
+    <span class="value">ADAG</span>
+    <span class="note">NTLA約5.5%、PRME約9.5%※</span>
+  </div>
+</div>
+
+<p class="tnote">※PRMEの約9.5%は四半期（売上421.3万ドル÷営業費用4,413.9万ドル）の編集部計算で、ADAGの約8.9%は上半期の編集部計算です。期間が異なるため厳密な比較はできません。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">売上÷営業費用</th><th>売上の中身</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/abvc-biopharma-abvc-q3.html">ABVC</a>／<a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">VKTX</a>／<a href="https://marketsupporter-ai.com/reports/sana-biotechnology-sana-q3.html">SANA</a>／<a href="https://marketsupporter-ai.com/reports/acumen-abos-q3.html">ABOS</a>／<a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">ALLO</a></td><td class="num">0%</td><td>売上の記載なし、またはゼロ</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/intellia-therapeutics-ntla-q3.html">Intellia（NTLA）</a></td><td class="num">約5.5%</td><td>提携（全額）</td></tr>
+<tr class="total"><td>Adagene（ADAG）</td><td class="num"><strong>約8.9%</strong>（上半期）</td><td><strong>ライセンス・提携（全額）</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/prime-medicine-prme-q3.html">Prime Medicine（PRME）</a></td><td class="num">約9.5%</td><td>提携（全額・関連当事者）</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※いずれも編集部計算。期間・会計基準は各社で異なります。</p>
+
+<div class="callout">
+<p style="margin:0;">創薬型7社のうち5社は売上がゼロ（または記載なし）で、<strong>売上がある2社（NTLA・PRME）はいずれも全額が提携収益でした。ADAGも全額がライセンス・提携収益です。</strong></p>
+<p style="margin:12px 0 0;"><strong>創薬型で「売上がある」ことは、7社すべてで製品が売れていることを意味しませんでした。</strong>なお決算リリースは収益の相手先を明示していません。同リリースはSanofi、Incyte、Exelixis、ConjugateBioとの提携を記載しています。</p>
+</div>
+
+<h2 class="chapter" id="c5"><span class="num">⑤</span>Non-GAAPとの差が、株式報酬1行で完全に一致する</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年上半期</th><th class="num">2025年上半期</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>GAAP 純損失</td><td class="num">▲1,637万8,832ドル</td><td class="num">▲1,347万7,240ドル</td></tr>
+<tr><td>株式報酬費用</td><td class="num">213万1,758ドル</td><td class="num">203万0,335ドル</td></tr>
+<tr class="total"><td>Non-GAAP 純損失</td><td class="num">▲1,424万7,074ドル</td><td class="num">▲1,144万6,905ドル</td></tr>
+<tr><td>差（編集部計算）</td><td class="num">213万1,758ドル</td><td class="num">203万0,335ドル</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout">
+<p style="margin:0;"><strong>GAAPとNon-GAAPの差は、両期間とも株式報酬費用の金額とぴったり一致します</strong>（編集部計算で検証）。</p>
+<ul style="margin:12px 0 0;">
+<li>2026年上半期：1,637万8,832ドル − 213万1,758ドル ＝ <strong>1,424万7,074ドル</strong></li>
+<li>2025年上半期：1,347万7,240ドル − 203万0,335ドル ＝ <strong>1,144万6,905ドル</strong></li>
+</ul>
+<p style="margin:12px 0 0;"><strong>調整の中身が1行で説明できます。</strong></p>
+</div>
+
+<div class="crosslink">
+<strong>Non-GAAPの調整 ― シリーズの比較：</strong><a href="https://marketsupporter-ai.com/reports/sana-biotechnology-sana-q3.html">Sana（SANA）</a>でも、GAAPとNon-GAAPの差が「成功支払い・偶発対価」の1行と完全に一致しました。<strong>ADAGは2例目で、1行の中身は株式報酬です。</strong><a href="https://marketsupporter-ai.com/reports/harrow-hrow-q3.html">HROW</a>の調整後EPSは複数項目で、しかもGAAPより小さい値でした。<strong>同じ「Non-GAAP」という言葉が、会社によって中身の数も向きも違います。</strong>なおNon-GAAP純損失は24.5%拡大しており、GAAPの21.5%拡大よりも大きい値です（編集部計算）。
+</div>
+
+<h2 class="chapter" id="c6"><span class="num">⑥</span>累積赤字3億4,516.4万ドルと、3つの完全一致</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年6月30日</th><th class="num">2025年12月31日</th><th class="num">増減</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>現金・現金同等物</td><td class="num"><strong>1億2,790万9,840ドル</strong></td><td class="num">7,452万3,782ドル</td><td class="num"><strong>+71.6%</strong></td></tr>
+<tr><td>総資産</td><td class="num">1億3,357万5,568ドル</td><td class="num">7,826万3,297ドル</td><td class="num">+70.7%</td></tr>
+<tr><td>総負債</td><td class="num">2,757万2,150ドル</td><td class="num">2,636万3,750ドル</td><td class="num">+4.6%</td></tr>
+<tr><td>メザニン持分（シリーズA優先株）</td><td class="num">1,655万0,000ドル</td><td class="num">1,655万0,000ドル</td><td class="num">変化なし</td></tr>
+<tr class="total"><td>株主資本</td><td class="num"><strong>8,945万3,418ドル</strong></td><td class="num">3,534万9,547ドル</td><td class="num"><strong>+153.1%</strong></td></tr>
+<tr class="total"><td>累積赤字</td><td class="num"><strong>▲3億4,516万3,832ドル</strong></td><td class="num">▲3億2,878万5,000ドル</td><td class="num">+5.0%</td></tr>
+<tr><td>発行済普通株式</td><td class="num">83,929,180株</td><td class="num">59,231,993株</td><td class="num">+41.7%</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※増減率は編集部計算。授権普通株式数は640,000,000株です。</p>
+
+<div class="callout">
+<p style="margin:0;">この決算リリースでは、<strong>3つの照合がぴったり合いました</strong>（いずれも編集部計算で検証）。</p>
+<ol style="margin:12px 0 0;">
+<li><strong>総負債＋メザニン持分＋株主資本 ＝ 総資産</strong>（2,757万2,150＋1,655万0,000＋8,945万3,418＝<strong>1億3,357万5,568ドル</strong>）</li>
+<li><strong>累積赤字の増加 ＝ 上半期の純損失</strong>（3億4,516万3,832 − 3億2,878万5,000 ＝ <strong>1,637万8,832ドル</strong>）</li>
+<li><strong>GAAP純損失 − 株式報酬 ＝ Non-GAAP純損失</strong>（⑤章）</li>
+</ol>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;">株主資本比率は<strong>約67.0%</strong>です（編集部計算）。<strong>ただしメザニン持分1,655万ドル（シリーズA優先株）は負債と資本のどちらにも区分されない中間区分であり、株主資本には含まれていません。</strong></p>
+<p style="margin:12px 0 0;">創薬型7社の株主資本比率を並べます（いずれも編集部計算。会計基準と区分が各社で異なります）。</p>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">株主資本比率</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">Allogene（ALLO）</a></td><td class="num">約76.8%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/intellia-therapeutics-ntla-q3.html">Intellia（NTLA）</a></td><td class="num">約67.9%</td></tr>
+<tr class="total"><td>Adagene（ADAG）</td><td class="num"><strong>約67.0%</strong>（メザニン持分を除く）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td class="num">約60.2%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/sana-biotechnology-sana-q3.html">Sana（SANA）</a></td><td class="num">約48.0%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/acumen-abos-q3.html">Acumen（ABOS）</a></td><td class="num">約40.4%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/prime-medicine-prme-q3.html">Prime Medicine（PRME）</a></td><td class="num">約3.9%</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 class="chapter" id="c7"><span class="num">⑦</span>現金+71.6%、ランウェイ「2028年後半まで」 ― ただし条件は未開示</h2>
+
+<p>会社は現金の増加要因として、<strong>2026年4月の引受公募</strong>と<strong>ATM（市場売出）プログラム</strong>を挙げ、ランウェイを<strong>「2028年後半まで延びる」</strong>と記載しています。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th>決算リリースの記載</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>2026年4月の引受公募</td><td>ADSの引受公募を完了。<strong>総額約7,000万ドル</strong></td></tr>
+<tr><td>同公募の株数・価格・純手取り</td><td><strong>いずれも記載なし</strong></td></tr>
+<tr class="total"><td>ATMプログラム</td><td>言及あり。<strong>金額の記載なし</strong></td></tr>
+<tr><td>ランウェイ</td><td><strong>「2028年後半まで」</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>発行済普通株式は6か月で59,231,993株から83,929,180株へ、+41.7%増えています</strong>（編集部計算）。<strong>一方で公募の株数と価格、ATMの金額は決算リリースに記載がありません。</strong></p>
+<p style="margin:12px 0 0;">前日の<a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">ALLO</a>では、株式数が+55.9%増えていながら<strong>調達手段そのものの記載がありませんでした。</strong><strong>ADAGは手段（公募とATM）と公募の総額を記載し、条件を記載していません。</strong></p>
+</div>
+
+<h3>ランウェイの開示 ― 創薬型7社の比較</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>会社のランウェイ表現</th><th>前提の時点</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">Allogene（ALLO）</a></td><td>2029年まで</td><td>2026年9月30日</td></tr>
+<tr class="total"><td>Adagene（ADAG）</td><td><strong>2028年後半まで</strong></td><td><strong>2026年6月30日</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/intellia-therapeutics-ntla-q3.html">Intellia（NTLA）</a></td><td>少なくとも2028年まで</td><td>2026年9月30日</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/sana-biotechnology-sana-q3.html">Sana（SANA）</a></td><td>2027年半ばまで</td><td>2026年9月30日</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/prime-medicine-prme-q3.html">Prime Medicine（PRME）</a></td><td>2027年を通じて</td><td>2026年9月30日＋その後の増資</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/acumen-abos-q3.html">Acumen（ABOS）</a></td><td>2027年初頭まで</td><td>2026年9月30日</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td>四半期の消費約1億ドルを提示</td><td>2026年9月30日</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout">
+<p style="margin:0;"><strong>ADAGのランウェイ見通しだけが、2026年6月30日時点を前提にしています。</strong>他の6社は9月30日時点です。<strong>本記事の時点で、2026年7月以降のADAGの現金の動きは確認できません。</strong></p>
+<p style="margin:12px 0 0;">そのため<strong>本記事では、他社で行ってきた「現金÷四半期の消費額」というランウェイの編集部試算を行いません。</strong>分母にあたる直近の消費額が確認できないためです。上半期の営業損失1,658万6,539ドルを2で割った四半期平均は829万3,270ドルですが、<strong>これは1〜6月の平均であり、7月以降のペースを示すものではありません。</strong></p>
+</div>
+
+<h2 class="chapter" id="c8"><span class="num">⑧</span>時点差が約4.5か月ある比較と、シリーズ27社</h2>
+
+<h3>株価</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">数値</th><th>時点</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>直近の終値</td><td class="num"><strong>1.71ドル</strong>（ADS）</td><td><strong>2026年11月13日</strong></td></tr>
+<tr><td>52週高値</td><td class="num">4.85ドル</td><td>―</td></tr>
+<tr><td>52週安値</td><td class="num">提供元により1.267〜1.50ドル</td><td>―</td></tr>
+<tr class="total"><td>52週高値からの下落率</td><td class="num"><strong>約▲64.7%</strong>（編集部計算）</td><td>―</td></tr>
+<tr class="total"><td>時価総額</td><td class="num">約1億1,482万ドル</td><td>2026年11月13日（第三者提供）</td></tr>
+<tr><td>次の決算発表予想日</td><td class="num">2027年3月31日</td><td>第三者提供の予想日</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※株価および時価総額は株価情報サイトの掲載値で、提供元により値と取得時点が異なります。<strong>52週安値は提供元で1.267ドル、1.30ドル、1.50ドルと食い違っています。</strong>決算発表日（2026年8月12日）前後の日次終値は取得できませんでした。</p>
+
+<div class="kpi-grid">
+  <div class="kpi">
+    <span class="label">現金・現金同等物</span>
+    <span class="value">1億2,790.98万ドル</span>
+    <span class="note">2026年6月30日</span>
+  </div>
+  <div class="kpi">
+    <span class="label">時価総額</span>
+    <span class="value">約1億1,482万ドル</span>
+    <span class="note">2026年11月13日</span>
+  </div>
+  <div class="kpi">
+    <span class="label">現金等 ÷ 時価総額</span>
+    <span class="value">約111.4%</span>
+    <span class="note">編集部試算</span>
+  </div>
+  <div class="kpi">
+    <span class="label">2つの時点の差</span>
+    <span class="value">約4.5か月</span>
+    <span class="note">シリーズで最大</span>
+  </div>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>現金等÷時価総額は約111.4%、時価総額から現金等を引くと約▲1,309万ドルです</strong>（いずれも編集部試算）。</p>
+<p style="margin:12px 0 0;"><strong>ただしこの計算の時点差は、本シリーズで最も大きいものです。</strong></p>
+<ul style="margin:12px 0 0;">
+<li>現金は<strong>2026年6月30日時点</strong>、時価総額は<strong>2026年11月13日時点</strong>で、<strong>約4.5か月</strong>離れています</li>
+<li><strong>その間の財務開示が存在しません。</strong>7月以降の現金の動きは確認できません</li>
+<li>総負債2,757万2,150ドル、メザニン持分1,655万ドルがあります</li>
+<li>時価総額は第三者提供の値で、発行済株式数の基準日は確認できていません</li>
+</ul>
+<p style="margin:12px 0 0;"><strong>本記事は株価水準、企業価値、割安・割高について、いかなる見解も示していません。</strong></p>
+</div>
+
+<p>参考として、同じ計算を他社と並べます。<strong>各社で時点差の大きさが違うため、同列に比較できる数値ではありません。</strong></p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">現金等 ÷ 時価総額</th><th>時点差</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/acumen-abos-q3.html">Acumen（ABOS）</a></td><td class="num">約582.7%</td><td>約1.8か月（間に開発中止）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/fortress-biotech-fbio-q3.html">Fortress（FBIO）</a></td><td class="num">約229.3%（連結）</td><td>―</td></tr>
+<tr class="total"><td>Adagene（ADAG）</td><td class="num"><strong>約111.4%</strong></td><td><strong>約4.5か月（間の開示なし）</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">Allogene（ALLO）</a></td><td class="num">約93.0%</td><td>株価が決算の10日前</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/intellia-therapeutics-ntla-q3.html">Intellia（NTLA）</a></td><td class="num">約35.6%</td><td>―</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td class="num">約32.1%</td><td>―</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/prime-medicine-prme-q3.html">Prime Medicine（PRME）</a></td><td class="num">約27.3%（プロフォーマ）</td><td>―</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/sana-biotechnology-sana-q3.html">Sana（SANA）</a></td><td class="num">約20.2%</td><td>―</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※いずれも編集部計算または編集部試算。現金等の定義、株式数の扱い、株価と貸借対照表の時点が各社で異なります。</p>
+
+<h3>パイプラインの進捗（会社の開示）</h3>
+
+<ul>
+<li><strong>muzastotug（ADG126）＋ペムブロリズマブ、MSS CRC（第1b/2相）</strong>：2026年4月の更新データで、<strong>20mg/kg併合コホートの確認ORRは31%</strong>、中央値PFS 6.7か月、OSは未到達。<strong>20mg/kg負荷用量コホートはORR 36%（5/14）、中央値PFS 15.4か月。</strong>10mg/kg併合はORR 13%、PFS 4.8か月、OS 19.8か月。67人全体で中止率4%、用量制限毒性なし、グレード4・5の治療関連有害事象なし（グレード3は10mg/kgで15%、20mg/kgで38%）</li>
+<li><strong>無作為化第2相</strong>が登録中。<strong>結果は2027年前半見込み</strong>。用量レジメン確定後、<strong>登録試験は2027年見込み</strong>。FDA Fast Track指定、Project Optimusの下でFDAと整合</li>
+<li><strong>1次治療HCC（アテゾリズマブ＋ベバシズマブとの3剤併用）</strong>：6人でORR 66.7%（HCC用修正RECIST v1.1）、中央値PFS 8.2か月。対照群40人はORR 32.5%、PFS 5.5か月。グレード3以上の治療関連有害事象は50% vs 45%</li>
+<li><strong>術前補助CRC（医師主導第2相）</strong>：最大20mg/kg、最大20人、主要評価項目は主要病理学的反応</li>
+<li><strong>ADG138</strong>（HER2×CD3二重マスクT細胞エンゲージャー）：<strong>2026年9月22日に中国NMPAがIND了承</strong>。中国での第1相開始は2026年第4四半期見込み</li>
+<li><strong>提携</strong>：Sanofi（グローバル第1/2相バスケット試験、投与開始、Sanofiが主導）、Incyte（INCA33890との第1相、2026年後半開始見込み）、Exelixis（XB404 ADC、IND申請準備中）、ConjugateBio（二重特異性ADC）</li>
+</ul>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>muzastotug（ADG126）、ADG138、XB404はいずれも承認前の候補薬です。</strong>ORR、PFS、OSの数値、FDA Fast Track指定、Project Optimusの下でのFDAとの整合、INDの了承、登録試験の計画は、いずれも試験の成否や承認を保証するものではありません。<strong>引用した有効性データは患者数が少ない早期段階の試験のものを含み（HCCの3剤併用は6人、3剤併用MSS CRCは各群4〜5人）、対照群との比較ができないものもあります。</strong>本記事は試験の成否、承認の可否、開発の時期について、いかなる見解も示していません。</p>
+</div>
+
+<h3>シリーズ27社 ― 株価反応が取得できた16社</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>決算の見え方</th><th class="num">発表後の株価</th></tr>
+</thead>
+<tbody>
+<tr><td>Butterfly Network（BFLY）</td><td>売上+52%、粗利率改善</td><td class="num">翌日▲3.84%</td></tr>
+<tr><td>Repligen（RGEN）</td><td>GAAP営業損失（減損）</td><td class="num">+4.5%</td></tr>
+<tr><td>RoyaltyPharma（RPRX）</td><td>ガイダンス引き上げ</td><td class="num">下落</td></tr>
+<tr><td>Ligand（LGND）</td><td>ロイヤルティ+51%</td><td class="num">ほぼ変わらず</td></tr>
+<tr><td>Innoviva（INVA）</td><td>営業利益+21.9%、EPSは予想を1.55ドル下回る</td><td class="num">52週安値</td></tr>
+<tr><td>Schrödinger（SDGR）</td><td>純損失拡大</td><td class="num">1年来高値圏</td></tr>
+<tr><td>Recursion（RXRX）</td><td>決算＋第2相データ</td><td class="num">+3.1%</td></tr>
+<tr><td>Roivant（ROIV）</td><td>売上が約22.4倍</td><td class="num">1週間後は発表前と同水準</td></tr>
+<tr><td>BridgeBio（BBIO）</td><td>営業損失が一回限り要因で縮小</td><td class="num">+5.96%</td></tr>
+<tr><td>Collegium（COLL）</td><td>営業利益▲53.7%、ガイダンス据え置き</td><td class="num">+6.29%</td></tr>
+<tr><td>Harrow（HROW）</td><td>ガイダンス半減、臨床は主要評価項目未達</td><td class="num">+10.52%</td></tr>
+<tr><td>Aytu（AYTU）</td><td>営業損失2.61倍、同時に買収合意</td><td class="num">+46.15%</td></tr>
+<tr><td>Daré（DARE）</td><td>営業損失15.8%改善（助成金相殺）</td><td class="num">▲11.13%</td></tr>
+<tr><td>Viking（VKTX）</td><td>純損失101.8%拡大、EPSは予想を約46%下回る</td><td class="num">時間外▲2.79%</td></tr>
+<tr><td>Intellia（NTLA）</td><td>純損失25.8%拡大、EPSは改善、BLA受理・優先審査</td><td class="num">「約10%下落」と報道</td></tr>
+<tr><td>Acumen（ABOS）</td><td>純損失4.1%縮小 ― その4日後に第2相未達と開発中止</td><td class="num">10月は▲89.9%</td></tr>
+<tr class="total"><td>Adagene（ADAG）</td><td><strong>上半期の純損失21.5%拡大、EPSは前年と同じ▲0.23ドル</strong></td><td class="num"><strong>取得できず</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<p>27社のうち株価の反応が確認できたのは16社です。並べても、<strong>決算の内容と株価の方向に一貫した関係は見当たりません。</strong>本記事は株価の方向について見解を示すものではありません。</p>
+
+<div class="watch">
+  <h2>WHAT TO WATCH</h2>
+  <p class="sub">Adagene（ADAG）について、今後の開示で確認したい6点</p>
+  <ol>
+    <li><strong>次の財務開示の時期</strong>。本記事の時点で最新は2026年上半期（8月12日発表）で、<strong>株価情報サイトは次の決算発表予想日を2027年3月31日としています</strong>（第三者提供の予想日）。年次報告（Form 20-F）までに随時のForm 6-Kで現金残高が示される可能性はありますが、<strong>四半期の損益計算書が出る義務はありません。</strong></li>
+    <li><strong>2026年7月以降の現金の動き</strong>。6月30日時点は1億2,790.98万ドル、会社のランウェイは「2028年後半まで」です。<strong>本記事では、他社で行ってきた「現金÷四半期の消費額」の試算を行っていません。</strong>分母にあたる直近の消費額が確認できないためです。</li>
+    <li><strong>4月の公募とATMの条件</strong>。発行済普通株式は6か月で+41.7%増えましたが、<strong>公募の株数・価格・純手取りとATMの金額は決算リリースに記載がありません。</strong>目論見書補遺（424B5）およびForm 20-Fで確認する必要があります。</li>
+    <li><strong>無作為化第2相の結果（2027年前半見込み）</strong>。muzastotugの用量最適化試験で、結果を受けて登録試験が2027年見込みとされています。<strong>ただし計画は実施や成否を保証しません。</strong>前日のABOSは、決算の4日後に第2相が主要評価項目未達となりました。</li>
+    <li><strong>収益の行</strong>。上半期は161万9,913ドルで<strong>全額がライセンス・提携収益</strong>、前年同期はゼロでした。<strong>相手先は決算リリースに明示されていません。</strong>この行が継続的なものか、契約上の特定の時期に集中するものかが、次の開示での確認点です。</li>
+    <li><strong>ADS当たりの開示</strong>。会社は1株当たり損益を<strong>普通株式ベースでのみ</strong>記載しています（1 ADS＝普通株式1.25株）。<strong>株価はADSに付いているため、両者をそのまま並べることはできません。</strong>ADS当たりの数字が開示されるかが確認点です。</li>
+  </ol>
+</div>
+
+<div class="disclaimer">
+<h3>免責事項</h3>
+<p style="margin:0 0 10px;">本記事は情報提供を目的としたものであり、特定の金融商品の売買を推奨するものではありません。投資判断はご自身の責任で行ってください。</p>
+<p style="margin:0 0 10px;">本記事の数値は2026年12月5日時点で確認できた公開情報に基づきます。<strong>Adageneは米国で外国私募発行者として開示しており、四半期報告書の提出義務がありません。本記事で扱う財務数値は2026年6月30日に終了した6か月間および同日時点の貸借対照表のもので、第3四半期および9か月累計の数値は本記事で確認した範囲には存在しません。</strong>他社の四半期の数値と並べる際は、期間の定義が異なることにご注意ください。株価および時価総額は株価情報サイトの掲載値で、提供元により値と取得時点が異なります（直近の終値は2026年11月13日時点）。<strong>52週安値は提供元により1.267ドル、1.30ドル、1.50ドルと食い違っています。</strong>株価は日々変動します。<strong>決算発表日（2026年8月12日）前後の日次終値は取得できませんでした。</strong>次の決算発表予想日（2027年3月31日）は第三者提供の予想日で、会社が公表した日付ではありません。</p>
+<p style="margin:0 0 10px;">「編集部計算」「編集部試算」と記した数値は、公表値をもとに編集部が算出した推計値です。増減率、前年同期の株式数で計算した1株当たり損失、ADS換算の1株当たり損失とADS数、収益÷営業費用、株主資本比率、貸借対照表とNon-GAAPと累積赤字の照合、上半期の営業損失の四半期平均、52週高値からの下落率、現金等÷時価総額、時価総額から現金等を差し引いた額はいずれも編集部計算または編集部試算であり、会社が開示した指標ではありません。<strong>加重平均株式数は期間中の平均値であり、期末の発行済株式数とは異なります。</strong>Non-GAAP指標は会社が独自に定義したもので、GAAPに代替するものではありません。他社との比較に用いた数値には、各社の決算リリース記載の増減率から逆算した推計値を含みます。<strong>株主資本比率はメザニン持分（シリーズA優先株）1,655万ドルを含まない値であり、会計基準と区分が各社で異なるため同列に比較できるものではありません。</strong></p>
+<p style="margin:0 0 10px;"><strong>現金等÷時価総額および時価総額から現金等を差し引いた額は、現金が2026年6月30日時点、時価総額が2026年11月13日時点で、約4.5か月の時点差があります。その間の財務開示が存在せず、2026年7月以降の現金の動きは確認できません。</strong>総負債2,757万2,150ドル、メザニン持分1,655万ドルがあります。時価総額は第三者提供の値で、発行済株式数の基準日は確認できていません。<strong>したがってこれらの数値は他社と同列に比較できるものではなく、企業価値を示すものでもありません。</strong>2026年4月の公募の株数・価格・純手取り、ATMプログラムの金額、ライセンス・提携収益の相手先、総負債の内訳、メザニン持分の条件、ワラント負債の内容と条件は、いずれも本記事で確認した決算リリースから確認できませんでした。Form 20-F、目論見書補遺（424B5）その他の提出書類は参照しておらず、決算説明会のトランスクリプトも確認していません。2026年7月のForm 6-Kに記載された現金残高は、会社自身が「暫定・未監査であり確定していない」「米国GAAPに基づく監査済財務諸表の代替として見るべきではない」と明記しているものです。</p>
+<p style="margin:0;">muzastotug（ADG126）、ADG138、XB404およびSAFEbody提携下の候補薬はいずれも承認前の候補薬です。ORR、中央値PFS、中央値OSの数値、FDA Fast Track指定、Project Optimusの下でのFDAとの整合、中国NMPAによるINDの了承、無作為化第2相の結果見込みおよび登録試験の計画は、いずれも試験の成否や承認を保証するものではありません。<strong>引用した有効性データには患者数が少ない早期段階の試験のものが含まれ（1次治療HCCの3剤併用はmuzastotug群6人、3剤併用のMSS CRCは各群4〜5人、20mg/kg負荷用量コホートは14人）、対照群との比較ができないものもあります。異なる試験・異なるコホート間の数値を直接比較することはできません。</strong>本記事は試験の成否、承認の可否、開発の時期、ならびに株価水準、企業価値、割安・割高について、いかなる見解も示していません。<strong>「記載がない」「確認できなかった」「存在しない」という表現は確認できた資料の範囲における記載であり、Form 20-Fその他の書類における開示の有無を示すものでも、開示の不存在を断定するものでもありません。</strong></p>
+</div>
+
+<div class="src">
+<h3>主な参照資料</h3>
+<ul>
+<li>Adagene Inc.「Adagene Reports Six Months 2026 Financial Results and Provides Corporate Updates」（2026年8月12日、Form 6-K 添付資料99.1）<a href="https://www.sec.gov/Archives/edgar/data/0001818838/000110465926094468/adag-20260812xex99d1.htm">sec.gov</a>／<a href="https://investor.adagene.com/news-releases/news-release-details/adagene-reports-six-months-2026-financial-results-and-provides">investor.adagene.com</a></li>
+<li>Adagene Inc. Form 6-K（2026年8月、本文）<a href="https://www.sec.gov/Archives/edgar/data/0001818838/000110465926094468/adag-20260812x6k.htm">sec.gov</a></li>
+<li>Adagene Inc. Form 6-K（2026年7月、6月30日時点の暫定現金残高）<a href="https://www.sec.gov/Archives/edgar/data/0001818838/000110465926080580/tm2619738d1_6k.htm">sec.gov</a></li>
+<li>Adagene Inc.「Adagene Announces NMPA Clearance of Investigational New Drug Application for ADG138」（2026年9月22日、Form 6-K 添付資料99.1）<a href="https://www.sec.gov/Archives/edgar/data/0001818838/000110465926109485/tm2625845d1_ex99-1.htm">sec.gov</a></li>
+<li>株価・時価総額・決算発表予想日 <a href="https://www.fool.com/quote/nasdaq/adag/">fool.com</a>／<a href="https://stockanalysis.com/stocks/ADAG">stockanalysis.com</a>／ADS比率 <a href="https://markets.financialcontent.com/stocks/quote/nq:adag">markets.financialcontent.com</a></li>
+</ul>
+</div>
+
+<div class="crosslink" style="margin-top:36px;">
+<strong>シリーズ記事：</strong><a href="https://marketsupporter-ai.com/reports/us-pharma-biotech-earnings-guide.html">入口記事：なぜ米国の製薬・バイオ株は、決算1本で株価が倍にも半分にもなるのか</a>／<a href="https://marketsupporter-ai.com/reports/acumen-abos-q3.html">㉖Acumen Pharmaceuticals（ABOS）― 決算リリースは「トップラインは11月」と書いた。4日後に出て、未達だった</a>／<a href="https://marketsupporter-ai.com/reports/puretech-health-prtc-h1.html">⑬PureTech Health（PRTC）― 黒字転換の中身は非現金の評価益</a>／<a href="https://marketsupporter-ai.com/reports/inmed-inm-q1.html">⑳InMed Pharmaceuticals（INM）― 会社が「現金は11月中旬まで」と書いた決算</a>
+</div>
+
+</div>
+</body>
+</html>
