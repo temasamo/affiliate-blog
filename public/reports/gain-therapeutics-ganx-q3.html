@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gain Therapeutics（GANX）2026年Q3決算分析｜決算リリースにランウェイの記載がない。10-Qには「重要な疑義」がある</title>
+<meta name="description" content="Gain Therapeutics（NASDAQ:GANX）2026年第3四半期決算を一次資料から分析。決算リリースにランウェイも継続企業の前提の記載もなく、同日のForm 10-Qには「重要な疑義」と「2027年第2四半期を超えるには追加資本が必要」。シリーズ初の明確な予想上振れと、創薬型8社の総括も掲載します。">
+<style>
+:root{
+  --accent:#4f46e5;
+  --accent-dark:#3730a3;
+  --accent-mid:#818cf8;
+  --accent-light:#eef2ff;
+  --ink:#1a1a1a;
+  --sub:#555;
+  --line:#e5e5e5;
+  --bg:#ffffff;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.9;
+  font-size:16px;
+  -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px 80px;}
+header.hero{
+  background:linear-gradient(135deg,var(--accent-dark) 0%,var(--accent) 55%,var(--accent-mid) 100%);
+  color:#fff;
+  padding:56px 20px 48px;
+}
+header.hero .inner{max-width:780px;margin:0 auto;}
+.eyebrow{
+  display:inline-block;
+  background:rgba(255,255,255,.2);
+  border:1px solid rgba(255,255,255,.5);
+  border-radius:999px;
+  padding:5px 14px;
+  font-size:12px;
+  letter-spacing:.08em;
+  margin-bottom:18px;
+}
+header.hero h1{
+  font-size:28px;
+  line-height:1.5;
+  margin:0 0 16px;
+  font-weight:700;
+}
+header.hero .lede{
+  font-size:15px;
+  line-height:1.85;
+  margin:0;
+  color:rgba(255,255,255,.95);
+}
+header.hero .meta{
+  margin-top:22px;
+  font-size:13px;
+  color:rgba(255,255,255,.85);
+  border-top:1px solid rgba(255,255,255,.3);
+  padding-top:14px;
+}
+.model-tag{
+  display:inline-block;
+  background:#fff;
+  color:var(--accent-dark);
+  font-size:12px;
+  font-weight:700;
+  border-radius:4px;
+  padding:3px 10px;
+  margin-right:8px;
+}
+.toc{
+  background:var(--accent-light);
+  border:1px solid #c7d2fe;
+  border-radius:10px;
+  padding:22px 24px;
+  margin:36px 0 44px;
+}
+.toc h2{
+  font-size:14px;
+  margin:0 0 12px;
+  color:var(--accent-dark);
+  letter-spacing:.06em;
+}
+.toc ol{margin:0;padding-left:1.3em;font-size:14.5px;}
+.toc li{margin-bottom:7px;}
+.toc a{color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(79,70,229,.35);}
+.toc a:hover{color:var(--accent-dark);}
+h2.chapter{
+  font-size:21px;
+  line-height:1.55;
+  margin:56px 0 20px;
+  padding-bottom:12px;
+  border-bottom:2px solid var(--accent);
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+}
+h2.chapter .num{
+  flex:0 0 auto;
+  background:var(--accent);
+  color:#fff;
+  font-size:13px;
+  border-radius:5px;
+  padding:3px 9px;
+  margin-top:5px;
+  font-weight:700;
+}
+h3{
+  font-size:17px;
+  margin:34px 0 14px;
+  padding-left:12px;
+  border-left:4px solid var(--accent-mid);
+  line-height:1.6;
+}
+p{margin:0 0 18px;}
+ul,ol{margin:0 0 18px;padding-left:1.4em;}
+li{margin-bottom:8px;}
+.callout{
+  background:var(--accent-light);
+  border-left:4px solid var(--accent);
+  border-radius:0 8px 8px 0;
+  padding:18px 20px;
+  margin:26px 0;
+  font-size:15px;
+}
+.callout.warn{
+  background:#fffbeb;
+  border-left-color:#d97706;
+}
+.callout strong{color:var(--accent-dark);}
+.callout.warn strong{color:#b45309;}
+.quote{
+  border-left:3px solid var(--line);
+  padding:4px 0 4px 18px;
+  margin:24px 0;
+  color:var(--sub);
+  font-size:15px;
+}
+.kpi-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:12px;
+  margin:28px 0;
+}
+.kpi{
+  border:1px solid var(--line);
+  border-radius:9px;
+  padding:16px 14px;
+  background:#fafafa;
+}
+.kpi .label{font-size:12px;color:var(--sub);display:block;margin-bottom:6px;line-height:1.5;}
+.kpi .value{font-size:21px;font-weight:700;color:var(--accent-dark);display:block;line-height:1.3;}
+.kpi .note{font-size:11.5px;color:var(--sub);display:block;margin-top:5px;line-height:1.5;}
+.table-scroll{overflow-x:auto;margin:26px 0;-webkit-overflow-scrolling:touch;}
+table{
+  border-collapse:collapse;
+  width:100%;
+  min-width:560px;
+  font-size:14px;
+}
+th,td{
+  border:1px solid var(--line);
+  padding:10px 12px;
+  text-align:left;
+  vertical-align:top;
+}
+th{background:var(--accent-light);font-weight:700;color:var(--accent-dark);}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;}
+tr.total td{background:#fafafa;font-weight:700;}
+.tnote{font-size:13px;color:var(--sub);margin:-14px 0 24px;}
+.flow{margin:28px 0;}
+.flow-step{
+  display:flex;
+  gap:14px;
+  align-items:flex-start;
+  margin-bottom:16px;
+}
+.flow-step .circle{
+  flex:0 0 auto;
+  width:30px;height:30px;
+  border-radius:50%;
+  background:var(--accent);
+  color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:14px;font-weight:700;
+  margin-top:2px;
+}
+.flow-step .body{flex:1 1 auto;font-size:15px;line-height:1.8;}
+.crosslink{
+  background:#f7f7f8;
+  border:1px solid var(--line);
+  border-radius:8px;
+  padding:14px 18px;
+  margin:24px 0;
+  font-size:14px;
+  color:var(--sub);
+}
+.crosslink strong{color:var(--ink);}
+.crosslink a{color:var(--accent-dark);}
+.watch{
+  background:#141032;
+  color:#f3f3f3;
+  border-radius:12px;
+  padding:32px 28px;
+  margin:56px 0 36px;
+}
+.watch h2{
+  font-size:19px;
+  margin:0 0 8px;
+  color:#fff;
+  letter-spacing:.04em;
+}
+.watch .sub{font-size:13px;color:#b4b0d4;margin:0 0 22px;}
+.watch ol{
+  list-style:none;
+  counter-reset:w;
+  margin:0;padding:0;
+}
+.watch li{
+  counter-increment:w;
+  position:relative;
+  padding-left:38px;
+  margin-bottom:18px;
+  font-size:14.5px;
+  line-height:1.8;
+}
+.watch li::before{
+  content:counter(w);
+  position:absolute;left:0;top:2px;
+  width:25px;height:25px;
+  border-radius:50%;
+  background:var(--accent-mid);
+  color:#141032;
+  font-weight:700;font-size:13px;
+  display:flex;align-items:center;justify-content:center;
+}
+.watch li strong{color:#c7d2fe;}
+.summary{
+  background:var(--accent-light);
+  border:1px solid #c7d2fe;
+  border-radius:12px;
+  padding:28px 26px;
+  margin:48px 0 36px;
+}
+.summary h2{
+  font-size:19px;
+  margin:0 0 6px;
+  color:var(--accent-dark);
+}
+.summary .sub{font-size:13px;color:var(--sub);margin:0 0 20px;}
+.summary ol{margin:0;padding-left:1.3em;}
+.summary li{margin-bottom:14px;font-size:15px;line-height:1.85;}
+.disclaimer{
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:#fafafa;
+  padding:20px 22px;
+  font-size:13px;
+  color:var(--sub);
+  line-height:1.85;
+  margin:40px 0 28px;
+}
+.disclaimer h3{
+  font-size:14px;
+  margin:0 0 10px;
+  padding:0;
+  border:none;
+  color:var(--ink);
+}
+.src{
+  font-size:13px;
+  color:var(--sub);
+  line-height:1.9;
+}
+.src h3{
+  font-size:14px;
+  margin:36px 0 12px;
+  padding:0;
+  border:none;
+  color:var(--ink);
+}
+.src ul{padding-left:1.2em;margin:0;}
+.src li{margin-bottom:6px;}
+.src a{color:var(--accent-dark);}
+@media (max-width:600px){
+  body{font-size:15.5px;}
+  header.hero{padding:40px 18px 36px;}
+  header.hero h1{font-size:22px;}
+  .wrap{padding:0 16px 60px;}
+  h2.chapter{font-size:18.5px;}
+  h3{font-size:16px;}
+  .watch,.summary{padding:26px 20px;border-radius:10px;}
+  .kpi .value{font-size:19px;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="inner">
+    <span class="eyebrow">米国製薬・バイオ決算シリーズ ㉘｜創薬型 最終回</span>
+    <h1>決算リリースにランウェイの記載がない。同じ日に出た10-Qには「重要な疑義」がある</h1>
+    <p class="lede">Gain Therapeutics（NASDAQ:GANX）2026年第3四半期決算。純損失は<strong>40.2%縮小</strong>し、1株当たり損失▲0.07ドルは市場予想▲0.12ドルを<strong>0.05ドル上回りました</strong> ― シリーズ初の明確な予想上振れです。<strong>一方で決算リリースにはランウェイも継続企業の前提も書かれておらず、同日提出のForm 10-Qには「継続企業として存続する能力について重要な疑義が存在する」と記載されています。</strong></p>
+    <p class="meta"><span class="model-tag">創薬型</span>公開日：2026年12月7日／決算発表：2026年11月10日</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+<nav class="toc">
+  <h2>目次</h2>
+  <ol>
+    <li><a href="#c1">決算リリースと10-Qの落差</a></li>
+    <li><a href="#c2">シリーズ初の明確な「予想上振れ」</a></li>
+    <li><a href="#c3">R&amp;DとG&amp;Aの型が、四半期と9か月で逆 ― ABOSの鏡像</a></li>
+    <li><a href="#c4">分母の寄与が、四半期と9か月で違う ― 約25.0%と約63.2%</a></li>
+    <li><a href="#c5">ATMの開示が、創薬型8社で最も詳しい</a></li>
+    <li><a href="#c6">株価データが、提供元で最も食い違った</a></li>
+    <li><a href="#c7">第2相は「包括的な再設計」を経て2027年第1四半期へ</a></li>
+    <li><a href="#c8">創薬型8社の総括</a></li>
+  </ol>
+</nav>
+
+<p>創薬型の8社目、そしてこのグループの最終回は<strong>Gain Therapeutics（NASDAQ:GANX）</strong>。アロステリック低分子（タンパク質の活性部位以外に結合する薬剤）を基盤とし、主力候補薬は<strong>rexaceract（レキサセラクト、GT-02287）</strong> ― GBA1変異の有無を問わないパーキンソン病を対象としています。</p>
+
+<h2 class="chapter" id="c1"><span class="num">①</span>決算リリースと10-Qの落差</h2>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>2026年11月10日の決算リリースには、キャッシュランウェイの記載も、継続企業の前提についての記載もありません。</strong>現金が2,083万7,628ドルから1,169万7,570ドルへ減ったことは記載されていますが、それが何四半期分にあたるかについての言及がありません。</p>
+<p style="margin:12px 0 0;">一方、同じ期間のForm 10-Qには次の記載があります（要旨の日本語訳）。</p>
+</div>
+
+<div class="quote">
+<strong>「継続企業として存続する能力について重要な疑義が存在する」</strong><br>
+既存の現金は<strong>「少なくとも12か月間の見積営業費用および資本的支出を賄うのに十分ではない」</strong><br>
+当社は<strong>「2027年第2四半期を超えて事業を継続するには、追加の資本および/またはその他の資金を得る必要がある」</strong><br>
+経営陣は<strong>「主として公募株式増資および/または転換社債による資金調達」</strong>を計画している
+</div>
+
+<div class="callout">
+<p style="margin:0;"><strong>決算リリースだけを読むと、この会社の資金の期限は分かりません。</strong>10-Qを開くと、期限は「2027年第2四半期」と書かれています。</p>
+</div>
+
+<h3>継続企業の前提 ― シリーズで開示の場所と深さが5通りに分かれた</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>どこに、どう書かれていたか</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/biofrontera-bfri-q3.html">Biofrontera（BFRI）</a></td><td>CFOが<strong>説明会で明言</strong>し、4つの緩和策を示し、「解消していない」とも述べた</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/abvc-biopharma-abvc-q3.html">ABVC BioPharma（ABVC）</a></td><td><strong>10-Qの注記</strong>に明記（決算リリースは確認できなかった）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/dare-bioscience-dare-q3.html">Daré（DARE）</a></td><td><strong>リスク項目</strong>への記載に留まる</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/inmed-inm-q1.html">InMed（INM）</a></td><td>明示的な結論はなく、代わりに<strong>「現金は11月中旬まで」</strong>と記載</td></tr>
+<tr class="total"><td>Gain Therapeutics（GANX）</td><td><strong>決算リリースに記載なし。10-Qに「重要な疑義」と「2027年第2四半期を超えるには追加資本が必要」</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>5社で、同じ結論の置かれる場所が5通りに分かれました。</strong>決算リリースだけを読む、説明会だけを聞く、10-Qだけを開く ― どれを選ぶかで、見える景色が変わります。</p>
+</div>
+
+<h3>ランウェイの記載がないのは、創薬型8社でGANXだけ</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>決算リリースのランウェイ表現</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">Allogene（ALLO）</a></td><td>2029年まで</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/adagene-adag-h1.html">Adagene（ADAG）</a></td><td>2028年後半まで</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/intellia-therapeutics-ntla-q3.html">Intellia（NTLA）</a></td><td>少なくとも2028年まで</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/sana-biotechnology-sana-q3.html">Sana（SANA）</a></td><td>2027年半ばまで＋Non-GAAP営業キャッシュバーン（分母も開示）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/prime-medicine-prme-q3.html">Prime Medicine（PRME）</a></td><td>2027年を通じて（決算日より後の増資の手取りを前提に含む）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/acumen-abos-q3.html">Acumen（ABOS）</a></td><td>2027年初頭まで</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td>四半期の現金消費約1億ドルを提示（分母のみ）</td></tr>
+<tr class="total"><td>Gain Therapeutics（GANX）</td><td><strong>記載なし（10-Qに「2027年第2四半期を超えるには追加資本が必要」）</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 class="chapter" id="c2"><span class="num">②</span>シリーズ初の明確な「予想上振れ」</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年Q3</th><th class="num">2025年Q3</th><th class="num">2026年9か月</th><th class="num">2025年9か月</th></tr>
+</thead>
+<tbody>
+<tr><td>売上</td><td class="num">記載なし</td><td class="num">記載なし</td><td class="num">記載なし</td><td class="num">記載なし</td></tr>
+<tr><td>研究開発費</td><td class="num">142万1,798ドル</td><td class="num">284万9,510ドル</td><td class="num">632万3,342ドル</td><td class="num">786万5,493ドル</td></tr>
+<tr><td>一般管理費</td><td class="num">178万1,334ドル</td><td class="num">193万6,267ドル</td><td class="num">691万4,987ドル</td><td class="num">637万9,186ドル</td></tr>
+<tr class="total"><td>営業費用 合計（＝営業損失）</td><td class="num">320万3,132ドル</td><td class="num">478万5,777ドル</td><td class="num">1,323万8,329ドル</td><td class="num">1,424万4,679ドル</td></tr>
+<tr><td>受取利息（純額）</td><td class="num">4万1,963ドル</td><td class="num">7万8,074ドル</td><td class="num">19万6,077ドル</td><td class="num">16万1,055ドル</td></tr>
+<tr><td>為替差損益（純額）</td><td class="num">7万3,250ドル</td><td class="num">▲2万7,382ドル</td><td class="num">▲4万2,834ドル</td><td class="num"><strong>▲74万8,892ドル</strong></td></tr>
+<tr><td>税引前損失</td><td class="num">▲308万7,919ドル</td><td class="num">▲473万5,085ドル</td><td class="num">▲1,308万5,086ドル</td><td class="num">▲1,483万2,516ドル</td></tr>
+<tr class="total"><td>法人税費用</td><td class="num">▲7万2,489ドル</td><td class="num">▲54万9,288ドル</td><td class="num">▲35万9,625ドル</td><td class="num">▲79万1,002ドル</td></tr>
+<tr class="total"><td>純損失</td><td class="num"><strong>▲316万0,408ドル</strong></td><td class="num">▲528万4,373ドル</td><td class="num"><strong>▲1,344万4,711ドル</strong></td><td class="num">▲1,562万3,518ドル</td></tr>
+<tr class="total"><td>1株当たり損失（基本・希薄化後）</td><td class="num"><strong>▲0.07ドル</strong></td><td class="num">▲0.15ドル</td><td class="num">▲0.31ドル</td><td class="num">▲0.50ドル</td></tr>
+<tr><td>加重平均株式数</td><td class="num">43,771,947株</td><td class="num">34,998,060株</td><td class="num">42,966,226株</td><td class="num">31,351,432株</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※決算リリース記載値。表記は原数値を万ドル単位に換算したものです。<strong>純損失は第3四半期で40.2%縮小、9か月で13.9%縮小しています</strong>（編集部計算）。</p>
+
+<div class="callout">
+<p style="margin:0;">第三者データ提供会社は、第3四半期の1株当たり損失▲0.07ドルが<strong>市場予想▲0.12ドルを0.05ドル（約41.7%）上回った</strong>と報じています（編集部計算）。</p>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>予想との比較で起きたこと</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/collegium-coll-q3.html">COLL</a>・<a href="https://marketsupporter-ai.com/reports/harrow-hrow-q3.html">HROW</a>・<a href="https://marketsupporter-ai.com/reports/dare-bioscience-dare-q3.html">DARE</a></td><td><strong>どのEPS指標を使うか</strong>で beat と miss が入れ替わった</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/intellia-therapeutics-ntla-q3.html">Intellia（NTLA）</a></td><td><strong>予想値そのものが提供元で違った</strong>（▲0.82ドルと▲0.80ドル）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/prime-medicine-prme-q3.html">Prime Medicine（PRME）</a></td><td><strong>予想値が約4.7倍違い、結論が正反対になった</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">Allogene（ALLO）</a></td><td><strong>予想と一致</strong>（▲0.15ドル）</td></tr>
+<tr class="total"><td>Gain Therapeutics（GANX）</td><td><strong>予想を0.05ドル上回った ― シリーズ初の明確な上振れ</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>ただし「予想を上回った」の中身は、費用の減少です。</strong>第3四半期の研究開発費は<strong>▲50.1%</strong>、営業費用合計は<strong>▲33.1%</strong>（いずれも編集部計算）。売上の行はありません。</p>
+<p style="margin:12px 0 0;">会社は研究開発費の減少理由を<strong>「主力候補薬rexaceractに関連する費用の減少とパイプラインの最適化、ならびに研究開発人件費の減少。一部は2026年4月に満了したInnosuisseのSwiss Acceleratorプログラムの助成金により相殺された」</strong>と記載しています（要旨の日本語訳）。</p>
+<p style="margin:12px 0 0;"><strong>助成金の満了は費用を増やす方向に働きます。</strong>10-Qは、助成金を損益計算書上で研究開発費の減額として表示する方針と記載しています。<a href="https://marketsupporter-ai.com/reports/dare-bioscience-dare-q3.html">DARE</a>では助成金による相殺が計上額の約14.7倍で、研究開発費の行が活動の規模を示していませんでした。<strong>GANXでは、その相殺がなくなった側の動きが現れています。</strong></p>
+</div>
+
+<h3>赤字なのに法人税費用がある</h3>
+
+<p>第3四半期の法人税費用は<strong>7万2,489ドル</strong>、9か月で<strong>35万9,625ドル</strong>です（前年同期は54万9,288ドル／79万1,002ドル）。10-Qは減少理由を<strong>「主にオーストラリアの法人税の減少」</strong>と記載し、GILTI（Global Intangible Low-Taxed Income）に関する税金を期間費用として処理する方針と記載しています。</p>
+
+<div class="crosslink">
+<strong>法人税の行 ― シリーズの比較：</strong><a href="https://marketsupporter-ai.com/reports/collegium-coll-q3.html">Collegium（COLL）</a>では法人税の行に一回限りの要因が現れ、営業利益の動きと純利益の動きが食い違いました。<strong>GANXは創薬型8社で、法人税費用の行が現れた唯一の会社です。</strong>赤字の会社に法人税費用が出るのは、国ごとに課税所得が計算されるためです。10-Qはオーストラリアに言及していますが、国別の内訳は本記事で確認した範囲には記載がありません。
+</div>
+
+<h2 class="chapter" id="c3"><span class="num">③</span>R&amp;DとG&amp;Aの型が、四半期と9か月で逆 ― ABOSの鏡像</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">第3四半期の増減</th><th class="num">9か月の増減</th></tr>
+</thead>
+<tbody>
+<tr><td>研究開発費</td><td class="num"><strong>▲50.1%</strong></td><td class="num"><strong>▲19.6%</strong></td></tr>
+<tr><td>一般管理費</td><td class="num"><strong>▲8.0%</strong></td><td class="num"><strong>+8.4%</strong></td></tr>
+<tr class="total"><td>営業費用 合計</td><td class="num">▲33.1%</td><td class="num">▲7.1%</td></tr>
+<tr class="total"><td>型</td><td class="num"><strong>両方減</strong></td><td class="num"><strong>R&amp;D減・G&amp;A増</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※増減率は編集部計算。</p>
+
+<div class="callout">
+<p style="margin:0;">前日の<a href="https://marketsupporter-ai.com/reports/acumen-abos-q3.html">Acumen（ABOS）</a>も、四半期と9か月で費用構造の型が違いました。<strong>並べると、ちょうど鏡像になります。</strong></p>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">第3四半期の型</th><th class="num">9か月の型</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/acumen-abos-q3.html">Acumen（ABOS）</a></td><td class="num"><strong>R&amp;D減・G&amp;A増</strong>（▲3.9%／+3.4%）</td><td class="num"><strong>両方減</strong>（▲22.5%／▲1.1%）</td></tr>
+<tr class="total"><td>Gain Therapeutics（GANX）</td><td class="num"><strong>両方減</strong>（▲50.1%／▲8.0%）</td><td class="num"><strong>R&amp;D減・G&amp;A増</strong>（▲19.6%／+8.4%）</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>2日連続で、「四半期を見るか9か月を見るか」で費用構造の型が変わる会社が出ました。しかも2社の型は入れ替わっています。</strong></p>
+<p style="margin:12px 0 0;">本シリーズではFBIO（9か月EPS+2.94ドル／四半期▲0.23ドル）、<a href="https://marketsupporter-ai.com/reports/harrow-hrow-q3.html">HROW</a>（9か月▲0.94ドル／四半期+0.26ドル）、<a href="https://marketsupporter-ai.com/reports/abvc-biopharma-abvc-q3.html">ABVC</a>（四半期+0.04ドル／9か月▲0.04ドル）、<a href="https://marketsupporter-ai.com/reports/sana-biotechnology-sana-q3.html">SANA</a>（四半期は黒字／9か月は赤字）で<strong>損益の符号</strong>が期間によって逆になるケースを扱いました。<strong>ABOSとGANXでは、符号ではなく費用構造の型が期間によって変わります。</strong></p>
+</div>
+
+<h2 class="chapter" id="c4"><span class="num">④</span>分母の寄与が、四半期と9か月で違う ― 約25.0%と約63.2%</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">第3四半期</th><th class="num">9か月</th></tr>
+</thead>
+<tbody>
+<tr><td>純損失の変化</td><td class="num">40.2%縮小</td><td class="num">13.9%縮小</td></tr>
+<tr><td>加重平均株式数の変化</td><td class="num">+25.1%</td><td class="num">+37.0%</td></tr>
+<tr class="total"><td>1株当たり損失</td><td class="num">▲0.15→<strong>▲0.07ドル</strong>（53.3%改善）</td><td class="num">▲0.50→<strong>▲0.31ドル</strong>（38.0%改善）</td></tr>
+<tr><td>前年同期の株式数で計算した場合</td><td class="num">▲0.09ドル（編集部試算）</td><td class="num">▲0.43ドル（編集部試算）</td></tr>
+<tr class="total"><td>分母の寄与</td><td class="num"><strong>改善の約25.0%</strong></td><td class="num"><strong>改善の約63.2%</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※増減率および試算は編集部計算。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>同じ決算で、分母の寄与が四半期では約25.0%、9か月では約63.2%です。</strong>第3四半期は分子（純損失の縮小）が主役で、9か月は分母（株式数の増加）が主役でした。</p>
+<p style="margin:12px 0 0;"><strong>「分母を確認する」という手順の答えが、どの期間を見るかで変わります。</strong>本シリーズで分母を確認した11社のうち、期間によって答えが変わったのはGANXが初めてです。</p>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">純損益の変化</th><th class="num">株式数の変化</th><th>分母の寄与</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/biofrontera-bfri-q3.html">Biofrontera（BFRI）</a></td><td class="num">3.4%縮小</td><td class="num">+41.8%</td><td>改善の約89%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/acumen-abos-q3.html">Acumen（ABOS）</a></td><td class="num">4.1%縮小</td><td class="num">+19.4%</td><td>改善の約77.8%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/dare-bioscience-dare-q3.html">Daré（DARE）</a></td><td class="num">11.4%縮小</td><td class="num">+36.6%</td><td>改善の約67.7%</td></tr>
+<tr class="total"><td>Gain（GANX）9か月</td><td class="num">13.9%縮小</td><td class="num">+37.0%</td><td><strong>改善の約63.2%</strong></td></tr>
+<tr class="total"><td>Gain（GANX）第3四半期</td><td class="num">40.2%縮小</td><td class="num">+25.1%</td><td><strong>改善の約25.0%</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/prime-medicine-prme-q3.html">Prime Medicine（PRME）</a></td><td class="num">22.8%縮小</td><td class="num">+10.8%</td><td>改善の約20.0%</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td class="num">101.8%拡大</td><td class="num">+5.1%</td><td>悪化の約9.8%しか緩和できず</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/adagene-adag-h1.html">Adagene（ADAG）</a></td><td class="num">21.5%拡大</td><td class="num">+20.2%</td><td>EPSが動かなかった</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/absci-absi-q3.html">ABSI</a>／<a href="https://marketsupporter-ai.com/reports/inmed-inm-q1.html">INM</a>／<a href="https://marketsupporter-ai.com/reports/intellia-therapeutics-ntla-q3.html">NTLA</a>／<a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">ALLO</a></td><td class="num">いずれも拡大</td><td class="num">+19.5〜55.9%</td><td>符号を逆転させた</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※いずれも編集部計算または編集部試算。期間の定義は各社で異なります。</p>
+
+<h2 class="chapter" id="c5"><span class="num">⑤</span>ATMの開示が、創薬型8社で最も詳しい</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年9か月</th><th class="num">2026年第3四半期</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>ATMで発行した株数</td><td class="num"><strong>1,941,962株</strong></td><td class="num"><strong>978,260株</strong></td></tr>
+<tr class="total"><td>純手取り</td><td class="num"><strong>359万7,231ドル</strong></td><td class="num"><strong>177万8,089ドル</strong></td></tr>
+<tr><td>1株当たりの平均（編集部計算）</td><td class="num">約1.852ドル</td><td class="num">約1.818ドル</td></tr>
+<tr><td>ワラント行使による収入</td><td class="num">2,062ドル</td><td class="num">―</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※Form 10-Qの記載値。10-Qは2026年に新規の公募増資はないと記載しています。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>GANXは、ATMの発行株数と純手取りを四半期単位で開示しています。</strong>創薬型8社の調達開示を並べます。</p>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>調達の開示水準</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>Gain Therapeutics（GANX）</td><td><strong>ATMの株数・純手取りを四半期単位で開示（10-Q）</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/prime-medicine-prme-q3.html">Prime Medicine（PRME）</a></td><td>公募の価格（1株3.50ドル）・株数（41,071,428株）・総額・純手取りを開示</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/intellia-therapeutics-ntla-q3.html">Intellia（NTLA）</a></td><td>タームローンの枠（最大4億ドル）・実行額（7,500万ドル）・トランシェ構成を開示。<strong>利率・満期は記載なし</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td>総額約5億7,500万ドルのみ。<strong>株式と転換社債の内訳、転換社債の条件は記載なし</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/adagene-adag-h1.html">Adagene（ADAG）</a></td><td>手段（公募とATM）と公募の総額約7,000万ドルのみ。<strong>株数・価格・純手取りは記載なし</strong></td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">Allogene（ALLO）</a></td><td>株式数が+55.9%増えていながら<strong>調達手段そのものの記載なし</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>約360万ドル調達して、現金は約914万ドル減った</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th class="num">2026年9月30日</th><th class="num">2025年12月31日</th><th class="num">増減</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>現金・現金同等物</td><td class="num"><strong>1,169万7,570ドル</strong></td><td class="num">2,083万7,628ドル</td><td class="num"><strong>▲43.9%</strong></td></tr>
+<tr><td>総資産</td><td class="num">1,323万1,887ドル</td><td class="num">2,281万8,975ドル</td><td class="num">▲42.0%</td></tr>
+<tr><td>総負債</td><td class="num">308万1,231ドル</td><td class="num">425万4,227ドル</td><td class="num">▲27.6%</td></tr>
+<tr><td>うち借入（流動）</td><td class="num">11万9,656ドル</td><td class="num">10万0,869ドル</td><td class="num">+18.6%</td></tr>
+<tr><td>うち借入（非流動）</td><td class="num">18万9,056ドル</td><td class="num">30万0,084ドル</td><td class="num">▲37.0%</td></tr>
+<tr class="total"><td>株主資本</td><td class="num">1,015万0,656ドル</td><td class="num">1,856万4,748ドル</td><td class="num"><strong>▲45.3%</strong></td></tr>
+<tr><td>発行済株式数</td><td class="num">44,324,134株</td><td class="num">42,073,807株</td><td class="num">+5.3%</td></tr>
+<tr class="total"><td>累積赤字（10-Q）</td><td class="num"><strong>▲1億1,480万0,718ドル</strong></td><td class="num">―</td><td class="num">―</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※増減率は編集部計算。<strong>総資産1,323万1,887ドル − 総負債308万1,231ドル ＝ 株主資本1,015万0,656ドルで一致します。</strong>また累積赤字1億1,480万0,718ドルから9か月の純損失1,344万4,711ドルを差し引くと1億135万6,007ドルとなり、10-Qの継続企業に関する記載が示す約1億140万ドルと整合します（いずれも編集部計算）。</p>
+
+<div class="kpi-grid">
+  <div class="kpi">
+    <span class="label">9か月の現金の減少</span>
+    <span class="value">914万0,058ドル</span>
+    <span class="note">編集部計算</span>
+  </div>
+  <div class="kpi">
+    <span class="label">同じ期間のATMの純手取り</span>
+    <span class="value">359万7,231ドル</span>
+    <span class="note">Form 10-Q記載値</span>
+  </div>
+  <div class="kpi">
+    <span class="label">編集部試算のランウェイ</span>
+    <span class="value">約3.8四半期分</span>
+    <span class="note">約1.0年／編集部試算</span>
+  </div>
+  <div class="kpi">
+    <span class="label">会社（10-Q）の記載</span>
+    <span class="value">2027年第2四半期</span>
+    <span class="note">それを超えるには追加資本が必要</span>
+  </div>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>約360万ドルを調達して、現金は約914万ドル減りました</strong>（編集部計算）。</p>
+<p style="margin:12px 0 0;">9か月の現金の減少914万0,058ドルを3で割った四半期平均304万6,686ドルで、9月30日時点の1,169万7,570ドルを割ると<strong>約3.8四半期分</strong>になります（編集部試算）。2026年9月末から約3.8四半期は<strong>2027年半ば〜後半</strong>にあたります。</p>
+<p style="margin:12px 0 0;"><strong>10-Qは「2027年第2四半期を超えるには追加資本が必要」と記載しており、編集部試算より短い期限です。</strong>前日の<a href="https://marketsupporter-ai.com/reports/acumen-abos-q3.html">ABOS</a>でも会社の見通しが編集部試算より短く、短期債務を差し引くと近づきました。<strong>GANXの編集部試算は単純計算であり、ATMによる追加調達、第2相の開始に伴う費用増、助成金の満了を考慮していません。本記事は会社の記載の妥当性について見解を示していません。</strong></p>
+</div>
+
+<h2 class="chapter" id="c6"><span class="num">⑥</span>株価データが、提供元で最も食い違った</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>提供元</th><th class="num">株価</th><th class="num">52週レンジ</th><th class="num">時価総額</th><th class="num">株式数</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>提供元A</td><td class="num"><strong>1.00ドル</strong></td><td class="num"><strong>0.94〜4.34ドル</strong></td><td class="num"><strong>約4,631万ドル</strong></td><td class="num">―</td></tr>
+<tr><td>提供元B</td><td class="num">1.11ドル</td><td class="num">1.10〜4.34ドル</td><td class="num">―</td><td class="num"><strong>27,132,588株</strong></td></tr>
+<tr><td>提供元C</td><td class="num">1.22〜1.34ドル（レンジ）</td><td class="num">1.15〜4.34ドル</td><td class="num">約5,194万ドル</td><td class="num">43,640,000株</td></tr>
+<tr><td>提供元D</td><td class="num">1.85ドル</td><td class="num">1.53〜4.34ドル</td><td class="num">約7,725万ドル</td><td class="num">43,640,000株</td></tr>
+<tr class="total"><td>会社の開示（2026年9月30日）</td><td class="num">―</td><td class="num">―</td><td class="num">―</td><td class="num"><strong>44,324,134株</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※いずれも株価情報サイトの掲載値で、取得時点は提供元により異なります。<strong>本記事は最も安い52週安値を示す提供元Aの値を直近に近いものとして用いていますが、取得時点は明示されていません。</strong>決算発表日（2026年11月10日）前後の日次終値は取得できませんでした。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>4つの提供元で、株価が1.00〜1.85ドル、52週安値が0.94〜1.53ドル、時価総額が約4,631万〜約7,725万ドル、株式数が27,132,588〜43,640,000株と食い違っています。</strong>本シリーズで最も食い違いが大きいケースです。</p>
+</div>
+
+<h3>株式数の食い違い ― 4例目</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>出所</th><th class="num">株式数</th><th>報告EPS（▲0.07ドル）との整合性（編集部計算）</th></tr>
+</thead>
+<tbody>
+<tr class="total"><td>会社の決算リリース（加重平均・基本）</td><td class="num"><strong>43,771,947株</strong></td><td>316万0,408ドル ÷ 43,771,947株 ＝ <strong>▲0.072ドル → 報告値と整合</strong></td></tr>
+<tr class="total"><td>提供元B（発行済株式数）</td><td class="num"><strong>27,132,588株</strong></td><td>316万0,408ドル ÷ 27,132,588株 ＝ <strong>▲0.117ドル → 報告値と整合しない</strong></td></tr>
+<tr><td>会社の開示（2026年9月30日の発行済）</td><td class="num">44,324,134株</td><td>―</td></tr>
+<tr><td>差（編集部計算）</td><td class="num">約1.6倍</td><td>―</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout">
+<p style="margin:0;">提供元Bの株式数は、会社開示の発行済株式数の<strong>約1.6分の1</strong>です（編集部計算）。<strong>報告された1株当たり損失と計算が合うのは会社の値です。</strong></p>
+<p style="margin:12px 0 0;">なお提供元Bの株式数で計算すると<strong>▲0.117ドル</strong>となり、②章で扱った市場予想<strong>▲0.12ドル</strong>に近い値になります。<strong>本記事は両者の関係について推測を行いません。</strong></p>
+<p style="margin:12px 0 0;">株式数の食い違いは<a href="https://marketsupporter-ai.com/reports/aytu-biopharma-aytu-q1.html">AYTU</a>（約1.8倍）、<a href="https://marketsupporter-ai.com/reports/sana-biotechnology-sana-q3.html">SANA</a>（約1.6倍）、<a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">ALLO</a>（約2.4倍）に続く4例目です。<strong>本記事は提供元Bの数値が誤りであると断定するものではありません</strong>（基準日や株式種類の扱いが異なる可能性があります）。</p>
+</div>
+
+<p>提供元Aの時価総額約4,631万ドルを用いると、現金等1,169万7,570ドルは<strong>約25.3%</strong>にあたります（編集部試算）。52週高値4.34ドルから1.00ドルは<strong>約▲77.0%</strong>です（編集部計算）。<strong>ただし株価の取得時点が明示されておらず、現金は2026年9月30日時点です。本記事は株価水準について、いかなる見解も示していません。</strong></p>
+
+<h2 class="chapter" id="c7"><span class="num">⑦</span>第2相は「包括的な再設計」を経て2027年第1四半期へ</h2>
+
+<div class="flow">
+  <div class="flow-step">
+    <div class="circle">1</div>
+    <div class="body"><strong>決算リリースの記載</strong>：rexaceractのパーキンソン病第2相試験は<strong>2027年第1四半期に開始見込み</strong>。これは<strong>「包括的な再設計と新しい第2相プロトコルの提出」</strong>を経たもので、試験デザインの更新は<strong>2026年第4四半期に確認</strong>される予定</div>
+  </div>
+  <div class="flow-step">
+    <div class="circle">2</div>
+    <div class="body"><strong>第三者サイトの記載</strong>：GT-02287の第2a相試験は<strong>2026年第3四半期に開始見込み</strong>とされていた</div>
+  </div>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>会社自身が「包括的な再設計」と記載しています。</strong>開始時期について、第三者サイトは以前「2026年第3四半期」としていました。</p>
+<p style="margin:12px 0 0;"><strong>ただし本記事では、会社が過去に公表した開始時期の記載を一次資料で確認していません。</strong>したがって時期がどこからどこへ変わったかを断定することはできません。<strong>本記事は計画の変更や遅延の有無について、いかなる判断も示していません。</strong></p>
+</div>
+
+<h3>ランウェイと主要マイルストーンの時期</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>項目</th><th>時期</th></tr>
+</thead>
+<tbody>
+<tr><td>試験デザインの更新の確認</td><td>2026年第4四半期</td></tr>
+<tr><td>GT-04686の初期対象適応症の選定</td><td>2026年第4四半期</td></tr>
+<tr class="total"><td>rexaceract 第2相の開始</td><td><strong>2027年第1四半期</strong></td></tr>
+<tr class="total"><td>10-Qが示す資金の期限</td><td><strong>2027年第2四半期（それを超えるには追加資本が必要）</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout">
+<p style="margin:0;"><strong>第2相の開始予定（2027年第1四半期）と、10-Qが示す資金の期限（2027年第2四半期）が1四半期しか離れていません。</strong></p>
+<p style="margin:12px 0 0;">本シリーズでは8月の記事で、同じ会社について「ランウェイと主要マイルストーンが同じ年に重なる」構造を扱ったことがあります（PRME）。<strong>GANXでは、重なっているのが年ではなく四半期です。</strong>本記事は今後の資金調達や試験の実施について、いかなる見解も示していません。</p>
+</div>
+
+<h3>第1b相の12か月非盲検データ（会社の開示）</h3>
+
+<p>2026年10月、ソウルで開催された国際パーキンソン病・運動障害学会で発表されたデータです（2026年8月31日時点）。</p>
+
+<ul>
+<li><strong>12人</strong>の評価可能な被験者が12か月間の毎日経口投与を完了</li>
+<li>MDS-UPDRS Part ⅡおよびⅢが<strong>ベースライン比で安定</strong>、会社は<strong>「疾患進行なし」</strong>と記載</li>
+<li>ベースラインのCSF GluSph（髄液中のグルコシルスフィンゴシン）が高い群・低い群の<strong>両方で安定化</strong></li>
+<li><strong>「新たな安全性シグナルなし」。</strong>治療下で発現した有害事象（TEAE）は、Part 2（9か月の延長期間）がPart 1（3か月）より少なかった</li>
+<li>報告された改善：嗅覚・味覚4件、バランスまたは歩行4件、睡眠3件</li>
+</ul>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>rexaceract（GT-02287）およびGT-04686はいずれも承認前の候補薬です。</strong>上記は<strong>12人の非盲検（オープンラベル）データで、対照群がありません。</strong>「疾患進行なし」「新たな安全性シグナルなし」という記載、報告された改善の件数、学会での発表は、いずれも有効性や安全性の確立を示すものではなく、承認を保証するものでもありません。<strong>本記事は試験結果の解釈、試験の成否、承認の可否、開発の時期について、いかなる見解も示していません。</strong></p>
+<p style="margin:12px 0 0;">そのほか会社は、rexaceractの追加適応の可能性としてゴーシェ病、レビー小体型認知症、アルツハイマー病を挙げ、ライソゾーム病・代謝疾患・固形腫瘍の非開示の前臨床資産があると記載しています。<strong>いずれも時期や段階の詳細は記載がありません。</strong></p>
+</div>
+
+<h2 class="chapter" id="c8"><span class="num">⑧</span>創薬型8社の総括</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th class="num">四半期の営業費用</th><th class="num">株主資本比率</th><th>会社のランウェイ表現</th><th>中心的な発見</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://marketsupporter-ai.com/reports/viking-therapeutics-vktx-q3.html">Viking（VKTX）</a></td><td class="num">1億8,711.2万ドル</td><td class="num">約60.2%</td><td>四半期の消費約1億ドル</td><td>売上ゼロの会社が2社、営業費用が約151倍違う</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/intellia-therapeutics-ntla-q3.html">Intellia（NTLA）</a></td><td class="num">1億2,948.8万ドル</td><td class="num">約67.9%</td><td>少なくとも2028年まで</td><td>R&amp;Dが減ってG&amp;Aが51.2%増えた（発売準備）</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/allogene-allo-q3.html">Allogene（ALLO）</a></td><td class="num">5,479.3万ドル</td><td class="num">約76.8%</td><td>2029年まで</td><td>株式数+55.9%で、調達の記載がない</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/prime-medicine-prme-q3.html">Prime Medicine（PRME）</a></td><td class="num">4,413.9万ドル</td><td class="num">約3.9%</td><td>2027年を通じて（決算日後の増資込み）</td><td>同じ売上が「25.8%下回った」とも「大幅に上回った」とも</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/acumen-abos-q3.html">Acumen（ABOS）</a></td><td class="num">2,581.3万ドル</td><td class="num">約40.4%</td><td>2027年初頭まで</td><td>決算の4日後に第2相未達、主力候補薬の開発中止</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/sana-biotechnology-sana-q3.html">Sana（SANA）</a></td><td class="num">▲1,850.6万ドル</td><td class="num">約48.0%</td><td>2027年半ばまで＋分母</td><td>売上ゼロで、営業費用の合計がマイナスになった</td></tr>
+<tr><td><a href="https://marketsupporter-ai.com/reports/adagene-adag-h1.html">Adagene（ADAG）</a></td><td class="num">―（半期開示）</td><td class="num">約67.0%</td><td>2028年後半まで</td><td>第3四半期の決算が存在しない</td></tr>
+<tr class="total"><td>Gain Therapeutics（GANX）</td><td class="num"><strong>320万3,132ドル</strong></td><td class="num"><strong>約76.7%</strong></td><td><strong>記載なし（10-Qに「重要な疑義」）</strong></td><td><strong>決算リリースと10-Qの落差</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※株主資本比率はいずれも編集部計算。会計基準と区分が各社で異なります（ADAGはメザニン持分を含まない値、上半期）。<strong>営業費用はSANAの▲1,850.6万ドル（マイナス）からVKTXの1億8,711.2万ドルまで、株主資本比率はPRMEの約3.9%からALLOの約76.8%まで分布しています。</strong></p>
+
+<div class="summary">
+  <h2>創薬型8社を通じて見えた4つのこと</h2>
+  <p class="sub">いずれも本シリーズで確認できた範囲の整理であり、投資判断や評価を示すものではありません</p>
+  <ol>
+    <li><strong>「売上がない」という共通点から言えることは、何もなかった。</strong>四半期の営業費用はSANAの<strong>▲1,850.6万ドル（マイナス）</strong>からVKTXの<strong>1億8,711.2万ドル</strong>まで分布し、売上ゼロの2社（ABVC・VKTX）の営業費用は<strong>約151倍</strong>違いました（編集部計算）。売上がある3社（NTLA・PRME・ADAG）はいずれも<strong>全額が提携またはライセンス収益</strong>で、製品売上はありませんでした。</li>
+    <li><strong>1株当たり指標の分母を確認する作業は、8社中7社で必要だった。</strong>そして答えは一通りではありませんでした ― 分母が主役（ABOS約77.8%）、分子が主役（PRME約20.0%）、分母だけでは足りない（VKTX、悪化の約9.8%）、符号が逆転（NTLA・ALLO）、動かなかった（ADAG）、そして<strong>期間によって答えが変わる（GANX、約25.0%と約63.2%）</strong>。</li>
+    <li><strong>ランウェイの開示は、形も前提も会社ごとに違った。</strong>分母だけ（VKTX）、答えだけ（NTLA・ALLO・ABOS・ADAG）、答えと分母の両方（SANA）、答えに決算日より後の増資を含む（PRME）、<strong>決算リリースに記載がなく10-Qにある（GANX）</strong>。同じ「ランウェイ」という言葉が、同じものを指していませんでした。</li>
+    <li><strong>決算リリースだけでは足りない場面が、4社であった。</strong>ABOS（4日後に第2相未達と開発中止）、ALLO（同じ週に2つの学会発表）、PRME（同日に増資完了）、<strong>GANX（10-Qに継続企業の前提の記載）</strong>。<strong>決算の数字は、その会社に起きていることの一部でしかありませんでした。</strong></li>
+  </ol>
+</div>
+
+<h3>シリーズ28社の株価反応 ― 取得できた17社</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>決算の見え方</th><th class="num">発表後の株価</th></tr>
+</thead>
+<tbody>
+<tr><td>Butterfly Network（BFLY）</td><td>売上+52%、粗利率改善</td><td class="num">翌日▲3.84%</td></tr>
+<tr><td>Repligen（RGEN）</td><td>GAAP営業損失（減損）</td><td class="num">+4.5%</td></tr>
+<tr><td>RoyaltyPharma（RPRX）</td><td>ガイダンス引き上げ</td><td class="num">下落</td></tr>
+<tr><td>Ligand（LGND）</td><td>ロイヤルティ+51%</td><td class="num">ほぼ変わらず</td></tr>
+<tr><td>Innoviva（INVA）</td><td>営業利益+21.9%、EPSは予想を1.55ドル下回る</td><td class="num">52週安値</td></tr>
+<tr><td>Schrödinger（SDGR）</td><td>純損失拡大</td><td class="num">1年来高値圏</td></tr>
+<tr><td>Recursion（RXRX）</td><td>決算＋第2相データ</td><td class="num">+3.1%</td></tr>
+<tr><td>Roivant（ROIV）</td><td>売上が約22.4倍</td><td class="num">1週間後は発表前と同水準</td></tr>
+<tr><td>BridgeBio（BBIO）</td><td>営業損失が一回限り要因で縮小</td><td class="num">+5.96%</td></tr>
+<tr><td>Collegium（COLL）</td><td>営業利益▲53.7%、ガイダンス据え置き</td><td class="num">+6.29%</td></tr>
+<tr><td>Harrow（HROW）</td><td>ガイダンス半減、臨床は主要評価項目未達</td><td class="num">+10.52%</td></tr>
+<tr><td>Aytu（AYTU）</td><td>営業損失2.61倍、同時に買収合意</td><td class="num">+46.15%</td></tr>
+<tr><td>Daré（DARE）</td><td>営業損失15.8%改善（助成金相殺）</td><td class="num">▲11.13%</td></tr>
+<tr><td>Viking（VKTX）</td><td>純損失101.8%拡大、EPSは予想を約46%下回る</td><td class="num">時間外▲2.79%</td></tr>
+<tr><td>Intellia（NTLA）</td><td>純損失25.8%拡大、EPSは改善、BLA受理・優先審査</td><td class="num">「約10%下落」と報道</td></tr>
+<tr><td>Acumen（ABOS）</td><td>純損失4.1%縮小 ― その4日後に第2相未達と開発中止</td><td class="num">10月は▲89.9%</td></tr>
+<tr class="total"><td>Gain Therapeutics（GANX）</td><td><strong>純損失40.2%縮小、EPSは予想を0.05ドル上回る、10-Qに「重要な疑義」</strong></td><td class="num"><strong>取得できず</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<p>28社のうち株価の反応が確認できたのは17社です。並べても、<strong>決算の内容と株価の方向に一貫した関係は見当たりませんでした。</strong>本記事は株価の方向について見解を示すものではありません。</p>
+
+<div class="watch">
+  <h2>WHAT TO WATCH</h2>
+  <p class="sub">Gain Therapeutics（GANX）について、今後の開示で確認したい6点</p>
+  <ol>
+    <li><strong>追加の資金調達</strong>。10-Qは「2027年第2四半期を超えて事業を継続するには追加の資本および/またはその他の資金を得る必要がある」とし、経営陣が<strong>公募株式増資および/または転換社債</strong>を計画していると記載しています。<strong>ATMは2026年9か月で1,941,962株・純手取り359万7,231ドルでした。</strong>次の調達の形と規模が最初の確認点です。</li>
+    <li><strong>継続企業の前提の記載がどこに置かれるか</strong>。第3四半期は<strong>決算リリースに記載がなく、10-Qに「重要な疑義」がありました。</strong>次の四半期および年次報告で、記載の場所と内容が変わるかを確認する必要があります。</li>
+    <li><strong>試験デザインの更新（2026年第4四半期）と第2相の開始（2027年第1四半期）</strong>。会社は「包括的な再設計と新しい第2相プロトコルの提出」を経たものと記載しています。<strong>第2相の開始予定と、10-Qが示す資金の期限（2027年第2四半期）は1四半期しか離れていません。</strong>計画は実施を保証しません。</li>
+    <li><strong>一般管理費の行</strong>。第3四半期は▲8.0%ですが、9か月では<strong>+8.4%</strong>です（編集部計算）。<strong>研究開発費が▲50.1%（四半期）／▲19.6%（9か月）と減っている一方で、9か月の一般管理費は増えています。</strong>第2相の開始に向けてこの2つの行がどう動くかが論点になります。</li>
+    <li><strong>助成金の満了の影響</strong>。InnosuisseのSwiss Acceleratorプログラムの助成金は<strong>2026年4月に満了</strong>し、会社は研究開発費の減少を一部相殺したと記載しています。10-Qは助成金を研究開発費の減額として表示する方針としています。<strong>満了後は、この相殺がなくなります。</strong></li>
+    <li><strong>法人税費用の行</strong>。赤字でありながら第3四半期7万2,489ドル、9か月35万9,625ドルの法人税費用があります。10-Qは減少理由を「主にオーストラリアの法人税の減少」とし、GILTI関連の税金を期間費用として処理する方針としていますが、<strong>国別の内訳は本記事で確認した範囲には記載がありません。</strong></li>
+  </ol>
+</div>
+
+<div class="disclaimer">
+<h3>免責事項</h3>
+<p style="margin:0 0 10px;">本記事は情報提供を目的としたものであり、特定の金融商品の売買を推奨するものではありません。投資判断はご自身の責任で行ってください。</p>
+<p style="margin:0 0 10px;">本記事の数値は2026年12月7日時点で確認できた公開情報に基づきます。財務数値は2026年9月30日に終了した3か月間および9か月間、ならびに同日時点の貸借対照表のものです。<strong>株価および時価総額は株価情報サイトの掲載値で、提供元により株価が1.00〜1.85ドル、52週安値が0.94〜1.53ドル、時価総額が約4,631万〜約7,725万ドル、株式数が27,132,588〜43,640,000株と食い違っています。本記事は最も安い52週安値を示す提供元の値を直近に近いものとして用いていますが、取得時点は明示されていません。</strong>株価は日々変動します。貸借対照表は2026年9月30日時点であり、株価の時点とは異なります。<strong>決算発表日（2026年11月10日）前後の日次終値は取得できませんでした。</strong></p>
+<p style="margin:0 0 10px;">「編集部計算」「編集部試算」と記した数値は、公表値をもとに編集部が算出した推計値です。増減率、前年同期の株式数で計算した1株当たり損失、分母の寄与率、ATMの1株当たり平均、貸借対照表と累積赤字の照合、キャッシュランウェイの四半期数、株式数の倍率、1株当たり損失の検算、52週高値からの下落率、現金等÷時価総額、市場予想との差はいずれも編集部計算または編集部試算であり、会社が開示した指標ではありません。<strong>加重平均株式数は期間中の平均値であり、期末の発行済株式数とは異なります。</strong>キャッシュランウェイは9か月の現金の減少額を3で割った四半期平均で割った単純計算で、ATMによる追加調達、第2相の開始に伴う費用増、助成金の満了の影響、非現金費用、運転資本の変動を考慮していません。他社との比較に用いた数値には、各社の決算リリース記載の増減率から逆算した推計値を含みます。株主資本比率は会計基準と区分が各社で異なるため同列に比較できるものではありません。</p>
+<p style="margin:0 0 10px;">市場予想は第三者データ提供会社によるもので、原データは確認していません。<strong>提供元Bの株式数で計算した1株当たり損失（▲0.117ドル）と市場予想（▲0.12ドル）が近い値になる点について、本記事は両者の関係について推測を行いません。</strong>株価情報サイト間および会社開示との株式数・株価・時価総額の食い違いについて、<strong>本記事はいずれかの数値が誤りであると断定するものではありません</strong>（基準日や株式種類の扱いが異なる可能性があります）。第2相の開始時期について、<strong>会社が過去に公表した時期の記載は一次資料で確認していません。</strong>第三者サイトの記載を参考として示したものであり、<strong>本記事は計画の変更や遅延の有無について、いかなる判断も示していません。</strong>法人税費用の国別内訳、ATMの契約条件、借入の利率・満期・条件、総負債の内訳、助成金の金額、GT-04686および非開示の前臨床資産の詳細は、いずれも本記事で確認した決算リリースおよびForm 10-Qの参照できた範囲には記載がありませんでした。Form 10-Qは全文を参照しておらず（本記事が参照できたのは冒頭部分です）、決算説明会のトランスクリプトも確認していません。経営陣の発言および10-Qの記載は要旨の日本語訳です。</p>
+<p style="margin:0;">rexaceract（GT-02287）およびGT-04686はいずれも承認前の候補薬です。<strong>第1b相の12か月データは12人の非盲検（オープンラベル）データで、対照群がありません。</strong>「疾患進行なし」「新たな安全性シグナルなし」という記載、MDS-UPDRSやCSF GluSphに関する記載、報告された改善の件数、学会での発表は、いずれも有効性や安全性の確立を示すものではなく、承認を保証するものでもありません。追加適応の可能性として挙げられたゴーシェ病、レビー小体型認知症、アルツハイマー病についても、試験の実施や成否を示すものではありません。本記事は試験結果の解釈、試験の成否、承認の可否、開発の時期、ならびに株価水準、企業価値、継続企業の前提の帰結について、いかなる見解も示していません。<strong>「記載がない」「確認できなかった」という表現は確認できた資料の範囲における記載であり、他の書類における開示の有無を示すものでも、開示の不存在を断定するものでもありません。</strong></p>
+</div>
+
+<div class="src">
+<h3>主な参照資料</h3>
+<ul>
+<li>Gain Therapeutics, Inc.「Gain Therapeutics Reports Financial Results for Third Quarter 2026 and Provides Corporate Update」（2026年11月10日）<a href="https://www.globenewswire.com/news-release/2026/11/10/3399309/0/en/gain-therapeutics-reports-financial-results-for-third-quarter-2026-and-provides-corporate-update.html">globenewswire.com</a></li>
+<li>Gain Therapeutics, Inc. Form 10-Q（2026年9月30日終了四半期）<a href="https://www.sec.gov/Archives/edgar/data/1819411/000110465926125167/ganx-20260930x10q.htm">sec.gov</a></li>
+<li>市場予想との比較（第三者データ提供会社）<a href="https://www.gurufocus.com/news/9189816/gain-therapeutics-reports-q3-2026-net-loss-of-007-per-share-beating-analyst-estimates-of-012">gurufocus.com</a>／<a href="https://www.stocktitan.net/news/GANX/gain-therapeutics-reports-financial-results-for-third-quarter-2026-3xadd58osbyw.html">stocktitan.net</a></li>
+<li>第2相の開始時期に関する第三者サイトの記載 <a href="https://www.biopharmawatch.com/company/GANX">biopharmawatch.com</a></li>
+<li>株価・時価総額・株式数 <a href="https://www.fool.com/quote/nasdaq/ganx/">fool.com</a>／<a href="https://markets.financialcontent.com/bpas/quote?Symbol=NQ%3AGANX">markets.financialcontent.com</a>／<a href="https://www.foxbusiness.com/quote?stockTicker=GANX">foxbusiness.com</a>／<a href="https://stockanalysis.com/stocks/GANX">stockanalysis.com</a></li>
+</ul>
+</div>
+
+<div class="crosslink" style="margin-top:36px;">
+<strong>シリーズ記事：</strong><a href="https://marketsupporter-ai.com/reports/us-pharma-biotech-earnings-guide.html">入口記事：なぜ米国の製薬・バイオ株は、決算1本で株価が倍にも半分にもなるのか</a>／<a href="https://marketsupporter-ai.com/reports/adagene-adag-h1.html">㉗Adagene（ADAG）― 第3四半期の決算が、存在しない</a>／<a href="https://marketsupporter-ai.com/reports/acumen-abos-q3.html">㉖Acumen Pharmaceuticals（ABOS）― 決算の4日後に第2相が未達、主力候補薬の開発中止</a>／<a href="https://marketsupporter-ai.com/reports/inmed-inm-q1.html">⑳InMed Pharmaceuticals（INM）― 会社が「現金は11月中旬まで」と書いた決算</a>
+</div>
+
+</div>
+</body>
+</html>
