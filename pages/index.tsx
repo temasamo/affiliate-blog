@@ -542,6 +542,14 @@ travelPosts.push({
   category: "旅行",
   subcategory: "その他",
 });
+travelPosts.push({
+  slug: "others/2026-12-06-la-france-ripening-part1",
+  title: "ラ・フランスは買ってすぐ食べないで。かたい理由と、おいしく追熟させる方法【前編】",
+  description: "ラ・フランスがかたい理由と、食べ頃の見極め方、おいしく追熟させる方法を紹介します。",
+  date: "2026-12-06",
+  category: "旅行",
+  subcategory: "その他",
+});
     travelPosts.sort((a: any, b: any) => (a.date < b.date ? 1 : -1));
     console.log('Travel posts:', travelPosts);
   } catch (e) {
