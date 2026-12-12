@@ -50,6 +50,10 @@ const nextConfig = {
 async rewrites() {
   return [
     {
+      source: '/travel/others/2026-12-12-la-france-ripening-part2',
+      destination: '/reports/2026-12-12-la-france-ripening-part2.html',
+    },
+    {
       source: '/travel/others/2026-12-06-la-france-ripening-part1',
       destination: '/reports/2026-12-06-la-france-ripening-part1.html',
     },

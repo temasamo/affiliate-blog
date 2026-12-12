@@ -550,6 +550,14 @@ travelPosts.push({
   category: "旅行",
   subcategory: "その他",
 });
+travelPosts.push({
+  slug: "others/2026-12-12-la-france-ripening-part2",
+  title: "皮が緑でも食べごろ。4日待ったラ・フランスはこんなにみずみずしい【後編】",
+  description: "購入から4日間、ラ・フランスを追熟させてみました。皮の色の変化や、実際に切った断面から食べごろを紹介します。",
+  date: "2026-12-12",
+  category: "旅行",
+  subcategory: "その他",
+});
     travelPosts.sort((a: any, b: any) => (a.date < b.date ? 1 : -1));
     console.log('Travel posts:', travelPosts);
   } catch (e) {

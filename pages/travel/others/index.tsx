@@ -83,6 +83,28 @@ export default function OthersIndex({ posts }: { posts: any[] }) {
               旅行に関するその他の記事をご紹介します。
             </p>
           </div>
+          {/* 特別記事：ラ・フランス後編 */}
+<div className="mb-8">
+  <Link
+    href="/travel/others/2026-12-12-la-france-ripening-part2"
+    className="group block bg-white rounded-xl shadow-md hover:shadow-lg transition-shadow border border-gray-100"
+  >
+    <div className="p-6">
+      <div className="text-sm text-orange-600 font-semibold mb-2">
+        🍐 特別記事
+      </div>
+      <h3 className="text-lg font-semibold text-gray-900 group-hover:text-blue-600 transition-colors mb-2">
+        皮が緑でも食べごろ。4日待ったラ・フランスはこんなにみずみずしい【後編】
+      </h3>
+      <p className="text-gray-600 text-sm mb-3">
+        購入から4日間、ラ・フランスを追熟させてみました。皮の色の変化や、実際に切った断面から食べごろを紹介します。
+      </p>
+      <div className="text-xs text-gray-500">
+        2026-12-12
+      </div>
+    </div>
+  </Link>
+</div>
           {/* 特別記事：ラ・フランス */}
 <div className="mb-8">
   <Link
