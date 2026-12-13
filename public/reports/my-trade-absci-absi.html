@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>元本は回収済み。残り387株は実質ゼロコストで持っています ― Absci（ABSI）投資の全記録｜投資体験記①</title>
+<meta name="description" content="2023年にAbsci（NASDAQ:ABSI）を約14万円分買い、2024年8月に株数を計算して投下資金の100.4%を回収しました。残った387株は実質ゼロコストになり、現在+552.41%です。取引明細11件をすべて公開し、何をどう計算したかを書きます。">
+<style>
+:root{
+  --accent:#0e7490;
+  --accent-dark:#155e75;
+  --accent-mid:#22d3ee;
+  --accent-light:#ecfeff;
+  --ink:#1a1a1a;
+  --sub:#555;
+  --line:#e5e5e5;
+  --bg:#ffffff;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.9;font-size:16px;
+  -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px 80px;}
+header.hero{
+  background:linear-gradient(135deg,var(--accent-dark) 0%,var(--accent) 55%,#0891b2 100%);
+  color:#fff;padding:56px 20px 48px;
+}
+header.hero .inner{max-width:780px;margin:0 auto;}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.2);
+  border:1px solid rgba(255,255,255,.5);border-radius:999px;
+  padding:5px 14px;font-size:12px;letter-spacing:.08em;margin-bottom:18px;
+}
+header.hero h1{font-size:27px;line-height:1.55;margin:0 0 16px;font-weight:700;}
+header.hero .lede{font-size:15px;line-height:1.85;margin:0;color:rgba(255,255,255,.95);}
+header.hero .meta{
+  margin-top:22px;font-size:13px;color:rgba(255,255,255,.85);
+  border-top:1px solid rgba(255,255,255,.3);padding-top:14px;
+}
+.model-tag{
+  display:inline-block;background:#fff;color:var(--accent-dark);
+  font-size:12px;font-weight:700;border-radius:4px;padding:3px 10px;margin-right:8px;
+}
+.posbox{
+  background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;
+  padding:14px 18px;margin:30px 0 0;font-size:13.5px;line-height:1.8;color:var(--sub);
+}
+.posbox strong{color:var(--ink);}
+.toc{
+  background:var(--accent-light);border:1px solid #a5f3fc;border-radius:10px;
+  padding:22px 24px;margin:30px 0 44px;
+}
+.toc h2{font-size:14px;margin:0 0 12px;color:var(--accent-dark);letter-spacing:.06em;}
+.toc ol{margin:0;padding-left:1.3em;font-size:14.5px;}
+.toc li{margin-bottom:7px;}
+.toc a{color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(14,116,144,.35);}
+.toc a:hover{color:var(--accent-dark);}
+h2.chapter{
+  font-size:21px;line-height:1.55;margin:56px 0 20px;padding-bottom:12px;
+  border-bottom:2px solid var(--accent);display:flex;align-items:flex-start;gap:12px;
+}
+h2.chapter .num{
+  flex:0 0 auto;background:var(--accent);color:#fff;font-size:13px;
+  border-radius:5px;padding:3px 9px;margin-top:5px;font-weight:700;
+}
+h3{font-size:17px;margin:34px 0 14px;padding-left:12px;border-left:4px solid var(--accent-mid);line-height:1.6;}
+p{margin:0 0 18px;}
+ul,ol{margin:0 0 18px;padding-left:1.4em;}
+li{margin-bottom:8px;}
+.callout{
+  background:var(--accent-light);border-left:4px solid var(--accent);
+  border-radius:0 8px 8px 0;padding:18px 20px;margin:26px 0;font-size:15px;
+}
+.callout.warn{background:#fffbeb;border-left-color:#d97706;}
+.callout strong{color:var(--accent-dark);}
+.callout.warn strong{color:#b45309;}
+.quote{
+  border-left:3px solid var(--accent-mid);padding:10px 0 10px 18px;margin:24px 0;
+  color:var(--ink);font-size:15.5px;background:#fafdff;
+}
+.quote .who{display:block;font-size:12.5px;color:var(--sub);margin-top:8px;}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:28px 0;}
+.kpi{border:1px solid var(--line);border-radius:9px;padding:16px 14px;background:#fafafa;}
+.kpi .label{font-size:12px;color:var(--sub);display:block;margin-bottom:6px;line-height:1.5;}
+.kpi .value{font-size:21px;font-weight:700;color:var(--accent-dark);display:block;line-height:1.3;}
+.kpi .note{font-size:11.5px;color:var(--sub);display:block;margin-top:5px;line-height:1.5;}
+.table-scroll{overflow-x:auto;margin:26px 0;-webkit-overflow-scrolling:touch;}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px;}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;}
+th{background:var(--accent-light);font-weight:700;color:var(--accent-dark);}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;}
+tr.total td{background:#fafafa;font-weight:700;}
+tr.sell td{background:#fff7ed;}
+.tnote{font-size:13px;color:var(--sub);margin:-14px 0 24px;}
+.crosslink{
+  background:#f7f7f8;border:1px solid var(--line);border-radius:8px;
+  padding:14px 18px;margin:24px 0;font-size:14px;color:var(--sub);
+}
+.crosslink strong{color:var(--ink);}
+.crosslink a{color:var(--accent-dark);}
+.watch{background:#06252e;color:#f3f3f3;border-radius:12px;padding:32px 28px;margin:56px 0 36px;}
+.watch h2{font-size:19px;margin:0 0 8px;color:#fff;letter-spacing:.04em;}
+.watch .sub{font-size:13px;color:#9cc7d2;margin:0 0 22px;}
+.watch ol{list-style:none;counter-reset:w;margin:0;padding:0;}
+.watch li{counter-increment:w;position:relative;padding-left:38px;margin-bottom:18px;font-size:14.5px;line-height:1.8;}
+.watch li::before{
+  content:counter(w);position:absolute;left:0;top:2px;width:25px;height:25px;
+  border-radius:50%;background:var(--accent-mid);color:#06252e;
+  font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;
+}
+.watch li strong{color:#a5f3fc;}
+.disclaimer{
+  border:1px solid var(--line);border-radius:8px;background:#fafafa;
+  padding:20px 22px;font-size:13px;color:var(--sub);line-height:1.85;margin:40px 0 28px;
+}
+.disclaimer h3{font-size:14px;margin:0 0 10px;padding:0;border:none;color:var(--ink);}
+.src{font-size:13px;color:var(--sub);line-height:1.9;}
+.src h3{font-size:14px;margin:36px 0 12px;padding:0;border:none;color:var(--ink);}
+.src ul{padding-left:1.2em;margin:0;}
+.src li{margin-bottom:6px;}
+.src a{color:var(--accent-dark);}
+@media (max-width:600px){
+  body{font-size:15.5px;}
+  header.hero{padding:40px 18px 36px;}
+  header.hero h1{font-size:21px;}
+  .wrap{padding:0 16px 60px;}
+  h2.chapter{font-size:18.5px;}
+  h3{font-size:16px;}
+  .watch{padding:26px 20px;border-radius:10px;}
+  .kpi .value{font-size:19px;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="inner">
+    <span class="eyebrow">投資体験記 ①</span>
+    <h1>元本は回収済み。残り387株は実質ゼロコストで持っています</h1>
+    <p class="lede">2023年、AI創薬のAbsci（NASDAQ:ABSI）を<strong>約14万円分</strong>買いました。2024年8月、<strong>投下資金とちょうど同じ額になる株数を計算して売り、元本の100.4%を回収</strong>。残った387株は実質ゼロコストになり、現在<strong>+552.41%</strong>です。<strong>取引明細11件をすべて公開し、何をどう計算したかを書きます。</strong></p>
+    <p class="meta"><span class="model-tag">投資体験記</span>公開日：2026年12月13日／数値は2026年12月13日08:01時点</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+<div class="posbox">
+<p style="margin:0;"><strong>保有に関する開示：</strong>筆者は本記事の執筆時点でAbsci（ABSI）株を387株保有しています。本記事は自分の取引記録を公開するものであり、<strong>特定の銘柄の売買を推奨するものではありません。</strong>臨床段階のバイオ企業の株価は、試験結果ひとつで数分の1になることがあります。</p>
+</div>
+
+<nav class="toc">
+  <h2>目次</h2>
+  <ol>
+    <li><a href="#c1">14万円から始めた ― なぜこの分野だったか</a></li>
+    <li><a href="#c2">5か月かけて買い下がった記録（全11取引）</a></li>
+    <li><a href="#c3">2024年8月、なぜ売ったか ― 情報格差への対処</a></li>
+    <li><a href="#c4">215株は、計算して決めた</a></li>
+    <li><a href="#c5">元本回収に払ったコスト</a></li>
+    <li><a href="#c6">残った387株を、2年間ほうっておけた</a></li>
+    <li><a href="#c7">3年後、自分でこの会社の決算記事を書いた</a></li>
+    <li><a href="#c8">いま、13週データの発表を待っている</a></li>
+  </ol>
+</nav>
+
+<h2 class="chapter" id="c1"><span class="num">①</span>14万円から始めた ― なぜこの分野だったか</h2>
+
+<p>2023年6月7日、Absciを100株、1株1.70ドルで買いました。これが最初の取引です。</p>
+
+<div class="quote">
+AI×製薬×バイオがこれから来ると思っていました。投資できる金額も少なかったので、<strong>ハイリスク・ハイリターンの株</strong>を探していて、Absciを見つけました。
+<span class="who">― 筆者</span>
+</div>
+
+<p>金額が小さいとき、値動きの小さい銘柄を買っても、増えた額は意味のある金額になりません。だから値動きの大きい銘柄を選ぶ ― この判断は、今読み返しても筋が通っていると思います。<strong>同時に、これは「損失も大きくなる選択をした」ということでもあります。</strong></p>
+
+<div class="callout">
+<p style="margin:0;"><strong>Absciは、AIで抗体を設計する会社です。</strong>主力候補薬のABS-201は、<strong>男性型・女性型脱毛症（パターン脱毛症）</strong>を対象としています。会社は、この候補薬が発見から臨床入りまで<strong>約2年・約1,500万ドル</strong>で到達したとしており、業界平均の4〜6年・5,000万ドル超と比較しています（会社の記載）。</p>
+<p style="margin:12px 0 0;">「AIで創薬が速くなる」という話が、具体的な数字で検証できる会社です。筆者がこの分野に興味を持ったのも、そこでした。</p>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>先に書いておきます。</strong>この型の会社は売上がほとんどなく、<strong>候補薬の試験が1つうまくいかないだけで株価が数分の1になります。</strong>本記事は結果的にうまくいった記録ですが、同じ型の銘柄で損失を出すことは普通に起こります。</p>
+</div>
+
+<h2 class="chapter" id="c2"><span class="num">②</span>5か月かけて買い下がった記録（全11取引）</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>日付</th><th>取引</th><th class="num">単価</th><th class="num">数量</th><th class="num">為替</th><th>備考</th></tr>
+</thead>
+<tbody>
+<tr><td>2023/06/07</td><td>買付</td><td class="num">$1.70</td><td class="num">100株</td><td class="num">139.56</td><td>最初の1回</td></tr>
+<tr><td>2023/06/29</td><td>買付</td><td class="num">$1.60</td><td class="num">100株</td><td class="num">144.49</td><td>▲6%</td></tr>
+<tr><td>2023/08/08</td><td>買付</td><td class="num">$1.70</td><td class="num">25株</td><td class="num">143.28</td><td>戻したところで小口</td></tr>
+<tr><td>2023/08/08</td><td>買付</td><td class="num">$1.70</td><td class="num">25株</td><td class="num">143.28</td><td>同日・約定が分割</td></tr>
+<tr><td>2023/09/22</td><td>買付</td><td class="num">$1.45</td><td class="num">100株</td><td class="num">147.90</td><td>―</td></tr>
+<tr><td>2023/09/29</td><td>買付</td><td class="num">$1.30</td><td class="num">20株</td><td class="num">149.67</td><td rowspan="3">同日3件・合計100株</td></tr>
+<tr><td>2023/09/29</td><td>買付</td><td class="num">$1.30</td><td class="num">34株</td><td class="num">149.67</td></tr>
+<tr><td>2023/09/29</td><td>買付</td><td class="num">$1.30</td><td class="num">46株</td><td class="num">149.67</td></tr>
+<tr><td>2023/10/25</td><td>買付</td><td class="num">$1.20</td><td class="num">100株</td><td class="num">150.14</td><td><strong>最安値での買付</strong></td></tr>
+<tr><td>2023/12/22</td><td>買付</td><td class="num"><strong>$3.00</strong></td><td class="num">50株</td><td class="num">142.49</td><td><strong>上がってから買い増し</strong></td></tr>
+<tr class="total"><td colspan="2">2023年 合計</td><td class="num"><strong>平均$1.60</strong></td><td class="num"><strong>600株</strong></td><td class="num">―</td><td><strong>139,315円</strong></td></tr>
+<tr class="sell"><td>2024/08/27</td><td><strong>売付</strong></td><td class="num"><strong>$4.50</strong></td><td class="num"><strong>215株</strong></td><td class="num">144.63</td><td><strong>元本回収（③④章）</strong></td></tr>
+<tr><td>2025/06/18</td><td>買付</td><td class="num">$2.81</td><td class="num">2株</td><td class="num">145.45</td><td>下がったところで</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※証券会社の取引明細より。円換算額は各約定の為替レートを用いた編集部計算で、手数料等を含みません。証券会社が表示する平均取得価額は1.6140ドル（2026年12月13日時点）で、取引価格のみから計算した値（約1.606ドル）との差は手数料等によるものとみられます。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>$1.70 → $1.60 → $1.70 → $1.45 → $1.30 → $1.20。</strong>5か月かけて、下がるたびに買い足しています。</p>
+<p style="margin:12px 0 0;">そして2023年12月22日、<strong>$3.00で50株</strong>。それまでの平均の1.9倍の価格で買い増しました。買い下がりから追撃に転じた1回です。</p>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>ただし、買い下がりは「うまくいったから教科書どおりに見えている」だけです。</strong>同じ行動は、株価が戻らなければ損失を拡大させます。この表から読み取れるのは「買い下がりが有効だ」ということではなく、<strong>「筆者は買い下がる人間である」という事実だけ</strong>です。</p>
+</div>
+
+<h2 class="chapter" id="c3"><span class="num">③</span>2024年8月、なぜ売ったか ― 情報格差への対処</h2>
+
+<p>2024年8月27日、保有していた600株のうち<strong>215株を1株4.50ドルで売却</strong>しました。平均取得価格のおよそ2.8倍です。</p>
+
+<div class="quote">
+その後どうなるかわからなかったので、<strong>まずは元本を回収できれば、その後株価が上昇しても下降してもいい</strong>と思いました。<br>
+アメリカ株なので情報が少なく、<strong>すぐに対応するのが難しい</strong>と判断したためです。
+<span class="who">― 筆者</span>
+</div>
+
+<div class="callout">
+<p style="margin:0;"><strong>これは「株価がいくらになるか」を予想した判断ではありません。「予想できない」という前提から出発した判断です。</strong></p>
+<p style="margin:12px 0 0;">理由として挙げているのは<strong>情報格差</strong>です。米国の小型バイオの開示は英語で、量が多く、日本時間の深夜に出ます。読んで判断して注文を出すまでに時間がかかる。<strong>読み切れないなら、読み切らなくても困らない持ち方にしておく</strong> ― そういう解き方をしています。</p>
+</div>
+
+<p>分析で解けない問題を、<strong>ポジションの構造で解いた</strong>とも言えます。「当たったら儲かる、外れても元本は戻っている」という形にしてしまえば、深夜に英語の開示を追いかける必要がなくなります。</p>
+
+<p><strong>この分野に手を出せない理由として、いちばんよく聞くのが「ゼロになるのが怖い」です。</strong>④章で書く方法は、その恐怖に直接答えるものではありませんが、<strong>一定の条件が揃ったときに、恐怖の対象を「元本」から「利益」に移す</strong>ことはできます。</p>
+
+<h2 class="chapter" id="c4"><span class="num">④</span>215株は、計算して決めた</h2>
+
+<div class="callout">
+<p style="margin:0;"><strong>215株という数字は、たまたまではありません。投下資金とちょうど同じ金額になる株数を計算して決めました。</strong></p>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>計算</th><th class="num">数値</th></tr>
+</thead>
+<tbody>
+<tr><td>回収したい金額（2023年の投資元本）</td><td class="num">139,315円／$960.00</td></tr>
+<tr><td>当時の株価</td><td class="num">$4.50</td></tr>
+<tr><td>必要な株数（$960.00 ÷ $4.50）</td><td class="num">213.3株</td></tr>
+<tr class="total"><td><strong>実際に売った株数</strong></td><td class="num"><strong>215株</strong></td></tr>
+<tr><td>売却代金</td><td class="num">139,930円／$967.50</td></tr>
+<tr class="total"><td><strong>回収率</strong></td><td class="num"><strong>円ベース100.4%／ドルベース100.8%</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※必要株数の割り算および回収率は編集部計算。手数料・税金を含みません。実際の注文がドルベースで計算されたのか円ベースだったのかは記録に残っていませんが、<strong>どちらで計算しても200株台前半という同じ答えになります</strong>（編集部計算）。</p>
+
+<div class="kpi-grid">
+  <div class="kpi">
+    <span class="label">2023年の投資元本（600株）</span>
+    <span class="value">139,315円</span>
+    <span class="note">編集部計算・手数料等を含まず</span>
+  </div>
+  <div class="kpi">
+    <span class="label">2024/08の売却代金（215株）</span>
+    <span class="value">139,930円</span>
+    <span class="note">編集部計算・手数料等を含まず</span>
+  </div>
+  <div class="kpi">
+    <span class="label">回収率（円ベース）</span>
+    <span class="value">100.4%</span>
+    <span class="note">編集部計算</span>
+  </div>
+  <div class="kpi">
+    <span class="label">残った387株の取得原価</span>
+    <span class="value">実質ゼロ</span>
+    <span class="note">簿価は$624.62</span>
+  </div>
+</div>
+
+<h3>手順として書き出すと、こうなります</h3>
+
+<ol>
+<li><strong>買うときに、投下した金額を記録しておく</strong>（これがないと計算できません）</li>
+<li><strong>株価が上がったら、投下金額 ÷ 現在の株価 で必要な株数を出す</strong></li>
+<li><strong>その株数を売る</strong></li>
+<li><strong>残りは、取得原価を回収済みの株として持ち続ける</strong></li>
+</ol>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>この手順が成立する条件は、ひとつだけです。株価が取得価格より十分に上がっていること。</strong>上がらなければ実行できません。<strong>下がったまま戻らない銘柄では、この方法は何の役にも立ちません。</strong></p>
+<p style="margin:12px 0 0;">また、売却には<strong>税金と手数料</strong>がかかります。本記事の計算はいずれも含んでいないため、実際に手元へ戻る金額はこれより少なくなります。<strong>ちょうど100%を回収したい場合は、その分を上乗せした株数を売る必要があります。</strong></p>
+</div>
+
+<h2 class="chapter" id="c5"><span class="num">⑤</span>元本回収に払ったコスト</h2>
+
+<p>この方法には、はっきりしたコストがあります。<strong>売った株が、その後も上がった分です。</strong></p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>売却した215株について</th><th class="num">金額</th></tr>
+</thead>
+<tbody>
+<tr><td>2024/08/27の売却代金（$4.50 × 215株）</td><td class="num">$967.50</td></tr>
+<tr><td>同じ215株の現在価値（$10.53 × 215株）</td><td class="num">$2,263.95</td></tr>
+<tr class="total"><td><strong>差額（売らなければ得られていた金額）</strong></td><td class="num"><strong>$1,296.45</strong></td></tr>
+<tr class="total"><td>2023年の投資元本（$960.00）に対する比率</td><td class="num"><strong>135%</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※編集部計算。現在値は2026年12月13日08:01時点の10.53ドル。手数料・税金を考慮していません。</p>
+
+<p>これを「売ったのは失敗だった」と書くのは、正確ではないと考えています。<strong>③章のとおり、この売却は最初から「その後上昇しても下降してもいい」という前提とセットでした。</strong>上がった。だから払った。これは判断の失敗ではなく、<strong>選んだ方法の値段</strong>です。</p>
+
+<p>逆に株価が下がっていれば、まったく同じ判断が「助かった」と評価されていたはずです。<strong>結果を見てから判断の良し悪しを決めると、この構造が見えなくなります。</strong></p>
+
+<div class="callout">
+<p style="margin:0;"><strong>元本回収という方法は、「最大の利益」と引き換えに「最悪でもゼロにはならない状態」を買う方法です。</strong>どちらを取るかは好みの問題で、正解はありません。筆者は後者を選び、その代金として1,296.45ドルを払いました。</p>
+</div>
+
+<h2 class="chapter" id="c6"><span class="num">⑥</span>残った387株を、2年間ほうっておけた</h2>
+
+<p>2024年8月の売却から現在まで、2年3か月。この間に筆者がAbsci株について行った取引は、<strong>2025年6月18日に2株を2.81ドルで買った1回だけ</strong>です。金額にして約817円（編集部計算）。損益にはほとんど影響しません。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>これが、元本回収という方法のいちばん大きな効果だと思っています。</strong></p>
+<p style="margin:12px 0 0;">③章で挙げた問題 ― 「米国株は情報が少なく、すぐに対応するのが難しい」 ― は、2年経っても解決していません。英語の開示は今も深夜に出ますし、筆者が日中に即座に反応できないことも変わっていません。<strong>変わったのは、反応しなくてよくなったことです。</strong></p>
+</div>
+
+<p>この期間にAbsciの株価は、売値4.50ドルから2026年6月の増資価格7.41ドルを経て、現在10.53ドルまで動いています。<strong>その間、筆者は何もしていません。</strong>何もしないでいられたのは、持っている387株の取得原価が回収済みだったからです。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>ひとつだけ、記録について書いておきます。</strong>2025年6月の2株について、<strong>なぜ2株だったのかを筆者は覚えていません。</strong>「株価が下がったタイミングだったから買った」ということだけです。</p>
+<p style="margin:12px 0 0;">証券会社の取引明細は、<strong>日付・価格・株数を完璧に保存します。そして、理由を一切保存しません。</strong>④章の215株は計算した記憶が残っていましたが、この2株は残っていませんでした。<strong>注文を出したとき、理由を1行だけメモに残す。</strong>それだけで、後から自分の判断を検証できます。</p>
+</div>
+
+<h2 class="chapter" id="c7"><span class="num">⑦</span>3年後、自分でこの会社の決算記事を書いた</h2>
+
+<p>2026年、本サイトで米国製薬・バイオの決算記事を29本書きました。そのうち2本がAbsciです。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>公開日</th><th>記事</th><th>中心に置いた数字</th></tr>
+</thead>
+<tbody>
+<tr><td>2026/08/15</td><td><a href="/articles/general-knowledge/knowledge/2026-08-15-absci-absi">個別企業編④：Eli Lillyが4,000万ドルを出し、権利を1つも取らなかった理由</a></td><td>売上÷営業費用 約0.93%</td></tr>
+<tr><td>2026/11/17</td><td><a href="/articles/general-knowledge/knowledge/2026-11-17-absci-absi-q3">⑨Absci（ABSI）― 売上は営業費用の約0.9%</a></td><td>四半期売上30万4,000ドル</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>居心地の悪い事実があります。</strong></p>
+<p style="margin:12px 0 0;">この2本で中心に置いた数字 ― 四半期売上30万4,000ドル、売上÷営業費用 約0.9%、反復収益がほぼゼロ ― は、<strong>2023年に買ったときの筆者が見ていた数字ではありません。</strong>当時具体的に何の資料を見て決めたのか、正直なところ覚えていません。</p>
+<p style="margin:12px 0 0;"><strong>いま自分が「見るべきだ」と書いている数字を、当時の自分は見ずに買っていました。そして結果は+552%です。</strong>この2つを並べると、「正しい読み方をしたから儲かった」という話にはまったくなりません。</p>
+</div>
+
+<p>では決算を読む意味がないかというと、逆だと思っています。<strong>2023年の筆者が+552%になったのは運です。</strong>運でない部分 ― 元本を計算して回収したこと、その後2年ほうっておけたこと ― は、数字を扱う作業でした。<strong>読めるようになると、運に頼る部分を減らせます。</strong></p>
+
+<div class="crosslink">
+<strong>この分野の決算の読み方について：</strong>29本の入口として、<a href="/articles/general-knowledge/knowledge/2026-11-08-us-pharma-biotech-earnings-guide">なぜ米国の製薬・バイオ株は、決算1本で株価が倍にも半分にもなるのか</a>を書いています。売上がほとんどない会社を、どの数字で見るかをまとめたものです。
+</div>
+
+<h2 class="chapter" id="c8"><span class="num">⑧</span>いま、13週データの発表を待っている</h2>
+
+<div class="kpi-grid">
+  <div class="kpi">
+    <span class="label">保有株数</span>
+    <span class="value">387株</span>
+    <span class="note">取得原価は回収済み</span>
+  </div>
+  <div class="kpi">
+    <span class="label">平均取得価額</span>
+    <span class="value">$1.6140</span>
+    <span class="note">証券会社表示</span>
+  </div>
+  <div class="kpi">
+    <span class="label">現在値（12/13 08:01）</span>
+    <span class="value">$10.53</span>
+    <span class="note">平均取得の約6.5倍</span>
+  </div>
+  <div class="kpi">
+    <span class="label">評価損益</span>
+    <span class="value">+$3,450.49</span>
+    <span class="note">+552.41%</span>
+  </div>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>時点</th><th class="num">価格</th><th class="num">平均取得比</th></tr>
+</thead>
+<tbody>
+<tr><td>2023/10/25 最安の買付</td><td class="num">$1.20</td><td class="num">0.74倍</td></tr>
+<tr class="total"><td>平均取得価額（証券会社表示）</td><td class="num">$1.6140</td><td class="num">1.00倍</td></tr>
+<tr><td>2023/12/22 買い増し</td><td class="num">$3.00</td><td class="num">1.86倍</td></tr>
+<tr class="sell"><td>2024/08/27 売却（215株）</td><td class="num">$4.50</td><td class="num">2.79倍</td></tr>
+<tr><td>2026/06/24 公募増資の価格</td><td class="num">$7.41</td><td class="num">4.59倍</td></tr>
+<tr class="total"><td>2026/12/13 現在値</td><td class="num"><strong>$10.53</strong></td><td class="num"><strong>6.52倍</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※倍率は編集部計算。増資の価格は会社の開示、現在値は証券会社の表示値です。</p>
+
+<p>2026年6月24日、会社は<strong>1株7.41ドルで総額約1億ドルの公募増資</strong>を実施しました。引受先には<strong>Eli Lilly</strong>のほか複数の機関投資家が入っています（会社の開示）。同じ日に、第1相HEADLINE試験の中間データとして<strong>忍容性が良好で、推定半減期が少なくとも65日</strong>であることも公表されました。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>そして、この記事は結果発表の前に書いています。</strong></p>
+<p style="margin:12px 0 0;">会社は2026年11月12日の第3四半期リリースで、ABS-201の<strong>13週中間概念実証データを2026年12月中に、26週の完全データを2027年初頭に報告する見込み</strong>と記載しました。本記事の執筆時点（2026年12月13日）で、13週データはまだ公表されていません。</p>
+<p style="margin:12px 0 0;"><strong>つまり+552.41%という数字は、今月中に発表される可能性のある臨床データの前の値です。</strong>発表後にこの数字がどうなるかは分かりません。本記事はそれについて、いかなる見通しも示しません。</p>
+</div>
+
+<p>ABS-201は<strong>承認前の候補薬</strong>です。半減期65日というデータは投与間隔に関わるもので、<strong>髪が生えるかどうかを示すものではありません。</strong>それを示すのが、今月の13週データです。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>③章で引用した2024年の判断が、いま効いています。</strong>「元本は回収済みなので、その後上昇しても下降してもいい」― そう決めたおかげで、今月の発表を待つあいだ、筆者は何もしなくて済んでいます。</p>
+<p style="margin:12px 0 0;"><strong>⑤章で1,296.45ドルを払ったのは、この状態を買うためだった</strong>とも言えます。</p>
+</div>
+
+<div class="watch">
+  <h2>この記録から言えること</h2>
+  <p class="sub">再現を保証する手法ではなく、記録を読み返して確認できた事実です</p>
+  <ol>
+    <li><strong>小さな金額でも始められる。</strong>2023年の投資元本は139,315円でした。この分野は1株1ドル台の銘柄が珍しくなく、<strong>数万円から実際に手を動かせます。</strong>ただし値動きが大きいのは、上にも下にも同じです。</li>
+    <li><strong>元本回収は、計算して実行できる。</strong>投下金額 ÷ 現在の株価 で株数を出して売るだけです。<strong>成立する条件は「株価が十分に上がっていること」だけで、下がったままの銘柄では使えません。</strong>税金と手数料の分だけ上乗せが要ります。</li>
+    <li><strong>この方法には値段がある。</strong>売った215株が、その後1,296.45ドル分上がりました。<strong>「最大の利益」と引き換えに「最悪でもゼロにならない状態」を買う方法です。</strong>どちらを選ぶかは好みで、正解はありません。</li>
+    <li><strong>いちばんの効果は、何もしなくてよくなること。</strong>米国株は情報が少なく即座に対応しにくい ― この問題は2年経っても解決していません。解決したのは、<strong>解決しなくても困らない持ち方にしたこと</strong>です。</li>
+    <li><strong>取引明細は数字を保存し、理由を保存しない。</strong>215株の計算は覚えていましたが、2株の理由は思い出せませんでした。<strong>注文のたびに1行メモを残すだけで、後から自分の判断を検証できます。</strong></li>
+    <li><strong>この記事は、まだ終わっていない取引について書いている。</strong>13週データは今月中の公表見込みで、387株は保有したままです。<strong>結末を知らずに書いた記録として、発表後に読み返せるようにしてあります。</strong></li>
+  </ol>
+</div>
+
+<div class="disclaimer">
+<h3>免責事項</h3>
+<p style="margin:0 0 10px;"><strong>筆者は本記事の執筆時点でAbsci（ABSI）株を387株保有しています。</strong>本記事は筆者個人の取引記録を公開するものであり、<strong>特定の金融商品の売買を推奨するものではなく、投資助言でもありません。</strong>投資判断はご自身の責任で行ってください。</p>
+<p style="margin:0 0 10px;"><strong>本記事は過去の一例であり、再現性を示すものではありません。</strong>臨床段階のバイオ企業は売上がほとんどなく、<strong>候補薬の試験結果ひとつで株価が数分の1になることがあります。</strong>本記事で説明した「元本回収」は株価が取得価格より十分に上がっている場合にのみ実行でき、<strong>下落したまま戻らない銘柄では成立しません。</strong>同じ手順を用いれば同様の結果が得られることを示唆するものではなく、損失が生じる可能性があります。</p>
+<p style="margin:0 0 10px;">取引記録の数値は証券会社の取引明細（2026年12月13日08:01時点）に基づきます。<strong>「編集部計算」「編集部試算」と記した数値は、取引明細の公表値をもとに算出した推計値です。</strong>円換算額は各約定時の為替レートを用いたもので、<strong>手数料・税金を含みません。</strong>したがって実際の損益とは一致せず、実際に手元へ戻る金額は本記事の計算より少なくなります。回収率、必要株数の割り算、売らなかった場合の金額、倍率、平均取得価額の検算はいずれも編集部計算です。<strong>証券会社が表示する平均取得価額1.6140ドルと、取引価格のみから計算した値（約1.606ドル）には差があり、手数料等によるものとみられますが、内訳は確認していません。</strong>2024年8月の売却注文がドル建てで計算されたか円建てだったかは記録に残っていません。</p>
+<p style="margin:0;">株価・評価損益は2026年12月13日08:01時点の証券会社表示値で、日々変動します。<strong>本記事の執筆時点で、ABS-201の13週中間概念実証データは公表されていません。</strong>会社は2026年11月12日のリリースで、同データを2026年12月中に、26週の完全データを2027年初頭に報告する見込みと記載しています。ABS-201は<strong>承認前の候補薬</strong>で、2026年6月に公表された第1相の中間データ（忍容性、推定半減期65日以上）は有効性を示すものではなく、承認を保証するものでもありません。開発期間・開発費用に関する記載は会社の説明によるものです。<strong>本記事は当該データの内容、株価の方向、企業価値、試験の成否、承認の可否について、いかなる見解も示していません。</strong>記載内容は確認できた資料の範囲におけるものであり、開示の不存在を断定するものではありません。</p>
+</div>
+
+<div class="src">
+<h3>主な参照資料</h3>
+<ul>
+<li>筆者の証券口座 取引明細（2026年12月13日08:01時点）</li>
+<li>Absci Corporation「Absci Reports Business Updates and Third Quarter 2026 Financial and Operating Results」（2026年11月12日）<a href="https://investors.absci.com/news-releases/news-release-details/absci-reports-business-updates-and-third-quarter-2026-financial/">investors.absci.com</a></li>
+<li>Absci Corporation「Absci Announces Positive Interim Phase 1 Data from the HEADLINE™ Trial of ABS-201」Form 8-K Exhibit 99.1（2026年6月24日）<a href="https://www.sec.gov/Archives/edgar/data/0001672688/000167268826000118/exhibit991-26x06x23pr.htm">sec.gov</a></li>
+<li>Absci Corporation「Absci Announces Pricing of $100 Million Underwritten Offering」Form 8-K Exhibit 99.1（2026年6月24日）<a href="https://www.sec.gov/Archives/edgar/data/0001672688/000119312526281143/d139233dex991.htm">sec.gov</a></li>
+<li>Absci Corporation Form DEF 14A（2026年4月22日／開発期間・開発費用に関する会社の記載）<a href="https://www.sec.gov/Archives/edgar/data/0001672688/000167268826000078/absi-20260422.htm">sec.gov</a></li>
+</ul>
+</div>
+
+<div class="crosslink" style="margin-top:36px;">
+<strong>関連記事：</strong><a href="/articles/general-knowledge/knowledge/2026-11-17-absci-absi-q3">⑨Absci（ABSI）― 売上は営業費用の約0.9%（2026年Q3決算分析）</a>／<a href="/articles/general-knowledge/knowledge/2026-08-15-absci-absi">個別企業編④：Eli Lillyが4,000万ドルを出し、権利を1つも取らなかった理由</a>／<a href="/articles/general-knowledge/knowledge/2026-11-08-us-pharma-biotech-earnings-guide">入口記事：なぜ米国の製薬・バイオ株は、決算1本で株価が倍にも半分にもなるのか</a>
+</div>
+
+<div class="crosslink">
+<strong>次回：投資体験記② 失敗編。</strong>同じようにAI×製薬×バイオの銘柄を買い、<strong>うまくいかなかった取引</strong>の記録です。取引明細をすべて公開します。
+</div>
+
+</div>
+</body>
+</html>
