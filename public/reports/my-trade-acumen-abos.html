@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>元本は回収できていた。それを戻したら、1日で85%下げた ― Acumen（ABOS）投資の全記録｜投資体験記②</title>
+<meta name="description" content="2026年7月にAcumen Pharmaceuticals（NASDAQ:ABOS）を300株買い、8月に投下資金の119.9%を回収しました。9月に200株買い戻し、10月30日の第2相失敗で株価は1日で85.77%下落。現在▲92.65%です。取引明細9件をすべて公開します。">
+<style>
+:root{
+  --accent:#0e7490;
+  --accent-dark:#155e75;
+  --accent-mid:#22d3ee;
+  --accent-light:#ecfeff;
+  --ink:#1a1a1a;
+  --sub:#555;
+  --line:#e5e5e5;
+  --bg:#ffffff;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.9;font-size:16px;
+  -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px 80px;}
+header.hero{
+  background:linear-gradient(135deg,var(--accent-dark) 0%,var(--accent) 55%,#0891b2 100%);
+  color:#fff;padding:56px 20px 48px;
+}
+header.hero .inner{max-width:780px;margin:0 auto;}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.2);
+  border:1px solid rgba(255,255,255,.5);border-radius:999px;
+  padding:5px 14px;font-size:12px;letter-spacing:.08em;margin-bottom:18px;
+}
+header.hero h1{font-size:27px;line-height:1.55;margin:0 0 16px;font-weight:700;}
+header.hero .lede{font-size:15px;line-height:1.85;margin:0;color:rgba(255,255,255,.95);}
+header.hero .meta{
+  margin-top:22px;font-size:13px;color:rgba(255,255,255,.85);
+  border-top:1px solid rgba(255,255,255,.3);padding-top:14px;
+}
+.model-tag{
+  display:inline-block;background:#fff;color:var(--accent-dark);
+  font-size:12px;font-weight:700;border-radius:4px;padding:3px 10px;margin-right:8px;
+}
+.posbox{
+  background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;
+  padding:14px 18px;margin:30px 0 0;font-size:13.5px;line-height:1.8;color:var(--sub);
+}
+.posbox strong{color:var(--ink);}
+.toc{
+  background:var(--accent-light);border:1px solid #a5f3fc;border-radius:10px;
+  padding:22px 24px;margin:30px 0 44px;
+}
+.toc h2{font-size:14px;margin:0 0 12px;color:var(--accent-dark);letter-spacing:.06em;}
+.toc ol{margin:0;padding-left:1.3em;font-size:14.5px;}
+.toc li{margin-bottom:7px;}
+.toc a{color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(14,116,144,.35);}
+.toc a:hover{color:var(--accent-dark);}
+h2.chapter{
+  font-size:21px;line-height:1.55;margin:56px 0 20px;padding-bottom:12px;
+  border-bottom:2px solid var(--accent);display:flex;align-items:flex-start;gap:12px;
+}
+h2.chapter .num{
+  flex:0 0 auto;background:var(--accent);color:#fff;font-size:13px;
+  border-radius:5px;padding:3px 9px;margin-top:5px;font-weight:700;
+}
+h3{font-size:17px;margin:34px 0 14px;padding-left:12px;border-left:4px solid var(--accent-mid);line-height:1.6;}
+p{margin:0 0 18px;}
+ul,ol{margin:0 0 18px;padding-left:1.4em;}
+li{margin-bottom:8px;}
+.callout{
+  background:var(--accent-light);border-left:4px solid var(--accent);
+  border-radius:0 8px 8px 0;padding:18px 20px;margin:26px 0;font-size:15px;
+}
+.callout.warn{background:#fffbeb;border-left-color:#d97706;}
+.callout strong{color:var(--accent-dark);}
+.callout.warn strong{color:#b45309;}
+.quote{
+  border-left:3px solid var(--accent-mid);padding:10px 0 10px 18px;margin:24px 0;
+  color:var(--ink);font-size:15.5px;background:#fafdff;
+}
+.quote .who{display:block;font-size:12.5px;color:var(--sub);margin-top:8px;}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:28px 0;}
+.kpi{border:1px solid var(--line);border-radius:9px;padding:16px 14px;background:#fafafa;}
+.kpi .label{font-size:12px;color:var(--sub);display:block;margin-bottom:6px;line-height:1.5;}
+.kpi .value{font-size:21px;font-weight:700;color:var(--accent-dark);display:block;line-height:1.3;}
+.kpi .note{font-size:11.5px;color:var(--sub);display:block;margin-top:5px;line-height:1.5;}
+.table-scroll{overflow-x:auto;margin:26px 0;-webkit-overflow-scrolling:touch;}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px;}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;}
+th{background:var(--accent-light);font-weight:700;color:var(--accent-dark);}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;}
+tr.total td{background:#fafafa;font-weight:700;}
+tr.sell td{background:#f0fdf4;}
+tr.bad td{background:#fef2f2;}
+.tnote{font-size:13px;color:var(--sub);margin:-14px 0 24px;}
+.crosslink{
+  background:#f7f7f8;border:1px solid var(--line);border-radius:8px;
+  padding:14px 18px;margin:24px 0;font-size:14px;color:var(--sub);
+}
+.crosslink strong{color:var(--ink);}
+.crosslink a{color:var(--accent-dark);}
+.watch{background:#06252e;color:#f3f3f3;border-radius:12px;padding:32px 28px;margin:56px 0 36px;}
+.watch h2{font-size:19px;margin:0 0 8px;color:#fff;letter-spacing:.04em;}
+.watch .sub{font-size:13px;color:#9cc7d2;margin:0 0 22px;}
+.watch ol{list-style:none;counter-reset:w;margin:0;padding:0;}
+.watch li{counter-increment:w;position:relative;padding-left:38px;margin-bottom:18px;font-size:14.5px;line-height:1.8;}
+.watch li::before{
+  content:counter(w);position:absolute;left:0;top:2px;width:25px;height:25px;
+  border-radius:50%;background:var(--accent-mid);color:#06252e;
+  font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;
+}
+.watch li strong{color:#a5f3fc;}
+.disclaimer{
+  border:1px solid var(--line);border-radius:8px;background:#fafafa;
+  padding:20px 22px;font-size:13px;color:var(--sub);line-height:1.85;margin:40px 0 28px;
+}
+.disclaimer h3{font-size:14px;margin:0 0 10px;padding:0;border:none;color:var(--ink);}
+.src{font-size:13px;color:var(--sub);line-height:1.9;}
+.src h3{font-size:14px;margin:36px 0 12px;padding:0;border:none;color:var(--ink);}
+.src ul{padding-left:1.2em;margin:0;}
+.src li{margin-bottom:6px;}
+.src a{color:var(--accent-dark);}
+@media (max-width:600px){
+  body{font-size:15.5px;}
+  header.hero{padding:40px 18px 36px;}
+  header.hero h1{font-size:21px;}
+  .wrap{padding:0 16px 60px;}
+  h2.chapter{font-size:18.5px;}
+  h3{font-size:16px;}
+  .watch{padding:26px 20px;border-radius:10px;}
+  .kpi .value{font-size:19px;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="inner">
+    <span class="eyebrow">投資体験記 ②</span>
+    <h1>元本は回収できていた。それを戻したら、1日で85%下げた</h1>
+    <p class="lede">2026年7月、Acumen Pharmaceuticals（NASDAQ:ABOS）を300株買いました。8月に全株売って<strong>投下資金の119.9%を回収</strong>。前回の記事と同じ手順で、しかも前回より上手くいっています。<strong>そして9月、559ドルを買い戻しました。</strong>10月30日、第2相試験の結果が出て、株価は<strong>1日で85.77%下落</strong>。現在の評価損益は<strong>▲92.65%</strong>です。</p>
+    <p class="meta"><span class="model-tag">投資体験記</span>公開日：2026年12月19日／数値は2026年12月19日07:57時点</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+<div class="posbox">
+<p style="margin:0;"><strong>保有に関する開示：</strong>筆者は本記事の執筆時点でAcumen Pharmaceuticals（ABOS）株を202株保有しています（NISA成長投資枠）。本記事は自分の取引記録を公開するものであり、<strong>特定の銘柄の売買を推奨するものではありません。</strong></p>
+</div>
+
+<nav class="toc">
+  <h2>目次</h2>
+  <ol>
+    <li><a href="#c1">2025年12月、1株ずつ買った</a></li>
+    <li><a href="#c2">2026年7月、300株を買い下がった</a></li>
+    <li><a href="#c3">8月、元本を119.9%回収した ― 手順は成功していた</a></li>
+    <li><a href="#c4">9月、559ドルを戻した</a></li>
+    <li><a href="#c5">10月30日 ―「すぐに売却できなかった」の正体</a></li>
+    <li><a href="#c6">画面の▲92.65%は、この取引の成績ではない</a></li>
+    <li><a href="#c7">NISA成長投資枠だった</a></li>
+    <li><a href="#c8">いま、202株を持ち続けている</a></li>
+  </ol>
+</nav>
+
+<div class="crosslink">
+<strong>前回の記事：</strong><a href="/articles/general-knowledge/knowledge/2026-12-13-my-trade-absci-absi">投資体験記① 元本は回収済み。残り387株は実質ゼロコストで持っています（ABSI）</a>では、投下資金とちょうど同じ額になる株数を計算して売り、元本の100.4%を回収した記録を書きました。<strong>本記事は、同じ手順を使って、うまくいかなかったほうの記録です。</strong>
+</div>
+
+<h2 class="chapter" id="c1"><span class="num">①</span>2025年12月、1株ずつ買った</h2>
+
+<p>最初の取引は2025年12月4日、<strong>1株</strong>を1.76ドルで。6日後の12月10日に、もう<strong>1株</strong>を1.90ドルで買っています。</p>
+
+<p>Acumen Pharmaceuticalsは、アルツハイマー病を対象とする米国のバイオ企業です。主力候補薬<strong>sabirnetug（ACU193）</strong>は、アミロイドβの「オリゴマー」と呼ばれる形だけを狙う抗体で、第2相<strong>ALTITUDE-AD試験</strong>が進行中でした。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>1株ずつ買ったのは、様子を見るためです。</strong>金額にすると合計3.66ドル。この時点では、ポジションというより「見に行くための印」でした。</p>
+</div>
+
+<h2 class="chapter" id="c2"><span class="num">②</span>2026年7月、300株を買い下がった</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>日付</th><th>取引</th><th class="num">単価</th><th class="num">数量</th><th class="num">為替</th></tr>
+</thead>
+<tbody>
+<tr><td>2026/07/07</td><td>買付</td><td class="num">$2.6986</td><td class="num">100株</td><td class="num">162.12</td></tr>
+<tr><td>2026/07/08</td><td>買付</td><td class="num">$2.49</td><td class="num">100株</td><td class="num">162.68</td></tr>
+<tr><td>2026/07/23</td><td>買付</td><td class="num">$2.19</td><td class="num">100株</td><td class="num">163.35</td></tr>
+<tr class="total"><td colspan="2">7月 合計</td><td class="num"><strong>平均$2.4595</strong></td><td class="num"><strong>300株</strong></td><td class="num"><strong>120,031円</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※円換算額は各約定の為替レートを用いた編集部計算で、手数料等を含みません。</p>
+
+<p><strong>$2.70 → $2.49 → $2.19。</strong>前回のABSIとまったく同じ、下がるたびに買い足す動きです。<a href="/articles/general-knowledge/knowledge/2026-12-13-my-trade-absci-absi">前回の記事</a>で「筆者は買い下がる人間である」と書きましたが、ここでもそうしています。</p>
+
+<h2 class="chapter" id="c3"><span class="num">③</span>8月、元本を119.9%回収した ― 手順は成功していた</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>日付</th><th>取引</th><th class="num">単価</th><th class="num">数量</th><th class="num">為替</th></tr>
+</thead>
+<tbody>
+<tr class="sell"><td>2026/08/20</td><td>売付</td><td class="num">$2.80</td><td class="num">200株</td><td class="num">158.21</td></tr>
+<tr class="sell"><td>2026/08/24</td><td>売付</td><td class="num">$3.25</td><td class="num">100株</td><td class="num">158.61</td></tr>
+<tr class="total"><td colspan="2">8月 合計</td><td class="num"><strong>平均$2.95</strong></td><td class="num"><strong>300株</strong></td><td class="num"><strong>140,146円</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="kpi-grid">
+  <div class="kpi">
+    <span class="label">7月の投下資金（300株）</span>
+    <span class="value">$737.86</span>
+    <span class="note">120,031円／編集部計算</span>
+  </div>
+  <div class="kpi">
+    <span class="label">8月の売却代金（300株）</span>
+    <span class="value">$885.00</span>
+    <span class="note">140,146円／編集部計算</span>
+  </div>
+  <div class="kpi">
+    <span class="label">回収率</span>
+    <span class="value">119.9%</span>
+    <span class="note">円ベース116.8%／編集部計算</span>
+  </div>
+  <div class="kpi">
+    <span class="label">前回ABSIの回収率</span>
+    <span class="value">100.4%</span>
+    <span class="note">こちらのほうが上回っている</span>
+  </div>
+</div>
+
+<div class="callout">
+<p style="margin:0;"><strong>ここまでは、前回の記事と同じです。むしろ上手くいっています。</strong>ABSIでは投下資金とちょうど同じ額（100.4%）を回収しましたが、ABOSでは<strong>119.9%</strong>。元本を回収したうえで147.14ドル残りました（編集部計算）。</p>
+<p style="margin:12px 0 0;"><strong>この時点で手を止めていれば、この記事は2本目の成功例になっていました。</strong></p>
+</div>
+
+<h2 class="chapter" id="c4"><span class="num">④</span>9月、559ドルを戻した</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>日付</th><th>取引</th><th class="num">単価</th><th class="num">数量</th><th class="num">為替</th></tr>
+</thead>
+<tbody>
+<tr class="bad"><td>2026/09/11</td><td>買付</td><td class="num">$2.79</td><td class="num">100株</td><td class="num">154.68</td></tr>
+<tr class="bad"><td>2026/09/15</td><td>買付</td><td class="num">$2.80</td><td class="num">100株</td><td class="num">155.04</td></tr>
+<tr class="total"><td colspan="2">9月 合計</td><td class="num"><strong>平均$2.795</strong></td><td class="num"><strong>200株</strong></td><td class="num"><strong>86,567円</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout">
+<p style="margin:0;"><strong>当時の判断としては、おかしくありません。</strong>8月に平均<strong>2.95ドル</strong>で売り、9月に平均<strong>2.795ドル</strong>で買い戻しています。<strong>5.3%安く買い直せた</strong>計算です（編集部計算）。株数は300株から200株へ減らしてもいます。</p>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>ただし、この1回で状況は元に戻りました。</strong></p>
+<p style="margin:12px 0 0;">8月の売却で「取得原価を回収済みの状態」をつくったのに、<strong>9月に559.00ドルを入れたことで、回収していない資金が口座に戻りました。</strong>前回の記事で書いた「最悪でもゼロにならない状態」は、このとき消えています。</p>
+</div>
+
+<h2 class="chapter" id="c5"><span class="num">⑤</span>10月30日 ―「すぐに売却できなかった」の正体</h2>
+
+<div class="quote">
+ニュースが出てもすぐに売却できなかったので、一気に株価が下落しました。
+<span class="who">― 筆者</span>
+</div>
+
+<p>2026年10月30日、会社は第2相ALTITUDE-AD試験のトップライン結果を公表しました。内容は次のとおりです（会社の開示）。</p>
+
+<ul>
+<li>主要評価項目である<strong>18か月時点のiADRS（統合アルツハイマー病評価尺度）のベースラインからの変化</strong>について、<strong>35mg/kg・50mg/kgのいずれの用量でもプラセボに対して達成できなかった</strong></li>
+<li>CDR-SB（臨床認知症評価尺度）を含む<strong>主要な副次評価項目でも統計的有意差に到達せず</strong></li>
+<li><strong>いずれの投与群とプラセボ群のあいだにも意味のある差は見られなかった</strong></li>
+<li>会社はsabirnetugの開発中止、コスト削減、戦略的選択肢の検討を表明</li>
+</ul>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>株価はこの日、85.77%下落して0.33ドルになりました。</strong>前日の終値は2.32ドル付近。下落はプレマーケットの時点で80%を超えていたと報じられています。</p>
+</div>
+
+<h3>これは、反応速度の問題ではありません</h3>
+
+<p>「すぐに売却できなかった」と書きましたが、<strong>記録を並べると、間に合う余地がなかったことが分かります。</strong></p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>何が起きたか</th><th>日本時間でいつか</th></tr>
+</thead>
+<tbody>
+<tr><td>会社が8-Kとプレスリリースを公表</td><td>10月30日の夜〜31日未明</td></tr>
+<tr><td>プレマーケットで80%超の下落</td><td>同上</td></tr>
+<tr class="total"><td><strong>日本から注文を出せる時間帯</strong></td><td><strong>すでに大半が下げ終わったあと</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout">
+<p style="margin:0;"><strong>これは「もっと早く気づけばよかった」で解決する話ではありません。</strong>気づいていても、注文が通る時間に、売れる価格は残っていません。<strong>臨床試験の結果は、じわじわ下がるのではなく、一度に窓が開くように下がります。</strong></p>
+<p style="margin:12px 0 0;">そして、このリスクは<strong>前回の記事で筆者自身が言語化していたものです。</strong></p>
+</div>
+
+<div class="quote">
+アメリカ株なので情報が少なく、<strong>すぐに対応するのが難しい</strong>と判断したためです。
+<span class="who">― 投資体験記①（2024年8月の売却理由として）</span>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>2024年に自分で書いたリスクが、2026年にそのまま起きました。</strong>対策も知っていました。一度は実行もしました（③章）。<strong>それでも効かなかったのは、④章で資金を戻していたからです。</strong></p>
+<p style="margin:12px 0 0;">失敗したのは、知識でも手順でもありません。<strong>手順を一度実行したあとで、それを取り消したことです。</strong></p>
+</div>
+
+<p>その後、会社は<strong>sabirnetugの開発を中止し、戦略的選択肢の検討と現金温存措置に入りました。</strong>報道によれば約90%の人員削減が進められ、11月23日には取締役会が複数の執行役員の解任を承認しています。前臨床段階のEnhanced Brain Delivery（EBD）プログラムについても、戦略的選択肢の検討対象とされています。</p>
+
+<h2 class="chapter" id="c6"><span class="num">⑥</span>画面の▲92.65%は、この取引の成績ではない</h2>
+
+<p>証券口座の画面には、こう表示されています。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>証券会社の表示（2026年12月19日07:57）</th><th class="num">値</th></tr>
+</thead>
+<tbody>
+<tr><td>保有数量</td><td class="num">202株</td></tr>
+<tr><td>平均取得価額</td><td class="num">$2.7916</td></tr>
+<tr><td>現在値</td><td class="num">$0.2051</td></tr>
+<tr><td>時価評価額</td><td class="num">$41.43</td></tr>
+<tr class="total"><td><strong>評価損益</strong></td><td class="num"><strong>▲$522.47（▲92.65%）</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>この▲92.65%は、残っている202株の含み損です。8月の売却で出た利益は入っていません。</strong></p>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>同じ取引の、3つの数字</th><th class="num">金額</th><th>何を表しているか</th></tr>
+</thead>
+<tbody>
+<tr><td>証券会社の表示</td><td class="num">▲$522.47（▲92.65%）</td><td>残202株の含み損のみ</td></tr>
+<tr><td>8月の売却で出た利益</td><td class="num">+$148.39</td><td>実現済み（編集部計算）</td></tr>
+<tr class="total"><td><strong>この銘柄の実質損益</strong></td><td class="num"><strong>▲$374.09（▲28.8%）</strong></td><td><strong>実現＋含み／投下$1,300.52に対して</strong></td></tr>
+<tr class="sell"><td>9月に買い戻さなかった場合</td><td class="num">+$143.89</td><td>編集部試算</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※編集部計算。移動平均法で各取引を追うと、8月20日・24日の売却時点の平均取得価額は$2.4554、その後の9月の買付を経た平均取得価額は<strong>$2.7916</strong>となり、証券会社の表示値と一致します。実現損益$148.39と含み損▲$522.48の合計が▲$374.09です。手数料・税金は考慮していません。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>▲92.65%と▲28.8%と+143.89ドル。同じ1つの取引に、3つの数字があります。</strong></p>
+<p style="margin:12px 0 0;">本サイトでは米国製薬・バイオの決算記事を29本書きましたが、そこで繰り返し出てきたのが<strong>「1つの決算に複数の数字がある」</strong>という話でした。<strong>同じことが、自分の口座画面で起きています。</strong>画面に大きく出ている数字が、その取引の成績とは限りません。</p>
+</div>
+
+<h2 class="chapter" id="c7"><span class="num">⑦</span>NISA成長投資枠だった</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>銘柄</th><th>口座</th><th>現在の状況</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="/articles/general-knowledge/knowledge/2026-12-13-my-trade-absci-absi">Absci（ABSI）</a></td><td>特定口座</td><td class="num">含み益</td></tr>
+<tr class="bad"><td>Acumen（ABOS）</td><td><strong>NISA成長投資枠</strong></td><td class="num">含み損</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>NISA口座で生じた損失は、<strong>特定口座や一般口座の利益と損益通算することができず、翌年以降への繰越控除もできません</strong>（制度上の一般的な説明です）。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>つまり、含み益が出ている銘柄が課税口座にあり、損失が出ている銘柄が非課税口座にある、という形になっています。</strong>税制上は、ちょうど逆のほうが有利な配置です。</p>
+<p style="margin:12px 0 0;">ただし<strong>これを「失敗」と書くのは、後から見ているからです。</strong>買った時点で、どちらが勝つかは分かりません。NISAは利益が非課税になる制度なので、<strong>勝つ銘柄に使えば最大限に効きます。どれが勝つかを事前に知る方法がないだけです。</strong></p>
+</div>
+
+<p>言えるのは、ひとつだけだと思います。<strong>「値動きが大きい銘柄をNISAで買うと、当たったときの効果も、外したときの不利も、どちらも大きくなる」</strong>ということです。本記事は口座の使い分けについて、いかなる方針も推奨しません。税務上の取扱いについては、所轄の税務署または税理士にご確認ください。</p>
+
+<h2 class="chapter" id="c8"><span class="num">⑧</span>いま、202株を持ち続けている</h2>
+
+<div class="quote">
+諦めて今後を見守りたいため、現在保有しています。
+<span class="who">― 筆者</span>
+</div>
+
+<div class="kpi-grid">
+  <div class="kpi">
+    <span class="label">保有株数</span>
+    <span class="value">202株</span>
+    <span class="note">NISA成長投資枠</span>
+  </div>
+  <div class="kpi">
+    <span class="label">平均取得価額</span>
+    <span class="value">$2.7916</span>
+    <span class="note">証券会社表示</span>
+  </div>
+  <div class="kpi">
+    <span class="label">現在値（12/19 07:57）</span>
+    <span class="value">$0.2051</span>
+    <span class="note">時価評価額 $41.43</span>
+  </div>
+  <div class="kpi">
+    <span class="label">評価損益</span>
+    <span class="value">▲$522.47</span>
+    <span class="note">▲92.65%</span>
+  </div>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>時点</th><th class="num">価格</th></tr>
+</thead>
+<tbody>
+<tr><td>2025/12/04 最初の1株</td><td class="num">$1.76</td></tr>
+<tr><td>2026/07/23 7月の最安買付</td><td class="num">$2.19</td></tr>
+<tr class="sell"><td>2026/08/24 売却（100株）</td><td class="num">$3.25</td></tr>
+<tr class="bad"><td>2026/09/15 買い戻し（100株）</td><td class="num">$2.80</td></tr>
+<tr class="bad"><td>2026/10/30 第2相の結果公表</td><td class="num"><strong>$0.33（1日で▲85.77%）</strong></td></tr>
+<tr class="total"><td>2026/12/19 現在値</td><td class="num"><strong>$0.2051</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※10月30日の価格・下落率は報道による値です。その他は証券会社の取引明細および表示値。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>いま売っても、戻ってくるのは41.43ドルです。</strong>202株すべてを売っても、9月に戻した559.00ドルの7.4%にしかなりません（編集部計算）。</p>
+<p style="margin:12px 0 0;">会社は戦略的選択肢を検討中としており、前臨床のEBDプログラムが残っています。<strong>それがどうなるかについて、本記事はいかなる見通しも示しません。上場の維持、企業価値、株価の方向についても同様です。</strong></p>
+</div>
+
+<div class="watch">
+  <h2>この記録から言えること</h2>
+  <p class="sub">前回の成功編と同じ取引手順を使い、結果が逆になった記録です</p>
+  <ol>
+    <li><strong>手順は、成功していた。</strong>7月に買って8月に売り、投下資金の119.9%を回収しています。前回ABSIの100.4%を上回る出来でした。<strong>失敗したのは手順ではなく、そのあと資金を戻したことです。</strong></li>
+    <li><strong>買い戻しの判断自体は、おかしくなかった。</strong>平均2.95ドルで売って2.795ドルで買い戻し、株数も300株から200株へ減らしています。<strong>当時の情報で見れば妥当な判断でした。それでも結果はこうなります。</strong></li>
+    <li><strong>臨床試験の結果は、間に合わない速さで下げる。</strong>10月30日は1日で85.77%。日本から注文を出せる時間には、売れる価格は残っていませんでした。<strong>「早く気づく」では解決しません。</strong></li>
+    <li><strong>対策を知っていることと、対策が効いていることは別。</strong>この下げ方のリスクは、筆者が2024年に自分で言語化し、一度は実行していたものです。<strong>それでも、取り消してしまえば効きません。</strong></li>
+    <li><strong>画面の数字は、取引の成績ではない。</strong>▲92.65%は残202株の含み損で、8月の売却益+148.39ドルを含みません。実質は▲374.09ドル（▲28.8%）、買い戻さなければ+143.89ドルでした。<strong>1つの取引に3つの数字があります。</strong></li>
+    <li><strong>この分野では、こうなることが普通に起こる。</strong>候補薬が1つ失敗すれば、会社の価値の大部分が1日で消えます。<strong>前回の+552%と今回の▲92.65%は、同じ人が、同じ考え方で、同じ時期に持っていた2銘柄の結果です。</strong></li>
+  </ol>
+</div>
+
+<div class="disclaimer">
+<h3>免責事項</h3>
+<p style="margin:0 0 10px;"><strong>筆者は本記事の執筆時点でAcumen Pharmaceuticals（ABOS）株を202株保有しています（NISA成長投資枠）。</strong>本記事は筆者個人の取引記録を公開するものであり、<strong>特定の金融商品の売買を推奨するものではなく、投資助言でもありません。</strong>投資判断はご自身の責任で行ってください。</p>
+<p style="margin:0 0 10px;"><strong>本記事は過去の一例であり、同様の結果が生じることを示すものでも、回避できることを示すものでもありません。</strong>臨床段階のバイオ企業は売上がほとんどなく、<strong>候補薬の試験結果ひとつで株価が1日に数分の1になることがあります。</strong>本記事で触れた「元本回収」は株価が取得価格より十分に上がっている場合にのみ実行でき、下落したまま戻らない銘柄では成立しません。</p>
+<p style="margin:0 0 10px;">取引記録の数値は証券会社の取引明細（2026年12月19日07:57時点）に基づきます。<strong>「編集部計算」「編集部試算」と記した数値は、取引明細の公表値をもとに算出した推計値です。</strong>円換算額は各約定時の為替レートを用いたもので、<strong>手数料・税金を含みません。</strong>したがって実際の損益とは一致しません。回収率、実現損益、実質損益、買い戻さなかった場合の試算、平均取得価額の検算（移動平均法）はいずれも編集部計算または編集部試算です。<strong>証券会社が採用する取得価額の計算方法が本記事の検算と同一であることを確認したものではありません。</strong></p>
+<p style="margin:0 0 10px;"><strong>NISA口座に関する記載は制度の一般的な説明であり、個別の税務上の助言ではありません。</strong>税制は改正される可能性があり、個別の取扱いは状況により異なります。<strong>税務上の取扱いについては、所轄の税務署または税理士にご確認ください。</strong>本記事は口座の使い分けについて、いかなる方針も推奨しません。</p>
+<p style="margin:0;">株価・評価損益は2026年12月19日07:57時点の証券会社表示値で、日々変動します。2026年10月30日の株価および下落率（$0.33、▲85.77%、前日終値$2.32付近）は報道による値で、筆者が約定した価格ではありません。第2相ALTITUDE-AD試験の結果、開発中止、戦略的選択肢の検討、人員削減、役員の異動に関する記載は、会社の開示および報道によるものです。<strong>本記事は会社の今後、戦略的選択肢の帰結、前臨床プログラムの行方、上場の維持、企業価値、株価の方向について、いかなる見解も示していません。</strong>記載内容は確認できた資料の範囲におけるものであり、開示の不存在を断定するものではありません。</p>
+</div>
+
+<div class="src">
+<h3>主な参照資料</h3>
+<ul>
+<li>筆者の証券口座 取引明細（2026年12月19日07:57時点）</li>
+<li>Acumen Pharmaceuticals, Inc. Form 8-K（2026年10月30日／第2相ALTITUDE-AD試験のトップライン結果）<a href="https://www.sec.gov/Archives/edgar/data/0001576885/000162828026068425/abos-20261030.htm">sec.gov</a></li>
+<li>同 プレスリリース Form 8-K Exhibit 99.1（2026年10月30日）<a href="https://www.sec.gov/Archives/edgar/data/0001576885/000162828026068425/abos-20261030xexx991.htm">sec.gov</a></li>
+<li>同 Form 8-K（2026年11月23日／リストラクチャリングに伴う役員の異動）<a href="https://www.sec.gov/Archives/edgar/data/1576885/000162828026075994/abos-20261123.htm">sec.gov</a></li>
+<li>株価の下落率・人員削減に関する報道 <a href="https://www.gurufocus.com/news/9159020/acumen-pharmaceuticals-abos-shares-plunge-80-after-alzheimers-trial-failure">gurufocus.com</a>／<a href="https://kalkine.ca/news/healthcare/acumen-pharmaceuticals-nasdaqabos-penny-stock-sinks-86-as-sabirnetug-misses-its-phase-2-target-in-alzheimers">kalkine.ca</a>／<a href="https://www.thepharmaletter.com/ones-to-watch/acumen-pharmaceuticals">thepharmaletter.com</a></li>
+</ul>
+</div>
+
+<div class="crosslink" style="margin-top:36px;">
+<strong>関連記事：</strong><a href="/articles/general-knowledge/knowledge/2026-12-13-my-trade-absci-absi">投資体験記① 元本は回収済み。残り387株は実質ゼロコストで持っています（ABSI）</a>／<a href="/articles/general-knowledge/knowledge/2026-12-04-acumen-abos-q3">㉖Acumen Pharmaceuticals（ABOS）― 決算の4日後に第2相が未達、主力候補薬の開発中止（決算分析）</a>／<a href="/articles/general-knowledge/knowledge/2026-11-08-us-pharma-biotech-earnings-guide">入口記事：なぜ米国の製薬・バイオ株は、決算1本で株価が倍にも半分にもなるのか</a>
+</div>
+
+</div>
+</body>
+</html>
