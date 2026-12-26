@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>株価の方向は、最後まで説明できなかった ― 2026年、米国製薬・バイオ35銘柄を読んだ記録</title>
+<meta name="description" content="2026年に米国製薬・バイオの記事を47本、35銘柄について書きました。決算の内容と株価の方向には一貫した関係が見当たらず、開示の型は会社ごとに違い、1つの決算に複数の数字がありました。1日で85.77%下げた会社、52週高値の16%で買収された会社、そして筆者自身の+552%と▲92.65%を並べます。">
+<style>
+:root{
+  --accent:#be123c;
+  --accent-dark:#881337;
+  --accent-mid:#fb7185;
+  --accent-light:#fff1f2;
+  --ink:#1a1a1a;
+  --sub:#555;
+  --line:#e5e5e5;
+  --bg:#ffffff;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.9;font-size:16px;
+  -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px 80px;}
+header.hero{
+  background:linear-gradient(135deg,var(--accent-dark) 0%,var(--accent) 55%,#e11d48 100%);
+  color:#fff;padding:56px 20px 48px;
+}
+header.hero .inner{max-width:780px;margin:0 auto;}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.2);
+  border:1px solid rgba(255,255,255,.5);border-radius:999px;
+  padding:5px 14px;font-size:12px;letter-spacing:.08em;margin-bottom:18px;
+}
+header.hero h1{font-size:27px;line-height:1.55;margin:0 0 16px;font-weight:700;}
+header.hero .lede{font-size:15px;line-height:1.85;margin:0;color:rgba(255,255,255,.95);}
+header.hero .meta{
+  margin-top:22px;font-size:13px;color:rgba(255,255,255,.85);
+  border-top:1px solid rgba(255,255,255,.3);padding-top:14px;
+}
+.model-tag{
+  display:inline-block;background:#fff;color:var(--accent-dark);
+  font-size:12px;font-weight:700;border-radius:4px;padding:3px 10px;margin-right:8px;
+}
+.posbox{
+  background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;
+  padding:14px 18px;margin:30px 0 0;font-size:13.5px;line-height:1.8;color:var(--sub);
+}
+.posbox strong{color:var(--ink);}
+.toc{
+  background:var(--accent-light);border:1px solid #fecdd3;border-radius:10px;
+  padding:22px 24px;margin:30px 0 44px;
+}
+.toc h2{font-size:14px;margin:0 0 12px;color:var(--accent-dark);letter-spacing:.06em;}
+.toc ol{margin:0;padding-left:1.3em;font-size:14.5px;}
+.toc li{margin-bottom:7px;}
+.toc a{color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(190,18,60,.35);}
+.toc a:hover{color:var(--accent-dark);}
+h2.chapter{
+  font-size:21px;line-height:1.55;margin:56px 0 20px;padding-bottom:12px;
+  border-bottom:2px solid var(--accent);display:flex;align-items:flex-start;gap:12px;
+}
+h2.chapter .num{
+  flex:0 0 auto;background:var(--accent);color:#fff;font-size:13px;
+  border-radius:5px;padding:3px 9px;margin-top:5px;font-weight:700;
+}
+h3{font-size:17px;margin:34px 0 14px;padding-left:12px;border-left:4px solid var(--accent-mid);line-height:1.6;}
+p{margin:0 0 18px;}
+ul,ol{margin:0 0 18px;padding-left:1.4em;}
+li{margin-bottom:8px;}
+.callout{
+  background:var(--accent-light);border-left:4px solid var(--accent);
+  border-radius:0 8px 8px 0;padding:18px 20px;margin:26px 0;font-size:15px;
+}
+.callout.warn{background:#fffbeb;border-left-color:#d97706;}
+.callout strong{color:var(--accent-dark);}
+.callout.warn strong{color:#b45309;}
+.quote{
+  border-left:3px solid var(--accent-mid);padding:10px 0 10px 18px;margin:24px 0;
+  color:var(--ink);font-size:15.5px;background:#fffafb;
+}
+.quote .who{display:block;font-size:12.5px;color:var(--sub);margin-top:8px;}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:28px 0;}
+.kpi{border:1px solid var(--line);border-radius:9px;padding:16px 14px;background:#fafafa;}
+.kpi .label{font-size:12px;color:var(--sub);display:block;margin-bottom:6px;line-height:1.5;}
+.kpi .value{font-size:21px;font-weight:700;color:var(--accent-dark);display:block;line-height:1.3;}
+.kpi .note{font-size:11.5px;color:var(--sub);display:block;margin-top:5px;line-height:1.5;}
+.table-scroll{overflow-x:auto;margin:26px 0;-webkit-overflow-scrolling:touch;}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px;}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;}
+th{background:var(--accent-light);font-weight:700;color:var(--accent-dark);}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;}
+tr.total td{background:#fafafa;font-weight:700;}
+tr.up td{background:#f0fdf4;}
+tr.down td{background:#fef2f2;}
+.tnote{font-size:13px;color:var(--sub);margin:-14px 0 24px;}
+.crosslink{
+  background:#f7f7f8;border:1px solid var(--line);border-radius:8px;
+  padding:14px 18px;margin:24px 0;font-size:14px;color:var(--sub);
+}
+.crosslink strong{color:var(--ink);}
+.crosslink a{color:var(--accent-dark);}
+.watch{background:#2a0a14;color:#f3f3f3;border-radius:12px;padding:32px 28px;margin:56px 0 36px;}
+.watch h2{font-size:19px;margin:0 0 8px;color:#fff;letter-spacing:.04em;}
+.watch .sub{font-size:13px;color:#d4a0ae;margin:0 0 22px;}
+.watch ol{list-style:none;counter-reset:w;margin:0;padding:0;}
+.watch li{counter-increment:w;position:relative;padding-left:38px;margin-bottom:18px;font-size:14.5px;line-height:1.8;}
+.watch li::before{
+  content:counter(w);position:absolute;left:0;top:2px;width:25px;height:25px;
+  border-radius:50%;background:var(--accent-mid);color:#2a0a14;
+  font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;
+}
+.watch li strong{color:#fecdd3;}
+.disclaimer{
+  border:1px solid var(--line);border-radius:8px;background:#fafafa;
+  padding:20px 22px;font-size:13px;color:var(--sub);line-height:1.85;margin:40px 0 28px;
+}
+.disclaimer h3{font-size:14px;margin:0 0 10px;padding:0;border:none;color:var(--ink);}
+.src{font-size:13px;color:var(--sub);line-height:1.9;}
+.src h3{font-size:14px;margin:36px 0 12px;padding:0;border:none;color:var(--ink);}
+.src ul{padding-left:1.2em;margin:0;}
+.src li{margin-bottom:6px;}
+.src a{color:var(--accent-dark);}
+@media (max-width:600px){
+  body{font-size:15.5px;}
+  header.hero{padding:40px 18px 36px;}
+  header.hero h1{font-size:21px;}
+  .wrap{padding:0 16px 60px;}
+  h2.chapter{font-size:18.5px;}
+  h3{font-size:16px;}
+  .watch{padding:26px 20px;border-radius:10px;}
+  .kpi .value{font-size:19px;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="inner">
+    <span class="eyebrow">2026年 総括</span>
+    <h1>株価の方向は、最後まで説明できなかった</h1>
+    <p class="lede">2026年、米国製薬・バイオについて<strong>47本の記事を書き、35銘柄</strong>を扱いました。決算の内容と株価の方向には<strong>一貫した関係が見当たりませんでした。</strong>1日で85.77%下げた会社、製品が売れていたのに52週高値の約15%で買収された会社、四半期決算がそもそも存在しない会社。<strong>そして筆者自身は、同じ時期に+552%と▲92.65%を同時に持っていました。</strong></p>
+    <p class="meta"><span class="model-tag">年末総括</span>公開日：2026年12月26日</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+<div class="posbox">
+<p style="margin:0;"><strong>保有に関する開示：</strong>筆者は本記事の執筆時点でAbsci（ABSI）株およびAcumen Pharmaceuticals（ABOS）株を保有しています。本記事は<strong>特定の銘柄の売買を推奨するものではなく、投資助言でもありません。</strong>臨床段階のバイオ企業の株価は、試験結果ひとつで1日に数分の1になることがあります。</p>
+</div>
+
+<nav class="toc">
+  <h2>目次</h2>
+  <ol>
+    <li><a href="#c1">2026年に書いたもの ― 47本・35銘柄</a></li>
+    <li><a href="#c2">決算の内容と株価の方向に、一貫した関係はなかった</a></li>
+    <li><a href="#c3">1日で、会社の価値の大半が消える</a></li>
+    <li><a href="#c4">製品が売れていても、こうなる</a></li>
+    <li><a href="#c5">開示の型は、会社ごとに違った</a></li>
+    <li><a href="#c6">1つの決算に、複数の数字がある</a></li>
+    <li><a href="#c7">私自身の2026年 ― +552%と▲92.65%</a></li>
+    <li><a href="#c8">2027年に持ち越すもの</a></li>
+  </ol>
+</nav>
+
+<h2 class="chapter" id="c1"><span class="num">①</span>2026年に書いたもの ― 47本・35銘柄</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>時期</th><th class="num">本数</th><th>内容</th><th>軸</th></tr>
+</thead>
+<tbody>
+<tr><td>8/12〜8/25</td><td class="num">14本</td><td>個別企業編①〜⑭</td><td>バリューチェーンのレイヤー別</td></tr>
+<tr><td>9/12</td><td class="num">1本</td><td><a href="/articles/general-knowledge/knowledge/2026-09-12-pharma-biotech-17-map">17銘柄マップ</a></td><td>5軸で分類した横断比較の一覧表</td></tr>
+<tr><td>11/8</td><td class="num">1本</td><td><a href="/articles/general-knowledge/knowledge/2026-11-08-us-pharma-biotech-earnings-guide">入口記事</a></td><td>決算1本で株価が倍にも半分にもなる理由</td></tr>
+<tr><td>11/9〜12/8</td><td class="num">29本</td><td>決算シリーズ</td><td>決算の読み方／6グループ</td></tr>
+<tr><td>12/13・12/19</td><td class="num">2本</td><td>投資体験記①②</td><td>筆者自身の取引記録</td></tr>
+<tr class="total"><td colspan="2"><strong>合計 47本</strong></td><td colspan="2"><strong>重複を除いて35銘柄</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>11〜12月の29社は、6つのグループに分かれました</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>グループ</th><th class="num">社数</th><th>企業</th></tr>
+</thead>
+<tbody>
+<tr><td>ツール・装置型</td><td class="num">4</td><td>BFLY／RGEN／ARAY／RPID</td></tr>
+<tr><td>ロイヤルティ型</td><td class="num">3</td><td>RPRX／LGND／INVA</td></tr>
+<tr><td>プラットフォーム型</td><td class="num">3</td><td>SDGR／RXRX／ABSI</td></tr>
+<tr><td>持株会社型</td><td class="num">4</td><td>ROIV／BBIO／FBIO／PRTC</td></tr>
+<tr><td>商業段階の特殊製薬</td><td class="num">7</td><td>COLL／HROW／AYTU／BFRI／DARE／ABVC／INM</td></tr>
+<tr><td>創薬型</td><td class="num">8</td><td>VKTX／NTLA／PRME／SANA／ALLO／ABOS／ADAG／GANX</td></tr>
+<tr class="total"><td><strong>合計</strong></td><td class="num"><strong>29</strong></td><td>―</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※グループ分けは編集部によるもので、業界標準の分類ではありません。8月の14銘柄のうち8社（SDGR・RXRX・ABSI・ROIV・PRME・SANA・ALLO・RPID）は11〜12月にも扱っているため、延べ43社・重複を除いて35銘柄になります。</p>
+
+<h2 class="chapter" id="c2"><span class="num">②</span>決算の内容と株価の方向に、一貫した関係はなかった</h2>
+
+<p>決算発表後の株価の反応が確認できたのは<strong>17社</strong>です。並べます。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>決算の見え方</th><th class="num">株価</th></tr>
+</thead>
+<tbody>
+<tr class="down"><td>Butterfly Network（BFLY）</td><td>売上+52%、粗利率改善</td><td class="num">翌日▲3.84%</td></tr>
+<tr class="up"><td>Repligen（RGEN）</td><td>GAAP営業損失（減損）</td><td class="num">+4.5%</td></tr>
+<tr class="down"><td>Royalty Pharma（RPRX）</td><td>ガイダンス引き上げ</td><td class="num">下落</td></tr>
+<tr><td>Ligand（LGND）</td><td>ロイヤルティ+51%</td><td class="num">ほぼ変わらず</td></tr>
+<tr class="down"><td>Innoviva（INVA）</td><td>営業利益+21.9%</td><td class="num">52週安値</td></tr>
+<tr class="up"><td>Schrödinger（SDGR）</td><td>純損失拡大</td><td class="num">1年来高値圏</td></tr>
+<tr class="up"><td>Recursion（RXRX）</td><td>決算＋第2相データ</td><td class="num">+3.1%</td></tr>
+<tr><td>Roivant（ROIV）</td><td>売上が約22.4倍</td><td class="num">1週間後は発表前と同水準</td></tr>
+<tr class="up"><td>BridgeBio（BBIO）</td><td>営業損失が一回限り要因で縮小</td><td class="num">+5.96%</td></tr>
+<tr class="up"><td>Collegium（COLL）</td><td>営業利益▲53.7%</td><td class="num">+6.29%</td></tr>
+<tr class="up"><td>Harrow（HROW）</td><td>ガイダンス半減、臨床は主要評価項目未達</td><td class="num">+10.52%</td></tr>
+<tr class="up"><td>Aytu（AYTU）</td><td>営業損失2.61倍、同時に買収合意</td><td class="num">+46.15%</td></tr>
+<tr class="down"><td>Daré（DARE）</td><td>営業損失15.8%改善</td><td class="num">▲11.13%</td></tr>
+<tr class="down"><td>Viking（VKTX）</td><td>純損失101.8%拡大</td><td class="num">時間外▲2.79%</td></tr>
+<tr class="down"><td>Intellia（NTLA）</td><td>純損失25.8%拡大、BLA受理・優先審査</td><td class="num">「約10%下落」と報道</td></tr>
+<tr class="down"><td>Acumen（ABOS）</td><td>純損失4.1%縮小 ― その4日後に開発中止</td><td class="num">10月は▲89.9%</td></tr>
+<tr class="down"><td>Rapid Micro（RPID）</td><td>売上+21.6%、粗利率過去最高</td><td class="num">同日に1株0.75ドルでの買収契約</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※各社の決算リリースおよび報道による値。取得時点・計測方法は社により異なり、同一基準で比較できるものではありません。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>良い決算で下げ、悪い決算で上げる例が、どちらも複数ありました。</strong></p>
+<ul style="margin:12px 0 0;">
+<li>売上+52%で<strong>翌日▲3.84%</strong>（BFLY）／営業利益+21.9%で<strong>52週安値</strong>（INVA）／ガイダンス引き上げで<strong>下落</strong>（RPRX）</li>
+<li>純損失拡大で<strong>1年来高値圏</strong>（SDGR）／ガイダンス半減かつ主要評価項目未達で<strong>+10.52%</strong>（HROW）／営業損失2.61倍で<strong>+46.15%</strong>（AYTU）</li>
+</ul>
+</div>
+
+<p>17社では標本として少なく、業種も規模も揃っていません。<strong>ここから言えるのは「一貫した関係が見当たらなかった」ということだけで、関係がないことを証明したわけではありません。</strong>本記事は株価の方向について、いかなる見解も示していません。</p>
+
+<div class="callout">
+<p style="margin:0;">ただし、<strong>この一覧から1つだけ実用的なことが読み取れます。</strong>上の表で株価が大きく動いた3社 ― AYTU（+46.15%）、HROW（+10.52%）、ABOS（▲89.9%）― は、<strong>いずれも決算の数字そのものではなく、同時または直後に出た別の情報で動いています。</strong>買収合意、臨床試験の結果、開発中止です。</p>
+</div>
+
+<h2 class="chapter" id="c3"><span class="num">③</span>1日で、会社の価値の大半が消える</h2>
+
+<p>2026年にいちばんはっきりした形で起きたのが、<strong>Acumen Pharmaceuticals（ABOS）</strong>でした。</p>
+
+<div class="kpi-grid">
+  <div class="kpi">
+    <span class="label">2026年10月30日の下落率</span>
+    <span class="value">▲85.77%</span>
+    <span class="note">1営業日・報道による値</span>
+  </div>
+  <div class="kpi">
+    <span class="label">前日終値 → 当日</span>
+    <span class="value">$2.32 → $0.33</span>
+    <span class="note">報道による値</span>
+  </div>
+  <div class="kpi">
+    <span class="label">試験の規模</span>
+    <span class="value">542人</span>
+    <span class="note">第2相 ALTITUDE-AD</span>
+  </div>
+  <div class="kpi">
+    <span class="label">その後</span>
+    <span class="value">開発中止</span>
+    <span class="note">約90%の人員削減（報道）</span>
+  </div>
+</div>
+
+<p>10月30日、会社は第2相ALTITUDE-AD試験のトップライン結果を公表しました。アルツハイマー病を対象とする主力候補薬sabirnetug（ACU193）について、<strong>主要評価項目である18か月時点のiADRSのベースラインからの変化を、35mg/kg・50mg/kgのいずれの用量でも達成できず、CDR-SBを含む主要な副次評価項目でも統計的有意差に到達せず、いずれの投与群とプラセボ群のあいだにも意味のある差は見られなかった</strong>と記載しています（会社の開示）。</p>
+
+<p>会社はsabirnetugの開発中止と、戦略的選択肢の検討・現金温存措置を表明しました。報道によれば約90%の人員削減が進み、11月23日には取締役会が複数の執行役員の解任を承認しています。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>重要なのは、下げ方です。</strong>この下落はプレマーケットの時点で80%を超えていたと報じられています。公表は日本時間の夜から未明にかけてで、<strong>日本から注文を出せる時間帯には、売れる価格が残っていませんでした。</strong></p>
+<p style="margin:12px 0 0;"><strong>臨床試験の結果は、じわじわ下がるのではなく、一度に窓が開くように下がります。「早く気づく」では対処できない種類のリスクです。</strong></p>
+</div>
+
+<div class="crosslink">
+この決算は、<a href="/articles/general-knowledge/knowledge/2026-12-04-acumen-abos-q3">㉖Acumen Pharmaceuticals（ABOS）― 決算の4日後に第2相が未達、主力候補薬の開発中止</a>で扱いました。<strong>筆者はこの銘柄を保有しており、⑦章で自分の取引記録に触れます。</strong>
+</div>
+
+<h2 class="chapter" id="c4"><span class="num">④</span>製品が売れていても、こうなる</h2>
+
+<p>もう1つ、2026年を象徴したのが<strong>Rapid Micro Biosystems（RPID）</strong>です。</p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>2026年第3四半期の事業</th><th class="num">数値</th></tr>
+</thead>
+<tbody>
+<tr><td>売上</td><td class="num">+21.6%</td></tr>
+<tr><td>粗利率</td><td class="num"><strong>25.21%（過去最高）</strong></td></tr>
+<tr><td>製品の粗利率</td><td class="num">▲6.69% → <strong>12.08%</strong>（プラスへ転換）</td></tr>
+<tr><td>装置の設置／バリデーション完了</td><td class="num">7台／12件（前年5台／4件）</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>会社の歴史のなかで最も良い四半期に見えます。<strong>そして同じ2026年11月16日、Merck KGaA（ドイツ・ダルムシュタット）による買収の確定契約が発表されました。1株0.75ドル・全額現金です。</strong></p>
+
+<div class="kpi-grid">
+  <div class="kpi">
+    <span class="label">買付価格</span>
+    <span class="value">$0.75</span>
+    <span class="note">全額現金</span>
+  </div>
+  <div class="kpi">
+    <span class="label">52週高値</span>
+    <span class="value">$4.94</span>
+    <span class="note">買付価格はその約15%</span>
+  </div>
+  <div class="kpi">
+    <span class="label">取引総額</span>
+    <span class="value">約4,100万ドル</span>
+    <span class="note">第三者情報による値</span>
+  </div>
+  <div class="kpi">
+    <span class="label">結末</span>
+    <span class="value">12月9日 完了</span>
+    <span class="note">上場廃止</span>
+  </div>
+</div>
+
+<p>公開買付けは11月24日に開始され、<strong>12月8日23時59分（米国東部時間）の1分後に期限を迎えました。</strong>Class A株式<strong>35,543,518株</strong>（発行済Class A株式＋プリファンデッド・ワラント株式の約<strong>74.26%</strong>）が応募され、最低応募条件が満たされたことが確認されています。<strong>12月9日に合併が完了し、Rapid MicroはMerck KGaAの完全子会社となり、株式はNasdaqでの取引を終了しました。</strong>同時に、Trinity Capitalとの与信契約も債務の返済をもって終了しています。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>この会社については、8月と12月の2回書きました。</strong>8月の記事で論点にしたのは「タームローン2,000万ドル・金利11.0%が現金とほぼ同額で、ネットキャッシュがほぼゼロ」という点でした。12月の時点で借入残高は現金等の<strong>約2.86倍</strong>になっていました（編集部計算）。</p>
+<p style="margin:12px 0 0;"><strong>その借入は、買収の完了とともに返済されて消えました。</strong>8月に指摘した論点は、会社が無くなる形で解消したことになります。</p>
+</div>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>「製品が売れているかどうか」と「株主がいくら受け取るか」は、別の問題でした。</strong>本記事は買付価格の水準について、いかなる見解も示していません。</p>
+</div>
+
+<h2 class="chapter" id="c5"><span class="num">⑤</span>開示の型は、会社ごとに違った</h2>
+
+<p>29本を通じて、いちばん役に立った道具は分析手法ではありませんでした。<strong>「会社が何を書いていて、何を書いていないかを、書かれている場所ごとに分けて確認する」</strong>という作業です。</p>
+
+<h3>「ランウェイ」という同じ言葉が、同じものを指していなかった</h3>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>開示の型</th><th>企業</th></tr>
+</thead>
+<tbody>
+<tr><td>分母だけを示す（四半期の現金消費額）</td><td>VKTX</td></tr>
+<tr><td>答えだけを示す（「2029年まで」など）</td><td>NTLA／ALLO／ABOS／ADAG</td></tr>
+<tr><td>答えと分母の両方を示す</td><td>SANA</td></tr>
+<tr><td>答えに、決算日より後の増資を前提として含む</td><td>PRME</td></tr>
+<tr><td>決算リリースに書かず、10-Qに書く</td><td><strong>GANX</strong></td></tr>
+<tr class="total"><td><strong>10-Qの提出自体が遅れている</strong></td><td><strong>RPID</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>継続企業の前提は、5通りの場所に置かれていた</h3>
+
+<ul>
+<li><strong>BFRI</strong>：CFOが説明会で明言し、4つの緩和策を示した</li>
+<li><strong>ABVC</strong>：10-Qの注記に明記</li>
+<li><strong>DARE</strong>：リスク項目への記載に留まる</li>
+<li><strong>INM</strong>：明示的な結論はなく、代わりに「現金は11月中旬まで」と記載</li>
+<li><strong>GANX</strong>：決算リリースに記載なし。10-Qに「重要な疑義が存在する」</li>
+</ul>
+
+<h3>そもそも比較できる期間が存在しない会社もあった</h3>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>Adagene（ADAG）には、第3四半期の財務諸表がありませんでした。</strong>外国私募発行者として半期開示を行っているためです。他の28社と同じ「第3四半期決算」を書こうとして、比較する相手が存在しないことに気づきました。</p>
+<p style="margin:12px 0 0;">このときは比較を作らず、<strong>「四半期決算が存在しない」こと自体を記事の主題にしました。</strong>同じ理由で、通常は算出しているランウェイの試算も見送っています。</p>
+</div>
+
+<p>ほかにも、6月決算期で四半期がずれる会社（INM）、英国上場で半期開示の会社（PRTC）、決算リリースに9か月の数字がない会社（DARE・PRME・ALLO）がありました。<strong>「同じ四半期の数字を並べる」という作業が、そもそも成立しない場面が毎週のようにありました。</strong></p>
+
+<h2 class="chapter" id="c6"><span class="num">⑥</span>1つの決算に、複数の数字がある</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>企業</th><th>1つの決算に、いくつの数字があったか</th></tr>
+</thead>
+<tbody>
+<tr><td>Collegium（COLL）</td><td><strong>4つのEPS</strong>が並び、どれを使うかで予想との比較が入れ替わった</td></tr>
+<tr><td>Harrow（HROW）</td><td>調整後EPSがGAAPを<strong>下回る</strong>（通常は逆）</td></tr>
+<tr><td>Prime Medicine（PRME）</td><td>現金の数字が<strong>2つ</strong>。予想値が提供元で約4.7倍違い、結論が正反対に</td></tr>
+<tr><td>Sana（SANA）</td><td>GAAPは黒字、Non-GAAPは赤字。<strong>営業費用の合計がマイナス</strong></td></tr>
+<tr><td>Allogene（ALLO）</td><td>ガイダンスが<strong>2つ</strong></td></tr>
+<tr><td>Acumen（ABOS）</td><td>「542人」と「1群180人」</td></tr>
+<tr><td>Rapid Micro（RPID）</td><td>反復収益は<strong>増えた</strong>のに、比率としては<strong>下がった</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<p>株式数が会社の開示と株価情報サイトで食い違った例も<strong>5社</strong>ありました（AYTU 約1.8倍／SANA 約1.6倍／ALLO 約2.4倍／GANX 約1.6倍／RPID 約1.03倍）。<strong>報告されたEPSと計算が合うのは、5例すべてで会社の値でした。</strong>時価総額が提供元によって約10倍違った例（PRTC）もあります。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>そして同じことが、自分の証券口座の画面で起きていました。</strong></p>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>Acumen（ABOS）― 同じ1つの取引の、3つの数字</th><th class="num">金額</th></tr>
+</thead>
+<tbody>
+<tr><td>証券会社の画面に表示されている評価損益</td><td class="num"><strong>▲$522.47（▲92.65%）</strong></td></tr>
+<tr><td>8月の売却で出た実現利益を加えた実質損益</td><td class="num"><strong>▲$374.09（▲28.8%）</strong></td></tr>
+<tr class="up"><td>9月に買い戻さなかった場合（編集部試算）</td><td class="num"><strong>+$143.89</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※2026年12月19日07:57時点の証券会社表示値に基づく編集部計算。手数料・税金を含みません。詳細は<a href="/articles/general-knowledge/knowledge/2026-12-19-my-trade-acumen-abos">投資体験記②</a>に記載しています。</p>
+
+<div class="callout">
+<p style="margin:0;"><strong>画面に大きく出ている数字が、その取引の成績とは限りませんでした。</strong>29社の決算で繰り返し確認したことが、そのまま自分の損益画面にも当てはまります。</p>
+</div>
+
+<h2 class="chapter" id="c7"><span class="num">⑦</span>私自身の2026年 ― +552%と▲92.65%</h2>
+
+<p>12月に、自分の取引記録を2本公開しました。<strong>どちらもAI×製薬×バイオの銘柄で、同じ考え方で買い、同じ手順を使っています。</strong></p>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th></th><th>Absci（ABSI）</th><th>Acumen（ABOS）</th></tr>
+</thead>
+<tbody>
+<tr><td>買った時期</td><td>2023年（約14万円）</td><td>2026年7月（約12万円）</td></tr>
+<tr><td>買い方</td><td>5か月かけて買い下がり</td><td>3週間かけて買い下がり</td></tr>
+<tr><td>一部売却による元本回収</td><td class="num"><strong>100.4%</strong></td><td class="num"><strong>119.9%</strong></td></tr>
+<tr class="total"><td><strong>そのあと</strong></td><td class="num"><strong>資金を戻さなかった</strong></td><td class="num"><strong>$559.00を戻した</strong></td></tr>
+<tr class="up"><td>現在</td><td class="num"><strong>+552.41%</strong></td><td class="num">―</td></tr>
+<tr class="down"><td>現在</td><td class="num">―</td><td class="num"><strong>▲92.65%</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">※ABSIは2026年12月13日08:01時点、ABOSは12月19日07:57時点の証券会社表示値。回収率は編集部計算で、手数料・税金を含みません。</p>
+
+<div class="callout warn">
+<p style="margin:0;"><strong>元本回収という手順は、両方で成功しています。</strong>ABOSのほうがむしろ上手くいっていました（119.9%）。<strong>違ったのは、回収したあとに資金を戻したかどうか。それだけです。</strong></p>
+</div>
+
+<p>そしてABOSで起きたことは、<strong>2024年に筆者が自分で言語化していたリスクでした。</strong>ABSIを売ったときの理由がこれです。</p>
+
+<div class="quote">
+アメリカ株なので情報が少なく、<strong>すぐに対応するのが難しい</strong>と判断したためです。
+<span class="who">― 投資体験記①（2024年8月の売却理由）</span>
+</div>
+
+<p><strong>対策を知っていて、一度は実行もしていました。</strong>それでも2026年10月に効かなかったのは、9月に資金を戻していたからです。失敗したのは知識でも手順でもなく、<strong>手順を一度実行したあとで、それを取り消したこと</strong>でした。</p>
+
+<div class="crosslink">
+<strong>詳細はこちら：</strong><a href="/articles/general-knowledge/knowledge/2026-12-13-my-trade-absci-absi">投資体験記① 元本は回収済み。残り387株は実質ゼロコストで持っています（ABSI）</a>／<a href="/articles/general-knowledge/knowledge/2026-12-19-my-trade-acumen-abos">投資体験記② 元本は回収できていた。それを戻したら、1日で85%下げた（ABOS）</a>
+</div>
+
+<div class="callout">
+<p style="margin:0;">もうひとつ、正直に書いておきます。<strong>29本の決算記事で「見るべきだ」と書いてきた数字を、2023年にABSIを買ったときの筆者は見ていませんでした。</strong>何の資料を見て決めたのかすら覚えていません。</p>
+<p style="margin:12px 0 0;"><strong>+552%は、正しい読み方をした結果ではありません。</strong>読めるようになって減らせるのは、運に頼る部分だけです。</p>
+</div>
+
+<h2 class="chapter" id="c8"><span class="num">⑧</span>2027年に持ち越すもの</h2>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>銘柄・テーマ</th><th>2027年に確認すること</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Absci（ABSI）</strong></td><td>12月15日に13週（26週時点を含む）の中間概念実証データを公表。<strong>26週の完全データは2027年第2四半期の見込み</strong></td></tr>
+<tr><td><strong>Acumen（ABOS）</strong></td><td>戦略的選択肢の検討の帰結。前臨床のEnhanced Brain Delivery（EBD）プログラムの扱い</td></tr>
+<tr><td><strong>Gain Therapeutics（GANX）</strong></td><td>10-Qが示した「2027年第2四半期を超えるには追加資本が必要」という期限。rexaceractの第2相が2027年第1四半期に開始されるか</td></tr>
+<tr><td><strong>Rapid Micro（RPID）</strong></td><td><strong>上場廃止済み。2027年の決算はありません</strong></td></tr>
+<tr class="total"><td><strong>決算カレンダー</strong></td><td><strong>米国バイオのQ4・通期決算は2月下旬〜3月。1月は決算の空白期間です</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout">
+<p style="margin:0;">Absciについて1点補足します。<strong>12月15日に公表された中間データは、会社が「positive」と記載しており、最低用量コホート（300mg）の26週時点でプラセボ調整後の非軟毛target area hair countが+30.6本/cm²増加したとされています。</strong>ただし試験は参加者レベルで盲検が維持されたままで、<strong>完全な26週データは2027年第2四半期の見込みです。本記事はこのデータの解釈、試験の成否、承認の可否について、いかなる見解も示していません。</strong></p>
+</div>
+
+<div class="watch">
+  <h2>2026年に確認できた6つのこと</h2>
+  <p class="sub">47本・35銘柄を読み返して確認できた事実です。投資判断や評価を示すものではありません</p>
+  <ol>
+    <li><strong>決算の内容と株価の方向に、一貫した関係は見当たらなかった。</strong>売上+52%で翌日下落、純損失拡大で1年来高値圏。17社では標本として少なく、<strong>関係がないことを証明したわけではありません。</strong>言えるのは「見当たらなかった」ということだけです。</li>
+    <li><strong>大きく動いた日は、決算の数字では説明できなかった。</strong>AYTU（+46.15%）は同日の買収合意、HROW（+10.52%）は臨床結果、ABOS（▲85.77%）は第2相の未達。<strong>決算リリースの外で起きたことが動かしています。</strong></li>
+    <li><strong>臨床試験の結果は、間に合わない速さで下げる。</strong>ABOSは1日で85.77%、プレマーケットの時点で80%超。<strong>「早く気づく」では対処できません。</strong></li>
+    <li><strong>「同じ四半期を並べる」という作業が、成立しない場面が多かった。</strong>四半期決算が存在しない会社（ADAG）、10-Qの提出が遅れた会社（RPID）、リリースと10-Qで書いてあることが違う会社（GANX）。<strong>開示の型は会社ごとに違います。</strong></li>
+    <li><strong>1つの決算に、複数の数字がある。</strong>4つのEPS（COLL）、2つの現金（PRME）、GAAP黒字とNon-GAAP赤字（SANA）。株式数が会社と情報サイトで食い違った5社では、<strong>報告EPSと計算が合うのは全例で会社の値でした。</strong></li>
+    <li><strong>読めるようになって減らせるのは、運に頼る部分だけ。</strong>筆者の+552%は、いま「見るべきだ」と書いている数字を見ずに買った結果です。<strong>読む作業が保証するのは、判断の精度であって、結果ではありません。</strong></li>
+  </ol>
+</div>
+
+<div class="disclaimer">
+<h3>免責事項</h3>
+<p style="margin:0 0 10px;"><strong>筆者は本記事の執筆時点でAbsci（ABSI）株およびAcumen Pharmaceuticals（ABOS）株を保有しています。</strong>本記事は情報提供を目的としたものであり、<strong>特定の金融商品の売買を推奨するものではなく、投資助言でもありません。</strong>投資判断はご自身の責任で行ってください。</p>
+<p style="margin:0 0 10px;">本記事の数値は2026年12月26日時点で確認できた公開情報、および各記事の公開時点の情報に基づきます。<strong>株価および評価損益は記載した時点の値で、日々変動します。</strong>株価の反応に関する記載は各社の決算リリースおよび報道によるもので、<strong>取得時点・計測方法が社により異なり、同一基準で比較できるものではありません。</strong>17社という標本は少なく、業種も規模も揃っていないため、<strong>「一貫した関係が見当たらなかった」ことは、関係が存在しないことを証明するものではありません。</strong></p>
+<p style="margin:0 0 10px;"><strong>「編集部計算」「編集部試算」と記した数値は、公表値をもとに編集部が算出した推計値です。</strong>自身の取引に関する数値は証券会社の取引明細に基づき、<strong>手数料・税金を含みません。</strong>したがって実際の損益とは一致しません。グループ分けおよび記事本数・銘柄数の集計は編集部によるもので、業界標準の分類ではありません。株主資本比率・粗利率などの指標は会計基準と区分が各社で異なるため、同列に比較できるものではありません。</p>
+<p style="margin:0;">ABS-201、rexaceract（GT-02287）、sabirnetug（ACU193）その他本記事で触れた候補薬は、<strong>いずれも承認前または開発中止となったものです。</strong>臨床データに関する記載は会社の開示および報道によるもので、<strong>有効性や安全性の確立を示すものではなく、承認を保証するものでもありません。</strong>Rapid Micro Biosystemsの買収完了、応募株式数、上場廃止、Acumenの開発中止・人員削減・役員異動に関する記載は、会社の開示および報道によるものです。<strong>本記事は株価の方向、買付価格の水準、企業価値、試験の成否、承認の可否、戦略的選択肢の帰結、上場の維持について、いかなる見解も示していません。</strong>記載内容は確認できた資料の範囲におけるものであり、開示の不存在を断定するものではありません。</p>
+</div>
+
+<div class="src">
+<h3>主な参照資料</h3>
+<ul>
+<li>本サイトの2026年公開記事47本（各記事に一次資料へのリンクを記載しています）</li>
+<li>Acumen Pharmaceuticals, Inc. Form 8-K（2026年10月30日／第2相ALTITUDE-AD試験のトップライン結果）<a href="https://www.sec.gov/Archives/edgar/data/0001576885/000162828026068425/abos-20261030.htm">sec.gov</a></li>
+<li>Rapid Micro Biosystems, Inc. Form 8-K（2026年12月9日／買収の完了）<a href="https://www.sec.gov/Archives/edgar/data/0001380106/000110465926135829/tm2629893d6_8k.htm">sec.gov</a></li>
+<li>Absci Corporation Form 8-K（2026年12月15日／ABS-201 HEADLINE試験の中間概念実証データ）<a href="https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/absc-20261215.htm">sec.gov</a></li>
+<li>Absci Corporation プレスリリース（2026年12月15日）<a href="https://www.globenewswire.com/news-release/2026/12/15/3421412/0/en/absci-announces-positive-interim-proof-of-concept-phase-1-2a-data-from-the-headline-trial-of-abs-201-in-pattern-hair-loss.html">globenewswire.com</a></li>
+<li>買収の完了・応募株式数・上場廃止に関する報道 <a href="https://kalkine.com/news/announcements/rapid-micro-biosystems-acquired-by-merck-kgaa-at-075-per-share">kalkine.com</a>／<a href="https://blog.perivis.com/2026/12/09/rapid-micro-biosystems-completes-sale-to-merck-for-0-75-per-share/">perivis.com</a>／取引総額 <a href="https://www.marketscreener.com/news/merck-kgaa-completed-the-acquisition-of-rapid-micro-biosystems-inc-from-a-group-of-shareholders-ce7850dbda89f52d">marketscreener.com</a></li>
+<li>ABOSの下落率・人員削減に関する報道 <a href="https://kalkine.ca/news/healthcare/acumen-pharmaceuticals-nasdaqabos-penny-stock-sinks-86-as-sabirnetug-misses-its-phase-2-target-in-alzheimers">kalkine.ca</a>／<a href="https://www.thepharmaletter.com/ones-to-watch/acumen-pharmaceuticals">thepharmaletter.com</a></li>
+</ul>
+</div>
+
+<div class="crosslink" style="margin-top:36px;">
+<strong>関連記事：</strong><a href="/articles/general-knowledge/knowledge/2026-11-08-us-pharma-biotech-earnings-guide">入口記事：なぜ米国の製薬・バイオ株は、決算1本で株価が倍にも半分にもなるのか</a>／<a href="/articles/general-knowledge/knowledge/2026-09-12-pharma-biotech-17-map">製薬・バイオ米国株17銘柄マップ ― 6つの事業モデル</a>／<a href="/articles/general-knowledge/knowledge/2026-12-13-my-trade-absci-absi">投資体験記①（ABSI）</a>／<a href="/articles/general-knowledge/knowledge/2026-12-19-my-trade-acumen-abos">投資体験記②（ABOS）</a>
+</div>
+
+</div>
+</body>
+</html>
