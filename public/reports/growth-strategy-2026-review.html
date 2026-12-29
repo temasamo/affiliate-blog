@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年 日本成長戦略の1年｜年間まとめ</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1c2230;--sub:#4a5366;--muted:#8a93a6;--line:#d9dee8;
+  --paper:#f6f7fa;--card:#ffffff;
+  --accent:#2b4c7e;--accent-soft:#e6ecf5;--accent-dark:#1d3557;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:"Noto Sans JP",sans-serif;font-size:16px;line-height:1.9}
+.container{max-width:860px;margin:0 auto;padding:0 16px}
+a{color:var(--accent)}
+.masthead{background:var(--accent-dark);color:#fff;padding:12px 0;font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em}
+.masthead .container{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.masthead a.home-link{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.45);padding:4px 10px;border-radius:2px;font-family:"Noto Sans JP",sans-serif;font-size:12px;letter-spacing:0}
+.masthead a.home-link:hover{background:rgba(255,255,255,.12)}
+.breadcrumb{background:var(--card);border-bottom:1px solid var(--line);font-size:12px;color:var(--muted);padding:8px 0}
+.breadcrumb a{color:var(--sub);text-decoration:none}
+.breadcrumb a:hover{text-decoration:underline}
+.hero{background:var(--card);border-bottom:4px solid var(--accent);padding:44px 0 40px}
+.hero .series{display:inline-block;background:var(--accent-soft);color:var(--accent-dark);font-size:12px;font-weight:700;padding:4px 10px;border-radius:2px;margin-bottom:16px}
+.hero h1{font-family:"Noto Serif JP",serif;font-size:clamp(24px,4.4vw,34px);line-height:1.5;margin-bottom:16px}
+.hero .lead{color:var(--sub);font-size:15px}
+.hero .meta{margin-top:20px;font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted)}
+.toc{background:var(--card);border:1px solid var(--line);margin:32px auto;padding:24px}
+.toc h2{font-size:14px;color:var(--accent);letter-spacing:.1em;margin-bottom:8px}
+.toc ol{padding-left:1.4em;font-size:15px}
+.chapter{padding:24px 0}
+.chapter .inner{background:var(--card);border:1px solid var(--line);padding:32px 28px}
+.chapter-header{border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:20px}
+.chapter-num{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--accent);letter-spacing:.12em}
+.chapter h2{font-family:"Noto Serif JP",serif;font-size:22px;line-height:1.5}
+.chapter h3{font-size:17px;margin:24px 0 8px;padding-left:10px;border-left:3px solid var(--accent)}
+.chapter p{margin-bottom:12px}
+.chapter ul,.chapter ol{padding-left:1.4em;margin-bottom:12px}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0}
+.stat-cell{background:var(--accent-soft);padding:16px;border-top:3px solid var(--accent)}
+.stat-cell .num{font-family:"IBM Plex Mono",monospace;font-size:22px;font-weight:500;color:var(--accent-dark);line-height:1.3}
+.stat-cell .label{font-size:13px;color:var(--sub);margin-top:4px;line-height:1.6}
+.data-box{background:var(--paper);border:1px solid var(--line);padding:16px 18px;margin:16px 0;font-size:15px}
+.data-box .title{font-weight:700;color:var(--accent-dark);margin-bottom:6px}
+.note-box{border-left:4px solid var(--muted);background:#fafbfc;padding:12px 16px;margin:16px 0;font-size:14px;color:var(--sub)}
+.table-wrap{overflow-x:auto;margin:16px 0}
+.summary-table{width:100%;border-collapse:collapse;font-size:14px;min-width:560px}
+.summary-table th{background:var(--accent-dark);color:#fff;text-align:left;padding:8px 10px;font-weight:500}
+.summary-table td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.summary-table td.num{text-align:right;font-family:"IBM Plex Mono",monospace;white-space:nowrap}
+.summary-table.wide{min-width:680px}
+.summary-table.wide td:first-child{white-space:nowrap}
+.summary-table.wide td.num{text-align:left}
+.summary-table tr.total td{font-weight:700;background:var(--accent-soft)}
+.source-wrap{margin-top:20px;display:flex;flex-wrap:wrap;gap:6px}
+.source-tag{display:inline-block;font-size:11px;color:var(--sub);background:var(--paper);border:1px solid var(--line);padding:2px 8px;line-height:1.6}
+.next-box{display:flex;gap:16px;background:var(--accent-soft);padding:20px;margin:16px 0}
+.next-box .arrow{font-size:22px}
+.next-box h3{border:none;padding:0;margin:0 0 6px}
+.home-cta{text-align:center;margin:40px auto 0}
+.home-cta a{display:inline-block;background:var(--accent-dark);color:#fff;text-decoration:none;padding:14px 28px;font-weight:700;font-size:15px;border-radius:2px}
+.home-cta a:hover{background:var(--accent)}
+.home-cta .sub{display:block;margin-top:8px;font-size:12px;color:var(--muted)}
+.disclaimer{background:var(--accent-dark);color:rgba(255,255,255,.75);padding:32px 0;margin-top:40px;font-size:13px;line-height:1.9}
+.disclaimer h3{color:#fff;font-size:14px;margin-bottom:8px}
+.disclaimer a{color:rgba(255,255,255,.75);font-size:12px}
+.float-home{border:1px solid rgba(255,255,255,.7);position:fixed;right:16px;bottom:16px;z-index:50;background:var(--accent-dark);color:#fff;text-decoration:none;font-size:12px;font-weight:700;line-height:1.3;text-align:center;padding:10px 12px;border-radius:2px;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.float-home:hover{background:var(--accent)}
+@media (max-width:600px){.chapter .inner{padding:24px 16px}.float-home{right:12px;bottom:12px;padding:8px 10px}}
+</style>
+</head>
+<body>
+
+<div class="masthead"><div class="container"><span>MARKET SUPPORTER AI ｜ 2026年 年間まとめ</span><a class="home-link" href="https://www.marketsupporter-ai.com">← トップページへ</a></div></div>
+<nav class="breadcrumb" aria-label="パンくずリスト"><div class="container"><a href="https://www.marketsupporter-ai.com">ホーム</a> ＞ <a href="https://www.marketsupporter-ai.com/articles/general-knowledge/knowledge">一般教養</a> ＞ 2026年 日本成長戦略の1年</div></nav>
+
+<header class="hero">
+  <div class="container">
+    <span class="series">日本成長戦略 2026年 年間まとめ</span>
+    <h1>2026年、日本成長戦略の1年<br>3月の素案から12月の実行計画・予算案まで、年表と数字で振り返る</h1>
+    <p class="lead">2026年は、戦略17分野の「主要な製品・技術等」が示され、官民投資ロードマップ、概算要求、そして12月25日の日本成長戦略実行計画と2027年度予算政府案まで、成長戦略に関する主要な決定が行われました。一次資料に基づき、主な決定の流れと数字を整理します。</p>
+    <p class="meta">作成：2026-12-30 ｜ データ基準時点：2026年12月</p>
+  </div>
+</header>
+
+<div class="container">
+  <nav class="toc">
+    <h2>CONTENTS</h2>
+    <ol>
+      <li>年表：2026年の主な決定</li>
+      <li>数字で見る2026年</li>
+      <li>日本成長戦略実行計画の骨格</li>
+      <li>2027年度予算政府案と「強く豊かな日本」投資枠</li>
+      <li>2027年の確認ポイント</li>
+    </ol>
+  </nav>
+</div>
+
+<!-- CH1 -->
+<section class="chapter" id="ch1"><div class="container"><div class="inner">
+  <div class="chapter-header"><span class="chapter-num">CHAPTER 01</span><h2>年表：2026年の主な決定</h2></div>
+  <div class="table-wrap">
+  <table class="summary-table wide">
+    <thead><tr><th>日付</th><th>会議・決定</th><th>主な内容</th></tr></thead>
+    <tbody>
+      <tr><td>（2025年11月4日）</td><td>第1回日本成長戦略本部</td><td>総理を本部長とする閣僚本部が始動。成長戦略の「肝」を「危機管理投資」と位置づけ</td></tr>
+      <tr><td>3月10日</td><td>第3回日本成長戦略会議</td><td>戦略17分野で官民投資を優先的に支援する61の製品・技術等と、うち先行して検討する27の製品・技術等の官民投資ロードマップ素案を提示</td></tr>
+      <tr><td>6月24日</td><td>経済財政諮問会議・日本成長戦略会議の合同会議</td><td>17分野・62品目の官民投資ロードマップ（案）を提示</td></tr>
+      <tr><td>7月21日</td><td>閣議・日本成長戦略本部</td><td>「日本成長戦略」「経済財政運営と改革の基本方針2026」「地域未来戦略」を閣議決定、官民投資ロードマップを本部決定（2040年度までに累計370兆円超の官民国内投資を想定）</td></tr>
+      <tr><td>7月30日</td><td>概算要求基準（閣議了解）</td><td>通常歳出とは別に「強く豊かな日本」投資枠を創設。要求上限を設けず、補正予算依存からの脱却を掲げる</td></tr>
+      <tr><td>7月31日</td><td>戦略産業クラスター計画の概要</td><td>17分野の大規模投資を起点とする計画を14件公表（半導体4件、洋上風力3件、次世代船舶2件など）</td></tr>
+      <tr><td>9月4日</td><td>2027年度予算の概算要求</td><td>総額143兆656億円、うち投資枠12兆1,730億円</td></tr>
+      <tr><td>10月1日</td><td>第8回日本成長戦略会議</td><td>年末に「日本成長戦略実行計画」を策定する方針。今後5年間を「集中投資期間」とし、品目を3類型で示す方針</td></tr>
+      <tr><td>10月16日</td><td>第5回戦略分野分科会</td><td>ロードマップのPDCAの進め方（2027年1月頃に取組状況を整理し、2027年春の改訂等に反映）</td></tr>
+      <tr><td>11月6日</td><td>サイバーセキュリティに関する関係閣僚会議</td><td>「サイバーセキュリティ緊急対策パッケージ」を策定</td></tr>
+      <tr><td>12月4日</td><td>閣議</td><td>令和9年度予算編成の基本方針を決定</td></tr>
+      <tr><td>12月24日</td><td>経済財政諮問会議</td><td>日本成長戦略実行計画（案）、地域未来戦略実現フレーム（案）を提示</td></tr>
+      <tr><td>12月25日</td><td>閣議</td><td>「日本成長戦略実行計画」「地域未来戦略実現フレーム」「令和9年度予算政府案」を決定</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="note-box">主要な製品・技術等の数は、3月時点で61、6月の案以降は62とされています。表は横にスクロールできます。</div>
+  <div class="source-wrap">
+    <span class="source-tag">内閣官房 日本成長戦略本部事務局 説明資料（2026年4月）</span>
+    <span class="source-tag">城内内閣府特命担当大臣記者会見要旨（2026年3月10日）</span>
+    <span class="source-tag">内閣官房「日本成長戦略」「官民投資ロードマップ」（2026年7月21日）</span>
+    <span class="source-tag">財務省「令和9年度予算の概算要求に当たっての基本的な方針について」（2026年7月30日）</span>
+    <span class="source-tag">令和9年度予算編成の基本方針（2026年12月4日）</span>
+    <span class="source-tag">内閣府 城内大臣談話（2026年12月25日）</span>
+  </div>
+</div></div></section>
+
+<!-- CH2 -->
+<section class="chapter" id="ch2"><div class="container"><div class="inner">
+  <div class="chapter-header"><span class="chapter-num">CHAPTER 02</span><h2>数字で見る2026年</h2></div>
+  <div class="stat-grid">
+    <div class="stat-cell"><div class="num">370兆円超</div><div class="label">官民投資ロードマップが想定する2040年度までの累計官民国内投資（62品目）</div></div>
+    <div class="stat-cell"><div class="num">160兆円程度</div><div class="label">実行計画の「集中投資期間」（おおむね5年）の官民投資想定額</div></div>
+    <div class="stat-cell"><div class="num">123兆円</div><div class="label">うち重点16項目の官民投資想定額</div></div>
+    <div class="stat-cell"><div class="num">13.1兆円</div><div class="label">2027年度予算案の「強く豊かな日本」投資枠</div></div>
+    <div class="stat-cell"><div class="num">151兆6,587億円</div><div class="label">2027年度一般会計総額（2026年度当初比＋29兆3,495億円）</div></div>
+    <div class="stat-cell"><div class="num">39.5兆円</div><div class="label">2027年度の新規国債発行額（公債金収入）</div></div>
+    <div class="stat-cell"><div class="num">99兆7,610億円</div><div class="label">2027年度の税収見込み（2026年度当初比＋16兆260億円）</div></div>
+    <div class="stat-cell"><div class="num">約130兆円</div><div class="label">2025年度の国内の民間企業設備投資（過去最高水準）</div></div>
+  </div>
+  <div class="note-box">いずれも政府資料に記載された値です。160兆円程度・123兆円・370兆円超は、政策目標として示されている値です。2025年度の企業全体の純利益は96.6兆円と、2020年度（38.5兆円）の倍以上とされています。</div>
+  <div class="source-wrap">
+    <span class="source-tag">経済財政諮問会議「日本成長戦略実行計画（案）」「同（案）の概要」（2026年12月24日）</span>
+    <span class="source-tag">財務省「令和9年度予算のポイント」（2026年12月25日）</span>
+  </div>
+</div></div></section>
+
+<!-- CH3 -->
+<section class="chapter" id="ch3"><div class="container"><div class="inner">
+  <div class="chapter-header"><span class="chapter-num">CHAPTER 03</span><h2>日本成長戦略実行計画の骨格</h2></div>
+  <p>実行計画は、「日本成長戦略」と「官民投資ロードマップ」を前提に、その実行を具体的に加速するため、おおむね今後5年間を「集中投資期間」と位置づけ、17の戦略分野における投資事業計画や主要な政策、おおむね5年間の官民投資の想定額などを示すものとされています。</p>
+  <h3>3つの類型と重点16項目</h3>
+  <p>主要な製品・技術等は、「足元の収益源」「今後の稼ぎ頭」「経済安全保障の強化」の3類型に分けられています。重点項目として示された16項目は次のとおりです。</p>
+  <div class="data-box">
+    造船（次世代船舶等）／マテリアル／フィジカルAI／自動運転技術／量子／次世代型太陽電池／ファーストインクラス・ベストインクラス製品／革新的デバイスを活用した先端医療／コンテンツ／半導体／バーティカルAI／クラウド・データセンター・蓄電池／デュアルユース技術／オール光ネットワーク／次世代ワイヤレス／フードテック
+  </div>
+  <div class="note-box">概要資料では、実行計画を策定する項目を40項目としています。62の製品・技術等をベースに数えると、重点項目は28、実行計画は55とも記載されています。各品目がどの類型に入るかは、本レポート作成時点で確認できた概要資料からは特定できませんでした。</div>
+  <h3>足元の4つの課題への対応</h3>
+  <div class="table-wrap">
+  <table class="summary-table wide">
+    <thead><tr><th>課題</th><th>示された主な目標・対応</th></tr></thead>
+    <tbody>
+      <tr><td>建設供給力</td><td>2030年までに技術者・事務従事者の業務量を4.8万人分削減。一元的な相談体制、労務費の確保、BIMの導入など</td></tr>
+      <tr><td>資金供給力</td><td>17の戦略分野などへ官民金融機関が資金を供給。社債市場の活性化、銀証ファイアーウォール規制の見直しの検討など</td></tr>
+      <tr><td>電力インフラ</td><td>2031年度に約15GW、2035年度に約30GWの電力インフラを確保。立地誘導、系統接続の迅速化など</td></tr>
+      <tr><td>AX社会実装</td><td>2031年をめどに潜在看護師等の就業者数を50％増、介護事業者の平均残業時間を30％減、2030年度の輸送力不足（ワーストケース）の56％分を解消</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>実行計画は、各分野のWGなども活用して、おおむね四半期ごとにフォローアップし、ブラッシュアップや見直しを行う「PDCAメカニズム」を繰り返すとしています。</p>
+  <div class="note-box">目標値はいずれも政策目標として示されている値です。表は横にスクロールできます。</div>
+  <div class="source-wrap">
+    <span class="source-tag">経済財政諮問会議「日本成長戦略実行計画（案）」「同（案）の概要」（2026年12月24日）</span>
+  </div>
+</div></div></section>
+
+<!-- CH4 -->
+<section class="chapter" id="ch4"><div class="container"><div class="inner">
+  <div class="chapter-header"><span class="chapter-num">CHAPTER 04</span><h2>2027年度予算政府案と「強く豊かな日本」投資枠</h2></div>
+  <p>財務省の「令和9年度予算のポイント」によれば、一般会計総額は151兆6,587億円で、2026年度第2次補正予算と合わせた総額は165.8兆円とされています。</p>
+  <h3>投資枠：概算要求から予算案へ</h3>
+  <div class="table-wrap">
+  <table class="summary-table wide">
+    <thead><tr><th>段階</th><th>投資枠の額</th><th>出典</th></tr></thead>
+    <tbody>
+      <tr><td>概算要求（9月4日）</td><td class="num">12兆1,730億円</td><td>財務省</td></tr>
+      <tr><td>予算政府案（12月25日）</td><td class="num">13.1兆円</td><td>財務省</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="table-wrap">
+  <table class="summary-table wide">
+    <thead><tr><th>投資枠13.1兆円の内訳（会計別）</th><th>金額</th></tr></thead>
+    <tbody>
+      <tr><td>一般会計</td><td class="num">7.9兆円</td></tr>
+      <tr><td>危機管理投資・成長投資特別会計（仮称）</td><td class="num">2.9兆円</td></tr>
+      <tr><td>エネルギー対策特別会計（AI・半導体、GX）</td><td class="num">2.3兆円</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul>
+    <li>分野別では、AI・半導体2.4兆円、防災・国土強靱化1.6兆円、資源・エネルギー安全保障・GX1.5兆円、賃上げ環境整備1.0兆円などとされています。</li>
+    <li>実行計画の概要では、投資枠のうち7.8兆円を日本成長戦略の実行に活用するとし、危機管理投資・成長投資特別会計は5年間で約20兆円、2027年度予算案で2.9兆円としています。</li>
+    <li>地域未来戦略実現フレームでは、投資枠のうち地域未来特別枠を2027年度に国費約1兆円、2027〜2031年度で国費5兆円以上とし、計画の策定状況に応じて改訂するとしています。</li>
+  </ul>
+  <div class="note-box">実行計画の概要資料には、2027年度の政府支出として13.2兆円（17戦略分野8.1兆円、8つの分野横断的課題5.2兆円）という記載もあり、投資枠13.1兆円とは集計の範囲が異なるとみられます。本レポートでは投資枠の額として財務省資料の13.1兆円を用いています。</div>
+  <div class="source-wrap">
+    <span class="source-tag">財務省「令和9年度予算のポイント」（2026年12月25日）</span>
+    <span class="source-tag">財務省「令和9年度予算の概算要求」（2026年9月4日）</span>
+    <span class="source-tag">経済財政諮問会議「日本成長戦略実行計画（案）の概要」「地域未来戦略実現フレーム（案）概要」（2026年12月24日）</span>
+  </div>
+</div></div></section>
+
+<!-- CH5 -->
+<section class="chapter" id="ch5"><div class="container"><div class="inner">
+  <div class="chapter-header"><span class="chapter-num">CHAPTER 05</span><h2>2027年の確認ポイント</h2></div>
+  <ul>
+    <li>2027年度予算案と2026年度第2次補正予算案の国会審議・成立</li>
+    <li>実行計画の四半期ごとのフォローアップ（PDCAメカニズム）の初回</li>
+    <li>2027年1月頃の取組状況の整理と、2027年春の官民投資ロードマップ改訂</li>
+    <li>品目ごとの予算額（概算要求からの変化）と、実行計画での位置づけ</li>
+    <li>地域未来特別枠を活用した3類型の計画（戦略産業クラスター計画など）の具体化</li>
+  </ul>
+  <div class="next-box">
+    <div class="arrow">📌</div>
+    <div>
+      <h3>年明けからの予定</h3>
+      <p>進捗モニタリング編では、年明けから実行計画の総論、品目別の「概算要求から予算案へ」の比較、地域未来戦略実現フレームを順に整理します。2026年7月〜10月の品目別の動きは、<a href="https://www.marketsupporter-ai.com/reports/progress-monitor-digest.html">進捗モニタリング編 総集編</a>にまとめています。</p>
+    </div>
+  </div>
+</div></div></section>
+
+<div class="container home-cta">
+  <a href="https://www.marketsupporter-ai.com">Market Supporter AI トップページへ戻る</a>
+  <span class="sub">ほかの戦略17分野・官民投資ロードマップの記事はトップページからご覧いただけます</span>
+</div>
+
+<div class="disclaimer">
+  <div class="container">
+    <h3>免責事項</h3>
+    <p>本レポートは就職・転職および投資判断の参考情報として作成されたものであり、特定の投資・転職行動を推奨するものではありません。掲載データは各記載出典（政府・省庁の公表資料）に基づきますが、数値の正確性・完全性を保証するものではありません。投資判断は自己責任において行ってください。本レポートの内容は作成時点の情報に基づいており、国会審議・政策変更等により実態が変化する可能性があります。予算政府案の金額は国会で成立した予算額ではありません。データ基準時点は2026年12月です。</p>
+    <p style="margin-top:12px;">
+      <a href="https://www.marketsupporter-ai.com">← Market Supporter AI トップへ戻る</a>　｜　<a href="https://www.marketsupporter-ai.com/articles/general-knowledge/knowledge">一般教養の記事一覧へ</a>
+    </p>
+  </div>
+</div>
+
+<a class="float-home" href="https://www.marketsupporter-ai.com" aria-label="Market Supporter AI トップページへ">HOME<br>トップへ</a>
+
+</body>
+</html>
